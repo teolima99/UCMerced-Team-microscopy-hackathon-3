@@ -1,7 +1,3 @@
-Note of a microscopist of the team: This solution only includes SPM, but not STEM. This does not answer many of the problems to include accurate reconstruction of structural features.
-
-**Answer:** there is now a STEM part on real atomic images, with the atom columns counted before and after filling. The answer is mostly negative: [STEM.md](STEM.md).
-
 # 1.2 Fill the gaps, and choose the lines that the next scan of a living cell can skip
 
 > **Filling the gaps:** our answer is a simple smooth fill. The network we trained is not better (round holes: error 4.2 against 12.9; missing lines: equal; a whole side missing: it leads, but every fill fails).

@@ -34,9 +34,9 @@ Our solutions to challenges of the [Machine Learning for Microscopy Hackathon 3]
 
 Not submitted, or not finished: each README says how far the work got.
 
-- [c1_02_fill_gaps Note of a microscopist of the team: This solution only includes SPM, but not STEM. This does not answer many of the problems to include accurate reconstruction of structural features.](challenges/c1_02_fill_gaps/)
+- [1.2 Fill the gaps, and choose the lines that the next scan of a living cell can skip](challenges/c1_02_fill_gaps/)
 - [1.3 What is the language model looking for when it picks the next spot?](challenges/c1_03_decision_forensics/)
-- [c1_04_molecular_structure Note of a microscopist of the team: This solution does not provide a suitable answer to the problem. TO access the molecules, bond angels, sterics, and stereo electronics must be considered. To predict the molecules, we need to focus on the -R group and observe how it is oriented in relation to the base structure. Then, the structure can be predicted based on the observed bond angles and well as electronic effects from a few atoms away.](challenges/c1_04_molecular_structure/)
+- [1.4 Which molecule, which side group? Ranking candidate structures against AFM images](challenges/c1_04_molecular_structure/)
 - [1.5 Predicting light emission below the diffraction limit from AFM](challenges/c1_05_subdiffraction_pl/)
 - [1.8 Which segmentation is best, when nobody has drawn the right answer?](challenges/c1_08_segmentation_quality/)
 - [1.12 Is this silicon image good, and is the tip still sharp?](challenges/c1_12_afm_quality/)

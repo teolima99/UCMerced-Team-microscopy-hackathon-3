@@ -1,4 +1,3 @@
-Note of a microscopist of the team: This solution does not provide a suitable answer to the problem. TO access the molecules, bond angels, sterics, and stereo electronics must be considered. To predict the molecules, we need to focus on the -R group and observe how it is oriented in relation to the base structure. Then, the structure can be predicted based on the observed bond angles and well as electronic effects from a few atoms away.
 # 1.4 Which molecule, which side group? Ranking candidate structures against AFM images
 
 > **In one sentence:** we tried to name unknown molecules by comparing AFM images with simulated candidates, and **it does not work yet**: on 15 real series of meteorite molecules the method refuses 12,
