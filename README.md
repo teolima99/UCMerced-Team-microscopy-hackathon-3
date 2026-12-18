@@ -6,29 +6,31 @@ Our solutions to challenges of the [Machine Learning for Microscopy Hackathon 3]
 
 | Challenge | Title | Write-up (2 pages) | Video | Code and results |
 |---|---|---|---|---|
-| 1.9 | Reading defocus, astigmatism and crystal from one TEM image | [PDF](challenges/c1_09_tem_analysis/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_09_tem_analysis](challenges/c1_09_tem_analysis/) |
-| 1.10 | Did the sample change, or was it the microscope, or the beam? | [PDF](challenges/c1_10_sample_instrument_beam/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_10_sample_instrument_beam](challenges/c1_10_sample_instrument_beam/) |
-| 1.13 | Segmenting force maps and counting the materials | [PDF](challenges/c1_13_force_segmentation/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_13_force_segmentation](challenges/c1_13_force_segmentation/) |
-| 1.14 | Rebuilding force curves from fewer points | [PDF](challenges/c1_14_force_reconstruction/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_14_force_reconstruction](challenges/c1_14_force_reconstruction/) |
-| 1.15 | Contact point in force curves: two methods made into one | [PDF](challenges/c1_15_joint_contact_point/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_15_joint_contact_point](challenges/c1_15_joint_contact_point/) |
-| 1.22 | Find it, measure it: one flat AFM window per material | [PDF](challenges/c1_22_find_measure/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_22_find_measure](challenges/c1_22_find_measure/) |
-| 1.25 | Finding missing atoms from few pixels, without rebuilding the image | [PDF](challenges/c1_25_sparse_defects/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_25_sparse_defects](challenges/c1_25_sparse_defects/) |
-| 1.27 | Trust the fill: the image says how to fill its own holes | [PDF](challenges/c1_27_trust_the_fill/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_27_trust_the_fill](challenges/c1_27_trust_the_fill/) |
-| 1.28 | From a Kikuchi pattern to the tilt | [PDF](challenges/c1_28_kikuchi_tilt/writeup/writeup.pdf) | (YouTube link: added at submission) | [c1_28_kikuchi_tilt](challenges/c1_28_kikuchi_tilt/) |
-| 2.3 | Cascade hunters: reading magic-angle graphene | [PDF](challenges/c2_03_cascade_hunters/writeup/writeup.pdf) | (YouTube link: added at submission) | [c2_03_cascade_hunters](challenges/c2_03_cascade_hunters/) |
-| 2.4 | Where are the lenses of a hidden microscope column? | [PDF](challenges/c2_04_column_inference/writeup/writeup.pdf) | (YouTube link: added at submission) | [c2_04_column_inference](challenges/c2_04_column_inference/) |
-| 2.7 | A physics-based twin of an atomic force microscope | [PDF](challenges/c2_07_afm_digital_twin/writeup/writeup.pdf) | (YouTube link: added at submission) | [c2_07_afm_digital_twin](challenges/c2_07_afm_digital_twin/) |
-| 2.8 | Atomic structure from STEM images | [PDF](challenges/c2_08_structure_from_stem/writeup/writeup.pdf) | (YouTube link: added at submission) | [c2_08_structure_from_stem](challenges/c2_08_structure_from_stem/) |
-| 2.9 | Is a shorter laser pulse worth testing on MoSe2? | [PDF](challenges/c2_09_laser_heating/writeup/writeup.pdf) | (YouTube link: added at submission) | [c2_09_laser_heating](challenges/c2_09_laser_heating/) |
-| 2.10 | A digital twin of thermal drift in an atomic force microscope | [PDF](challenges/c2_10_thermal_drift/writeup/writeup.pdf) | (YouTube link: added at submission) | [c2_10_thermal_drift](challenges/c2_10_thermal_drift/) |
-| 3.2 | Finding defects with a virtual SEM, without an operator | [PDF](challenges/c3_02_sem_defect_hunt/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_02_sem_defect_hunt](challenges/c3_02_sem_defect_hunt/) |
-| 3.3 | Measuring sixteen sizes with a virtual SEM, without an operator | [PDF](challenges/c3_03_sem_metrology/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_03_sem_metrology](challenges/c3_03_sem_metrology/) |
-| 3.6 | Carbon nanotube diameters and lengths with little microscope time | [PDF](challenges/c3_06_nanotube_diameters/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_06_nanotube_diameters](challenges/c3_06_nanotube_diameters/) |
-| 3.8 | Autonomous TEM/STEM alignment | [PDF](challenges/c3_08_tem_alignment/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_08_tem_alignment](challenges/c3_08_tem_alignment/) |
-| 3.9 | Physics audit of TEM-view | [PDF](challenges/c3_09_physics_audit/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_09_physics_audit](challenges/c3_09_physics_audit/) |
-| 3.18 | Reinforcement learning for atomic fabrication | [PDF](challenges/c3_18_atomic_fabrication/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_18_atomic_fabrication](challenges/c3_18_atomic_fabrication/) |
-| 3.24 | One SEM image with the resolution you asked for, in the shortest time | [PDF](challenges/c3_24_sem_resolution/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_24_sem_resolution](challenges/c3_24_sem_resolution/) |
-| 3.25 | Finding focus and astigmatism on an SEM with few images | [PDF](challenges/c3_25_sem_autofocus/writeup/writeup.pdf) | (YouTube link: added at submission) | [c3_25_sem_autofocus](challenges/c3_25_sem_autofocus/) |
+| 1.9 | Reading defocus, astigmatism and crystal from one TEM image | [PDF](challenges/c1_09_tem_analysis/writeup/writeup.pdf) | [MP4](videos/1.9.mp4) | [c1_09_tem_analysis](challenges/c1_09_tem_analysis/) |
+| 1.10 | Did the sample change, or was it the microscope, or the beam? | [PDF](challenges/c1_10_sample_instrument_beam/writeup/writeup.pdf) | [MP4](videos/1.10.mp4) | [c1_10_sample_instrument_beam](challenges/c1_10_sample_instrument_beam/) |
+| 1.13 | Segmenting force maps and counting the materials | [PDF](challenges/c1_13_force_segmentation/writeup/writeup.pdf) | [MP4](videos/1.13.mp4) | [c1_13_force_segmentation](challenges/c1_13_force_segmentation/) |
+| 1.14 | Rebuilding force curves from fewer points | [PDF](challenges/c1_14_force_reconstruction/writeup/writeup.pdf) | [MP4](videos/1.14.mp4) | [c1_14_force_reconstruction](challenges/c1_14_force_reconstruction/) |
+| 1.15 | Contact point in force curves: two methods made into one | [PDF](challenges/c1_15_joint_contact_point/writeup/writeup.pdf) | [MP4](videos/1.15.mp4) | [c1_15_joint_contact_point](challenges/c1_15_joint_contact_point/) |
+| 1.22 | Find it, measure it: one flat AFM window per material | [PDF](challenges/c1_22_find_measure/writeup/writeup.pdf) | [MP4](videos/1.22.mp4) | [c1_22_find_measure](challenges/c1_22_find_measure/) |
+| 1.25 | Finding missing atoms from few pixels, without rebuilding the image | [PDF](challenges/c1_25_sparse_defects/writeup/writeup.pdf) | [MP4](videos/1.25.mp4) | [c1_25_sparse_defects](challenges/c1_25_sparse_defects/) |
+| 1.27 | Trust the fill: the image says how to fill its own holes | [PDF](challenges/c1_27_trust_the_fill/writeup/writeup.pdf) | [MP4](videos/1.27.mp4) | [c1_27_trust_the_fill](challenges/c1_27_trust_the_fill/) |
+| 1.28 | From a Kikuchi pattern to the tilt | [PDF](challenges/c1_28_kikuchi_tilt/writeup/writeup.pdf) | [MP4](videos/1.28.mp4) | [c1_28_kikuchi_tilt](challenges/c1_28_kikuchi_tilt/) |
+| 2.3 | Cascade hunters: reading magic-angle graphene | [PDF](challenges/c2_03_cascade_hunters/writeup/writeup.pdf) | [MP4](videos/2.3.mp4) | [c2_03_cascade_hunters](challenges/c2_03_cascade_hunters/) |
+| 2.4 | Where are the lenses of a hidden microscope column? | [PDF](challenges/c2_04_column_inference/writeup/writeup.pdf) | [MP4](videos/2.4.mp4) | [c2_04_column_inference](challenges/c2_04_column_inference/) |
+| 2.7 | A physics-based twin of an atomic force microscope | [PDF](challenges/c2_07_afm_digital_twin/writeup/writeup.pdf) | [MP4](videos/2.7.mp4) | [c2_07_afm_digital_twin](challenges/c2_07_afm_digital_twin/) |
+| 2.8 | Atomic structure from STEM images | [PDF](challenges/c2_08_structure_from_stem/writeup/writeup.pdf) | [MP4](videos/2.8.mp4) | [c2_08_structure_from_stem](challenges/c2_08_structure_from_stem/) |
+| 2.9 | Is a shorter laser pulse worth testing on MoSe2? | [PDF](challenges/c2_09_laser_heating/writeup/writeup.pdf) | [MP4](videos/2.9.mp4) | [c2_09_laser_heating](challenges/c2_09_laser_heating/) |
+| 2.10 | A digital twin of thermal drift in an atomic force microscope | [PDF](challenges/c2_10_thermal_drift/writeup/writeup.pdf) | [MP4](videos/2.10.mp4) | [c2_10_thermal_drift](challenges/c2_10_thermal_drift/) |
+| 3.2 | Finding defects with a virtual SEM, without an operator | [PDF](challenges/c3_02_sem_defect_hunt/writeup/writeup.pdf) | [MP4](videos/3.2.mp4) | [c3_02_sem_defect_hunt](challenges/c3_02_sem_defect_hunt/) |
+| 3.3 | Measuring sixteen sizes with a virtual SEM, without an operator | [PDF](challenges/c3_03_sem_metrology/writeup/writeup.pdf) | [MP4](videos/3.3.mp4) | [c3_03_sem_metrology](challenges/c3_03_sem_metrology/) |
+| 3.6 | Carbon nanotube diameters and lengths with little microscope time | [PDF](challenges/c3_06_nanotube_diameters/writeup/writeup.pdf) | [MP4](videos/3.6.mp4) | [c3_06_nanotube_diameters](challenges/c3_06_nanotube_diameters/) |
+| 3.7 | Twin versus reality: the hidden parameters of an instrument | [PDF](challenges/c3_07_instrument_twin/writeup/writeup.pdf) | [MP4](videos/3.7.mp4) | [c3_07_instrument_twin](challenges/c3_07_instrument_twin/) |
+| 3.8 | Autonomous TEM/STEM alignment | [PDF](challenges/c3_08_tem_alignment/writeup/writeup.pdf) | [MP4](videos/3.8.mp4) | [c3_08_tem_alignment](challenges/c3_08_tem_alignment/) |
+| 3.9 | Physics audit of TEM-view | [PDF](challenges/c3_09_physics_audit/writeup/writeup.pdf) | [MP4](videos/3.9.mp4) | [c3_09_physics_audit](challenges/c3_09_physics_audit/) |
+| 3.18 | Reinforcement learning for atomic fabrication | [PDF](challenges/c3_18_atomic_fabrication/writeup/writeup.pdf) | [MP4](videos/3.18.mp4) | [c3_18_atomic_fabrication](challenges/c3_18_atomic_fabrication/) |
+| 3.22 | A program that focuses the browser TEM by looking at its picture | [PDF](challenges/c3_22_browser_tem/writeup/writeup.pdf) | [MP4](videos/3.22.mp4) | [c3_22_browser_tem](challenges/c3_22_browser_tem/) |
+| 3.24 | One SEM image with the resolution you asked for, in the shortest time | [PDF](challenges/c3_24_sem_resolution/writeup/writeup.pdf) | [MP4](videos/3.24.mp4) | [c3_24_sem_resolution](challenges/c3_24_sem_resolution/) |
+| 3.25 | Finding focus and astigmatism on an SEM with few images | [PDF](challenges/c3_25_sem_autofocus/writeup/writeup.pdf) | [MP4](videos/3.25.mp4) | [c3_25_sem_autofocus](challenges/c3_25_sem_autofocus/) |
 
 ## Other challenges we worked on
 
@@ -53,7 +55,6 @@ Not submitted, or not finished: each README says how far the work got.
 - [3.1 Setting tapping-mode AFM by itself on the Asylum digital twin](challenges/c3_01_afm_twin/)
 - [3.4 RAINBOT: read the colour right, then match it in few trials](challenges/c3_04_rainbot/)
 - [3.5 Tip-sample energy from few AFM measurements](challenges/c3_05_potential_mapping/)
-- [3.7 Twin versus reality: the hidden parameters of an instrument](challenges/c3_07_instrument_twin/)
 - [3.10 Noticing a damaged AFM tip while the scan is running](challenges/c3_10_tip_degradation/)
 - [3.11 Find a nanoparticle, tilt it to its zone axis and take an HRTEM image, without a person](challenges/c3_11_zone_axis/)
 - [3.12 A program that operates microscope GUIs from screenshots](challenges/c3_12_gui_agent/)
@@ -61,7 +62,6 @@ Not submitted, or not finished: each README says how far the work got.
 - [3.19 Know when to stop: is one quick SEM image enough to measure the carbides?](challenges/c3_19_know_when_to_stop/)
 - [3.20 When can an electron hologram be trusted?](challenges/c3_20_trust_the_field/)
 - [3.21 TwinLitho: where to put the electrons to write a nanometre pattern](challenges/c3_21_twinlitho/)
-- [3.22 A program that focuses the browser TEM by looking at its picture](challenges/c3_22_browser_tem/)
 - [3.23 Height maps of rough samples, and 3-D models from tilted views, with an SEM](challenges/c3_23_sem_3d/)
 
 ## How to run
