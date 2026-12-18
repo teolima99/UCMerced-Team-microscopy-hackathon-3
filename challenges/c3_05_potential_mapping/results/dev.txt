@@ -1,0 +1,76 @@
+
+DEVELOPMENT, T = 8.2 s: geometric mean of the error over 20 surfaces
+   6 adaptive                   total   86.80  contrast_total   18.41  apex   10.48  bulk   88.30  df    1.61
+   6 spacefill                  total   94.04  contrast_total   18.83  apex   11.68  bulk   95.07  df    0.84
+   6 ordered                    total  100.03  contrast_total   14.35  apex   11.52  bulk  100.36  df    0.80
+   6 focused first_version 0.25 0.0     total   80.69  contrast_total   15.94  apex   10.56  bulk   83.29  df    1.47
+   6 focused first_version 0.25 0.45    total   83.90  contrast_total   16.54  apex   10.73  bulk   85.83  df    0.49
+   6 focused first_version 0.5 0.0      total   73.64  contrast_total   13.41  apex   10.58  bulk   74.48  df    0.59
+   6 focused first_version 0.5 0.45     total   79.44  contrast_total   16.31  apex   10.53  bulk   80.14  df    0.50
+   6 focused first_version 0.77 0.0     total   95.27  contrast_total   17.52  apex   10.48  bulk   95.45  df    0.40
+   6 focused first_version 0.77 0.45    total   95.27  contrast_total   17.50  apex   10.48  bulk   95.45  df    0.40
+   6 focused low 0.25 0.0       total   79.46  contrast_total   14.72  apex   11.37  bulk   79.86  df    1.34
+   6 focused low 0.25 0.45      total   73.10  contrast_total   18.05  apex   11.10  bulk   70.11  df    0.49
+   6 focused low 0.5 0.0        total   84.29  contrast_total   19.90  apex   11.31  bulk   86.13  df    0.41
+   6 focused low 0.5 0.45       total   80.96  contrast_total   17.39  apex   11.44  bulk   83.07  df    0.41
+   6 focused low 0.77 0.0       total   95.59  contrast_total   20.74  apex   10.32  bulk   97.85  df    0.26
+   6 focused low 0.77 0.45      total   95.59  contrast_total   20.74  apex   10.32  bulk   97.85  df    0.26
+   9 adaptive                   total   93.60  contrast_total   15.44  apex    7.57  bulk   96.04  df    1.80
+   9 spacefill                  total  118.83  contrast_total   18.22  apex   10.35  bulk  115.55  df    1.47
+   9 ordered                    total  127.04  contrast_total   14.69  apex    9.64  bulk  122.42  df    1.27
+   9 focused first_version 0.25 0.0     total  117.60  contrast_total   15.88  apex    7.27  bulk  116.42  df    1.90
+   9 focused first_version 0.25 0.45    total  122.82  contrast_total   18.38  apex    8.07  bulk  121.54  df    0.60
+   9 focused first_version 0.5 0.0      total  111.00  contrast_total   16.42  apex    7.80  bulk  113.42  df    1.34
+   9 focused first_version 0.5 0.45     total  128.15  contrast_total   16.75  apex    8.13  bulk  128.74  df    0.62
+   9 focused first_version 0.77 0.0     total  112.37  contrast_total   14.97  apex    8.26  bulk  112.60  df    0.70
+   9 focused first_version 0.77 0.45    total  121.09  contrast_total   15.67  apex    8.77  bulk  121.80  df    0.56
+   9 focused low 0.25 0.0       total  110.28  contrast_total   16.39  apex    7.67  bulk  110.36  df    1.65
+   9 focused low 0.25 0.45      total  145.14  contrast_total   16.87  apex    7.89  bulk  144.12  df    0.59
+   9 focused low 0.5 0.0        total  113.13  contrast_total   18.71  apex    8.10  bulk  113.29  df    0.86
+   9 focused low 0.5 0.45       total  130.48  contrast_total   18.39  apex    8.28  bulk  132.07  df    0.50
+   9 focused low 0.77 0.0       total  146.01  contrast_total   16.12  apex    9.10  bulk  142.83  df    0.39
+   9 focused low 0.77 0.45      total  153.04  contrast_total   17.42  apex    8.86  bulk  149.98  df    0.41
+   9 random                     total  118.33  contrast_total   16.79  apex    9.99  bulk  113.03  df    1.63
+   9 hybrid                     total  111.11  contrast_total   18.01  apex    8.77  bulk  110.23  df    2.70
+   9 noncurrent                 total  110.54  contrast_total   16.61  apex    7.35  bulk  110.24  df    1.78
+   9 planned                    total  121.83  contrast_total   16.26  apex    7.40  bulk  118.37  df    1.69
+  12 spacefill                  total  124.65  contrast_total   18.53  apex   11.08  bulk  118.30  df    1.70
+  12 ordered                    total  135.46  contrast_total   15.32  apex   10.32  bulk  128.14  df    1.70
+
+DEVELOPMENT, T = 16.5 s: geometric mean of the error over 20 surfaces
+   6 adaptive                   total   74.20  contrast_total   15.41  apex   10.38  bulk   76.57  df    0.81
+   6 spacefill                  total   81.48  contrast_total   16.60  apex    9.70  bulk   81.21  df    0.35
+   6 ordered                    total   85.07  contrast_total   15.53  apex    9.77  bulk   82.73  df    0.27
+   6 focused first_version 0.25 0.0     total   79.58  contrast_total   14.38  apex   10.13  bulk   83.18  df    0.40
+   6 focused first_version 0.25 0.45    total   65.37  contrast_total   12.98  apex    9.92  bulk   68.36  df    0.32
+   6 focused first_version 0.5 0.0      total   72.23  contrast_total   15.26  apex    9.91  bulk   73.60  df    0.25
+   6 focused first_version 0.5 0.45     total   75.05  contrast_total   15.47  apex   10.06  bulk   76.88  df    0.24
+   6 focused first_version 0.77 0.0     total   85.37  contrast_total   18.37  apex    9.27  bulk   87.02  df    0.21
+   6 focused first_version 0.77 0.45    total   85.37  contrast_total   18.37  apex    9.27  bulk   87.02  df    0.21
+   6 focused low 0.25 0.0       total   69.11  contrast_total   12.78  apex   10.03  bulk   69.01  df    0.32
+   6 focused low 0.25 0.45      total   70.49  contrast_total   13.83  apex   10.13  bulk   70.70  df    0.30
+   6 focused low 0.5 0.0        total   71.47  contrast_total   17.80  apex   10.15  bulk   72.91  df    0.23
+   6 focused low 0.5 0.45       total   69.71  contrast_total   17.16  apex   10.14  bulk   72.63  df    0.23
+   6 focused low 0.77 0.0       total   87.92  contrast_total   17.51  apex    9.68  bulk   90.18  df    0.20
+   6 focused low 0.77 0.45      total   87.92  contrast_total   17.51  apex    9.68  bulk   90.18  df    0.20
+   9 adaptive                   total   81.79  contrast_total   14.67  apex    7.40  bulk   83.69  df    0.93
+   9 spacefill                  total   96.16  contrast_total   15.52  apex    8.17  bulk   97.16  df    0.78
+   9 ordered                    total   83.56  contrast_total   14.27  apex    8.21  bulk   85.59  df    0.51
+   9 focused first_version 0.25 0.0     total   81.42  contrast_total   13.70  apex    8.06  bulk   82.48  df    0.82
+   9 focused first_version 0.25 0.45    total   81.95  contrast_total   13.06  apex    8.14  bulk   87.04  df    0.23
+   9 focused first_version 0.5 0.0      total   79.79  contrast_total   13.51  apex    8.01  bulk   81.87  df    0.43
+   9 focused first_version 0.5 0.45     total   84.13  contrast_total   13.73  apex    8.01  bulk   83.46  df    0.21
+   9 focused first_version 0.77 0.0     total   83.35  contrast_total   15.69  apex    8.30  bulk   88.52  df    0.26
+   9 focused first_version 0.77 0.45    total   84.04  contrast_total   15.68  apex    8.38  bulk   88.18  df    0.20
+   9 focused low 0.25 0.0       total   89.76  contrast_total   15.22  apex    7.97  bulk   90.35  df    0.68
+   9 focused low 0.25 0.45      total   75.89  contrast_total   13.17  apex    8.38  bulk   76.28  df    0.21
+   9 focused low 0.5 0.0        total   78.99  contrast_total   11.44  apex    8.59  bulk   79.79  df    0.24
+   9 focused low 0.5 0.45       total   76.85  contrast_total   13.56  apex    8.66  bulk   77.89  df    0.16
+   9 focused low 0.77 0.0       total  100.39  contrast_total   15.07  apex    8.48  bulk  102.32  df    0.12
+   9 focused low 0.77 0.45      total  100.34  contrast_total   15.24  apex    8.49  bulk  102.28  df    0.12
+   9 random                     total   90.39  contrast_total   15.44  apex    8.56  bulk   89.02  df    0.96
+   9 hybrid                     total   86.34  contrast_total   14.65  apex    7.60  bulk   88.43  df    1.17
+   9 noncurrent                 total   79.84  contrast_total   14.02  apex    7.52  bulk   81.21  df    0.96
+   9 planned                    total   81.72  contrast_total   12.05  apex    7.40  bulk   82.95  df    0.89
+  12 spacefill                  total  121.34  contrast_total   16.07  apex    8.66  bulk  117.06  df    1.17
+  12 ordered                    total  109.03  contrast_total   14.30  apex    7.79  bulk  108.26  df    0.80

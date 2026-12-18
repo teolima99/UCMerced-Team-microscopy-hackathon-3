@@ -1,0 +1,10 @@
+2026-10-13_11-47-28_WMNMA_WM0.8PTD_SBS-PS_SP0.06.nhf
+  stored: factor 0.883, delay 6.21e-07 s = 1.86 samples of the file = 4.03 deg of the period | stiffest pixels: factor 0.835 (IQR 0.830-0.840), phase -4.16 deg (IQR -4.34..-3.99), 8.1 % of the map
+  free wave later (+delay)    stiffest: energy lost    17.3 aJ, opening in contact +1.99 nN | softest:    57.3 aJ, +1.98 nN
+  delay ignored               stiffest: energy lost    11.4 aJ, opening in contact +0.91 nN | softest:    50.2 aJ, +1.44 nN
+  free wave earlier (-delay)  stiffest: energy lost     4.8 aJ, opening in contact -0.18 nN | softest:    42.8 aJ, +0.86 nN
+2026-10-20_13-55-19_WMNMA_WM0.8PTD_SBS-PS_10kHz.nhf
+  stored: factor 0.787, delay 8.05e-07 s = 2.41 samples of the file = 2.90 deg of the period | stiffest pixels: factor 0.795 (IQR 0.791-0.800), phase -3.16 deg (IQR -3.30..-3.03), 24.0 % of the map
+  free wave later (+delay)    stiffest: energy lost    77.8 aJ, opening in contact +3.56 nN | softest:   182.0 aJ, +4.19 nN
+  delay ignored               stiffest: energy lost    54.1 aJ, opening in contact +1.84 nN | softest:   159.7 aJ, +3.09 nN
+  free wave earlier (-delay)  stiffest: energy lost    30.3 aJ, opening in contact +0.11 nN | softest:   137.1 aJ, +1.98 nN

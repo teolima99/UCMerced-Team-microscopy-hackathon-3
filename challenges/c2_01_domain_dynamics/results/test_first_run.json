@@ -1,0 +1,153 @@
+{
+ "nothing moves": {
+  "wrong": 2.4617666158817744,
+  "wrong_last": 4.368110087210808,
+  "area_err": 2.2159742977353964,
+  "area_err_last": 4.202373695722327,
+  "regions": {
+   "striped grain": 1.1118774544371395,
+   "central grain": 1.1717787859762454,
+   "lower left": 0.17811037546838926
+  },
+  "vs_nothing": [
+   1.0,
+   1.0
+  ],
+  "vs_constant_each_wall": [
+   0.5909271209557179,
+   1.1064545431420896
+  ]
+ },
+ "one constant speed": {
+  "wrong": 3.806874919879625,
+  "wrong_last": 5.72746722124613,
+  "area_err": 2.370367870575627,
+  "area_err_last": -3.2701064935996267,
+  "regions": {
+   "striped grain": 2.2245985896001814,
+   "central grain": 1.354295049679905,
+   "lower left": 0.22798128059953826
+  },
+  "vs_nothing": [
+   1.0956936008543035,
+   2.3038863876072515
+  ],
+  "vs_constant_each_wall": [
+   0.9766945046116596,
+   1.685351806946581
+  ]
+ },
+ "constant speed of each wall": {
+  "wrong": 3.0191583487949543,
+  "wrong_last": 4.129067214871654,
+  "area_err": 2.087734827398156,
+  "area_err_last": -2.707558934028151,
+  "regions": {
+   "striped grain": 1.7294517457980598,
+   "central grain": 1.0749429871031682,
+   "lower left": 0.21476361589372622
+  },
+  "vs_nothing": [
+   0.9037878096524264,
+   1.692256146238692
+  ],
+  "vs_constant_each_wall": [
+   1.0,
+   1.0
+  ]
+ },
+ "speed of each wall, ageing": {
+  "wrong": 2.8353296928510012,
+  "wrong_last": 4.084445878701678,
+  "area_err": 1.8752210267735046,
+  "area_err_last": -2.643814168071043,
+  "regions": {
+   "striped grain": 1.628866254809859,
+   "central grain": 0.9913248529359033,
+   "lower left": 0.21513858510523862
+  },
+  "vs_nothing": [
+   0.822649374726883,
+   1.6394265054363282
+  ],
+  "vs_constant_each_wall": [
+   0.8917911119349478,
+   0.9908565556405226
+  ]
+ },
+ "learned": {
+  "wrong": 2.8321424545531455,
+  "wrong_last": 3.716319855299381,
+  "area_err": 1.98002492139122,
+  "area_err_last": -1.9729005063724845,
+  "regions": {
+   "striped grain": 1.4269453344104324,
+   "central grain": 1.2208997526843692,
+   "lower left": 0.18429736745834382
+  },
+  "vs_nothing": [
+   0.8398105254854173,
+   1.555243752175099
+  ],
+  "vs_constant_each_wall": [
+   0.8082169952729251,
+   1.095186264781893
+  ]
+ },
+ "floor (uses the answer)": {
+  "wrong": 0.18701589424180876,
+  "wrong_last": 0.17529810638204626,
+  "area_err": 0.08127457659531236,
+  "area_err_last": -0.17529810638204626,
+  "regions": {
+   "striped grain": 0.11305321727098813,
+   "central grain": 0.027091525531770785,
+   "lower left": 0.0468711514390498
+  },
+  "vs_nothing": [
+   0.048704500407644194,
+   0.12018325484523243
+  ],
+  "vs_constant_each_wall": [
+   0.044617816991845166,
+   0.08775614998056609
+  ]
+ },
+ "origins": {
+  "18": {
+   "nothing moves": 2.1784773765841567,
+   "one constant speed": 2.4163250345616154,
+   "constant speed of each wall": 2.0448125704678466,
+   "speed of each wall, ageing": 1.8591559396177701,
+   "learned": 2.0828602276484958
+  },
+  "21": {
+   "nothing moves": 1.3786797662160708,
+   "one constant speed": 2.2916243361580233,
+   "constant speed of each wall": 2.015330616212684,
+   "speed of each wall, ageing": 1.8213074848307376,
+   "learned": 1.7109493587674949
+  },
+  "24": {
+   "nothing moves": 1.3511898358970682,
+   "one constant speed": 1.9675220417448536,
+   "constant speed of each wall": 1.9197134672770226,
+   "speed of each wall, ageing": 1.7442161585013605,
+   "learned": 1.1157326066430013
+  },
+  "27": {
+   "nothing moves": 1.345811371269437,
+   "one constant speed": 2.097003597595229,
+   "constant speed of each wall": 1.6978020007888412,
+   "speed of each wall, ageing": 1.6141369954701374,
+   "learned": 0.9280839518567655
+  },
+  "30": {
+   "nothing moves": 1.4832610228644505,
+   "one constant speed": 1.8151322106286427,
+   "constant speed of each wall": 1.4840578324389144,
+   "speed of each wall, ageing": 1.4470061872263456,
+   "learned": 1.1137405827068418
+  }
+ }
+}

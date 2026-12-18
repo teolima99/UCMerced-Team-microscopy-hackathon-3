@@ -1,0 +1,86 @@
+starting sem: sem_twin --no-browser
+challenges/c3_12_gui_agent/detector.py:122: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  r = _model([torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div(255).to(device)])[0]
+   [agent] parse: window back in place: True
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "parse_gui", "arg": null, "ok": 0.9727, "note": "F1 1.00 (P 1.00, R 1.00), type 1.00, label 0.92", "error": null, "parse": {"precision": 1.0, "recall": 1.0, "f1": 1.0, "type_acc": 1.0, "label_acc": 0.9180327868852459, "n_pred": 81, "n_true": 81, "score": 0.9726775956284154}, "seconds": 22.2}
+   [agent] panel gun at (5, 482, 295, 663): 9 controls; ELECTRONBEAM | HV | BeamOn-5.00kV | HV | HVOff | Gunvalve | Closed | GunValveOpen | Close | HV (KV) | 5.00kV | SetHV | kV | OK
+   [agent] gun valve: pressing 'gunvalveopen'
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "open_gun_valve", "arg": null, "ok": true, "note": "valve open", "error": null, "seconds": 23.0}
+   [agent] panel scan at (5, 54, 295, 351): 16 controls; SCANNING | Speed | 5 | Image size | 1024*768 | Live view | 768x576 | Freeze | Live | Freezeon | Freeze | Live | end | Acquire | Image Shift | X+0.0 Y+0.0 %
+   [agent] acquire: pressing 'acquire'
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "acquire_image", "arg": null, "ok": true, "note": "gallery 0 -> 1", "error": null, "seconds": 26.5}
+   [agent] panel mag at (5, 460, 295, 663): 12 controls; VIEWFIELD | Viewfield | 200.68μm | Mag | 5,000x | +十 | Set mag | Mag | OK | Scan rotation | Off | Rotation | Angle | OK
+   [agent] panel stage at (5, 54, 295, 491): 35 controls; STAGECONTROL | Position | 65.000,65.000 mm | X/YIZ | Xmm | Ymm | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0° | 0° 
+   [agent] image [730, 111, 1600, 881], field 200.7 um, 171 balls
+   [agent] panel stage at (5, 54, 295, 491): 35 controls; STAGECONTROL | Position | 65.000,65.000 mm | X/YIZ | Xmm | Ymm | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0° | 0° 
+   [agent] stage typed 64.99500, 65.00200 mm; the panel shows [64995. 65002.] um
+   [agent] panel mag at (5, 460, 295, 663): 12 controls; VIEWFIELD | Viewfield | 200.68μm | Mag | 5,000x | +十 | Set mag | Mag | OK | Scan rotation | Off | Rotation | Angle | OK
+   [agent] magnification 5000.0 -> 40000.0 (wanted 40000)
+   [agent] ball of 3.0 um moved by -4.7, 2.2 um; now at the centre: [(1121, 558, 31), (1403, 519, 34)]
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "find_feature", "arg": null, "ok": true, "note": "feature in view", "error": null, "seconds": 88.4}
+   [agent] panel mag at (5, 460, 295, 663): 12 controls; VIEWFIELD | Viewfield | 25.09 μm | Mag | 40,000 x | ++ | Set mag | 40000 | OK | Scan rotation | Off | Rotation | Angle | OK
+   [agent] magnification 40000.0 -> 120000.0 (wanted 120000)
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "change_magnification", "arg": 3.0, "ok": true, "note": "magnification x3.00 (asked x3.00)", "error": null, "seconds": 15.7}
+   [agent] panel mag at (5, 460, 295, 663): 12 controls; VIEWFIELD | Viewfield | 8.36 μm | Mag | 120,000x | +十 | Set mag | 120000 | OK | Scan rotation | Off | Rotation | Angle | OK
+   [agent] magnification 120000.0 -> 60000.0 (wanted 60000)
+   [agent] panel focus at (5, 54, 295, 302): 14 controls; FOCUS/STIG | WD | 5.8648mm | FOCUS | >> | >> | WD | mm | SET | Step | FINE | COARSE | STIGXY | X+0.00Y+0.00%
+   [agent] focus series (um: detail): -60: 74.3, -50: 135.5, -45: 179.1, -40: 199.5, -35: 165.2, -30: 125.3, -20: 67.4, 0: 43.5, 20: 41.3, 40: 41.4, 60: 42.2 -> -40.6
+   [agent] panel mag at (5, 460, 295, 663): 12 controls; VIEWFIELD | Viewfield | 16.72 μm | Mag | 60,000 x | +十 | Set mag | 60000 | OK | Scan rotation | Off | Rotation | Angle | OK
+   [agent] magnification 60000.0 -> 120000.0 (wanted 120000)
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "maximize_focus", "arg": null, "ok": true, "note": "defocus 40007 -> 592 nm (needed < 5000)", "error": null, "seconds": 105.0}
+   [agent] panel stage at (5, 54, 295, 491): 35 controls; STAGECONTROL | Position | 64.995, 65.002 mm | X/YIZ | 64.995 | 65.002 | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "store_image", "arg": null, "ok": true, "note": "image_HT5kV_X64995.000um_Y65002.000um.png (HT 5.0 kV, stage 64995.000, 65002.000 um)", "error": null, "seconds": 18.6}
+   [agent] panel gun at (5, 482, 295, 663): 9 controls; ELECTRONBEAM | HV | BeamOn-5.00kV | HV | HVOff | Gunvalve | Closed | GunValveOpen | Close | HV (KV) | 5.00kV | SetHV | kV | OK
+   [agent] gun valve: pressing 'gunvalveopen'
+   [agent] panel mag at (5, 663, 295, 866): 12 controls; VIEWFIELD | Viewfield | 8.36 μm | Mag | 120,000x | +十 | Set mag | 120000 | OK | Scan rotation | Off | Rotation | Angle | OK
+   [agent] magnification 120000.0 -> 60000.0 (wanted 60000)
+   [agent] panel scan at (5, 54, 295, 351): 16 controls; SCANNING | Speed | 5 | Image size | 1024*768 | Live view | 768x576 | Freeze | Live | Freezeon | Freeze | Live | end | Acquire | Image Shift | X+0.0 Y+0.0 %
+   [agent] acquire: pressing 'acquire'
+{"gui": "sem", "placement": [40, 20], "layout": "random", "layout_seed": 424220, "level": 1, "task": "run_api_sequence", "arg": ["sem.Set(\"DP_COLUMN_CHAMBER_VALVE\", 1)", "sem.Set(\"AP_MAG\", \"60000\")", "sem.Grab(0, 0, 1024, 768, 0, \"image.tif\")"], "ok": true, "note": "valve open; mag 60000 (asked 60000); images 1 -> 2", "error": null, "seconds": 50.0}
+   [agent] parse: window back in place: True
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "parse_gui", "arg": null, "ok": 0.9413, "note": "F1 0.96 (P 0.93, R 1.00), type 1.00, label 0.93", "error": null, "parse": {"precision": 0.9310344827586207, "recall": 1.0, "f1": 0.9642857142857143, "type_acc": 1.0, "label_acc": 0.9285714285714286, "n_pred": 29, "n_true": 27, "score": 0.941326530612245}, "seconds": 20.4}
+   [agent] panel gun at (5, 472, 295, 663): 9 controls; HT/Gun | HT | BeamOn·5.00kV | HT | HT ON | HT OFF | GunValve | Closed | GunValve | OPEN | CLOSE | Acc.Volt. | 5.00kV | Set | kV | SET
+   [agent] gun valve: pressing 'open'
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "open_gun_valve", "arg": null, "ok": true, "note": "valve open", "error": null, "seconds": 18.0}
+   [agent] panel scan at (5, 324, 295, 663): 16 controls; SCAN | ScanSpeed | 5 | Pixels | 1024*768 | Live | 768x576 | FREEZE | Live | FREEZE | FREEZE | (END) | Scan | SCAN | Photo | PHOTO | IMAGESHIFT | X+0.0Y+0.0%
+   [agent] acquire: pressing 'photo'
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "acquire_image", "arg": null, "ok": true, "note": "gallery 2 -> 3", "error": null, "seconds": 32.2}
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 5,000x | fine | fine | Mag | Mag | Set | Field | 200.68 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] panel stage at (5, 509, 295, 949): 35 controls; STAGECONTROL | Position | 65.000,65.000mm | X/YIZ | Xmm | Ymm | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0° | 0° |
+   [agent] image [459, 111, 1467, 881], field 200.7 um, 194 balls
+   [agent] panel stage at (5, 509, 295, 949): 35 controls; STAGECONTROL | Position | 65.000,65.000mm | X/YIZ | Xmm | Ymm | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0° | 0° |
+   [agent] stage typed 64.99700, 65.00200 mm; the panel shows [64997. 65002.] um
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 5,750x | fine | fine | Mag | Mag | Set | Field | 174.50 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] magnification 5750.0 -> 40000.0 (wanted 40000)
+   [agent] ball of 2.9 um moved by -2.8, 2.1 um; now at the centre: []
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 40,000x | fine | fine | Mag | Set | Field | 25.09 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] panel stage at (5, 509, 295, 949): 35 controls; STAGECONTROL | Position | 64.997,65.002mm | X/YIZ | 64.99 | 65.002 | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0° |
+   [agent] image [459, 100, 1464, 623], field 25.1 um, 82 balls
+   [agent] panel stage at (5, 509, 295, 949): 35 controls; STAGECONTROL | Position | 64.997,65.002mm | X/YIZ | 64.99 | 65.002 | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0° |
+   [agent] stage typed 64.99600, 65.00100 mm; the panel shows [64996. 65001.] um
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 52,900x | fine | fine | Mag | Set | Field | 18.97 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] magnification 52900.0 -> 113577.0 (wanted 113577)
+   [agent] ball of 1.1 um moved by -1.3, -0.7 um; now at the centre: [(690, 364, 72), (909, 323, 206)]
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "find_feature", "arg": null, "ok": true, "note": "feature in view", "error": null, "seconds": 143.8}
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 113,577x | fine | fine | Mag | 11357 | Set | Field | 8.83μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] magnification 113577.0 -> 567885.0 (wanted 567885)
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "change_magnification", "arg": 5.0, "ok": true, "note": "magnification x5.00 (asked x5.00)", "error": null, "seconds": 15.1}
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 567,885x | fine | fine | Mag | 567885 | Set | Field | 1.77 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] magnification 567885.0 -> 60000.0 (wanted 60000)
+   [agent] panel focus at (5, 263, 295, 514): 14 controls; FOCUS/STIG | WD | 5.8648mm | FOCUS | >> | WD | mm | SET | Step | FINE | COARSE | STIG XY | X+0.00Y+0.00%
+   [agent] focus series (um: detail): -60: 77.2, -50: 140.8, -45: 184.8, -40: 202.1, -35: 178.8, -30: 128.3, -20: 69.9, 0: 45.0, 20: 43.4, 40: 43.3, 60: 43.5 -> -40.4
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 60,000x | fine | fine | Mag | 60000 | Set | Field | 16.72 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] magnification 60000.0 -> 567885.0 (wanted 567885)
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "maximize_focus", "arg": null, "ok": true, "note": "defocus 39974 -> 438 nm (needed < 5000)", "error": null, "seconds": 88.6}
+   [agent] panel stage at (5, 509, 295, 949): 35 controls; STAGECONTROL | Position | 64.996,65.001 mm | X/YIZ | 64.996 | 65.00: | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0°
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "store_image", "arg": null, "ok": true, "note": "image_HT5kV_X64996.000um_Y65001.000um.png (HT 5.0 kV, stage 64996.000, 65001.000 um)", "error": null, "seconds": 24.1}
+   [agent] panel stage at (5, 509, 295, 949): 35 controls; STAGECONTROL | Position | 64.996,65.001 mm | X/YIZ | 64.996 | 65.00: | Zmr | T/R() | R° | Move | St | Z | 41.500 mm | Z-1 | Z -0.1 | Z +0.1 | Z +1 | Tilt | 0.0°
+   [agent] stage typed 64.97200, 65.02150 mm; the panel shows [64972. 65022.] um
+   [agent] panel focus at (5, 54, 295, 302): 14 controls; FOCUS/STIG | WD | 5.8244mm | FOCUS | >> | WD | 5.8244 | SET | Step | FINE | COARSE | STIGXY | X+0.00Y+0.00%
+   [agent] panel mag at (5, 54, 295, 263): 12 controls; Magnification | Mag | 751,028x | fine | fine | Mag | 567885 | Set | Field | 1.34 μm | RasterRotation | Off | RasterRotation | Angle (°) | Set
+   [agent] magnification 751028.0 -> 2000000.0 (wanted 2612272)
+   [agent] panel scan at (5, 324, 295, 663): 16 controls; SCAN | ScanSpeed | 5 | Pixels | 1024*768 | Live | 768x576 | FREEZE | Live | FREEZE | FREEZE | (END) | Scan | SCAN | Photo | PHOTO | IMAGESHIFT | X+0.0Y+0.0%
+   [agent] acquire: pressing 'photo'
+{"gui": "sem", "placement": [-260, 60], "layout": "random", "layout_seed": 424221, "level": 1, "task": "run_api_sequence", "arg": ["sem.MoveStage(0.0649720, 0.0650215, 0.041500, 0, 0, 0)", "sem.Set(\"AP_WD\", 0.005988)", "sem.Set(\"AP_MAG\", \"2612272\")", "sem.Grab(0, 0, 1024, 768, 0, \"image.tif\")"], "ok": false, "note": "stage 64972.00, 65021.50 um (asked 64972.00, 65021.50); WD 5.9880 mm (asked 5.9884); mag 2e+06 (asked 2.61227e+06); images 3 -> 4", "error": null, "seconds": 72.3}
+
+level 1 score 0.311 (parse 0.957)  {'sem': 0.932125}

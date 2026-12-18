@@ -1,0 +1,180 @@
+
+new surfaces, both families, 30 surfaces, meV. Flat map: total 17.0, apex 9.8, total with a plane removed 9.7
+   16.5 s stiffness 1.0         total  15.4, minus flat  -1.6 [ -3.9,   0.6], good  3, worse than flat 13 | apex  4.9 | plane removed  7.8, good  3 | level included 106.5 | in the bars 93%
+   16.5 s stiffness 0.3         total   9.6, minus flat  -7.3 [ -8.8,  -5.9], good 12, worse than flat  1 | apex  4.7 | plane removed  5.2, good  9 | level included 105.3 | in the bars 84%
+   16.5 s stiffness 0.1         total  10.9, minus flat  -6.1 [ -7.0,  -5.1], good  5, worse than flat  0 | apex  4.7 | plane removed  4.8, good 11 | level included 105.7 | in the bars 81%
+   16.5 s stiffness 0.03        total  12.5, minus flat  -4.4 [ -5.4,  -3.5], good  0, worse than flat  0 | apex  4.8 | plane removed  4.8, good 11 | level included 106.1 | in the bars 80%
+   16.5 s stiffness 0.0         total  12.8, minus flat  -4.2 [ -5.1,  -3.3], good  0, worse than flat  0 | apex  4.9 | plane removed  4.8, good 11 | level included 106.2 | in the bars 80%
+   16.5 s stiffness by evidence total  12.8, minus flat  -4.2 [ -5.1,  -3.3], good  0, worse than flat  0 | apex  4.9 | plane removed  4.8, good 11 | level included 106.2 | in the bars 80%
+   16.5 s stiffness apex only   total  14.1, minus flat  -2.9 [ -3.9,  -2.0], good  0, worse than flat  4 | apex  4.9 | plane removed  5.1, good 11 | level included   nan | in the bars nan%
+   60.0 s stiffness 1.0         total  13.6, minus flat  -3.4 [ -5.8,  -1.0], good  5, worse than flat  9 | apex  2.8 | plane removed  5.6, good 12 | level included 100.1 | in the bars 75%
+   60.0 s stiffness 0.3         total   7.5, minus flat  -9.5 [-11.3,  -7.7], good 19, worse than flat  0 | apex  2.7 | plane removed  3.7, good 21 | level included  98.5 | in the bars 56%
+   60.0 s stiffness 0.1         total   7.5, minus flat  -9.5 [-10.8,  -8.2], good 22, worse than flat  0 | apex  2.6 | plane removed  2.9, good 27 | level included  98.5 | in the bars 49%
+   60.0 s stiffness 0.03        total  11.0, minus flat  -6.0 [ -7.0,  -5.0], good  4, worse than flat  0 | apex  2.9 | plane removed  3.0, good 24 | level included  99.1 | in the bars 49%
+   60.0 s stiffness 0.0         total  12.2, minus flat  -4.8 [ -5.8,  -3.8], good  2, worse than flat  0 | apex  3.0 | plane removed  3.0, good 24 | level included  99.3 | in the bars 49%
+   60.0 s stiffness by evidence total  10.9, minus flat  -6.1 [ -7.6,  -4.7], good  5, worse than flat  0 | apex  2.8 | plane removed  3.0, good 24 | level included  99.1 | in the bars 49%
+   60.0 s stiffness apex only   total  13.5, minus flat  -3.5 [ -4.5,  -2.5], good  0, worse than flat  3 | apex  2.8 | plane removed  3.3, good 23 | level included   nan | in the bars nan%
+  120.0 s stiffness 1.0         total  12.4, minus flat  -4.6 [ -7.1,  -2.1], good  8, worse than flat  8 | apex  2.8 | plane removed  5.0, good 14 | level included 103.2 | in the bars 58%
+  120.0 s stiffness 0.3         total   7.5, minus flat  -9.4 [-11.1,  -7.8], good 21, worse than flat  0 | apex  2.6 | plane removed  3.9, good 20 | level included 101.5 | in the bars 41%
+  120.0 s stiffness 0.1         total   6.8, minus flat -10.2 [-11.7,  -8.8], good 21, worse than flat  0 | apex  2.5 | plane removed  2.8, good 27 | level included 101.3 | in the bars 39%
+  120.0 s stiffness 0.03        total  10.1, minus flat  -6.8 [ -7.9,  -5.9], good 10, worse than flat  0 | apex  2.6 | plane removed  2.8, good 25 | level included 102.0 | in the bars 37%
+  120.0 s stiffness 0.0         total  12.4, minus flat  -4.6 [ -5.6,  -3.6], good  2, worse than flat  0 | apex  2.7 | plane removed  2.9, good 25 | level included 102.4 | in the bars 36%
+  120.0 s stiffness by evidence total   9.8, minus flat  -7.1 [ -9.0,  -5.5], good 12, worse than flat  0 | apex  2.6 | plane removed  2.9, good 25 | level included 102.0 | in the bars 38%
+  120.0 s stiffness apex only   total  13.4, minus flat  -3.5 [ -4.5,  -2.6], good  0, worse than flat  1 | apex  2.8 | plane removed  3.2, good 24 | level included   nan | in the bars nan%
+  300.0 s stiffness 1.0         total  12.3, minus flat  -4.7 [ -7.2,  -2.2], good 10, worse than flat  8 | apex  2.7 | plane removed  6.7, good  8 | level included 103.2 | in the bars 45%
+  300.0 s stiffness 0.3         total   7.5, minus flat  -9.5 [-11.4,  -7.7], good 20, worse than flat  0 | apex  2.6 | plane removed  3.5, good 23 | level included 101.8 | in the bars 35%
+  300.0 s stiffness 0.1         total   6.4, minus flat -10.5 [-12.2,  -9.1], good 26, worse than flat  0 | apex  2.4 | plane removed  2.9, good 25 | level included 101.5 | in the bars 22%
+  300.0 s stiffness 0.03        total   8.6, minus flat  -8.4 [ -9.6,  -7.3], good 18, worse than flat  0 | apex  2.4 | plane removed  2.7, good 26 | level included 101.9 | in the bars 19%
+  300.0 s stiffness 0.0         total  12.4, minus flat  -4.6 [ -5.6,  -3.6], good  2, worse than flat  0 | apex  2.6 | plane removed  2.8, good 25 | level included 102.6 | in the bars 20%
+  300.0 s stiffness by evidence total   8.3, minus flat  -8.7 [-10.5,  -7.1], good 17, worse than flat  0 | apex  2.5 | plane removed  2.8, good 25 | level included 101.8 | in the bars 20%
+  300.0 s stiffness apex only   total  13.5, minus flat  -3.5 [ -4.6,  -2.5], good  0, worse than flat  2 | apex  2.7 | plane removed  3.1, good 24 | level included   nan | in the bars nan%
+
+new surfaces, exp, 15 surfaces, meV. Flat map: total 12.6, apex 8.2, total with a plane removed 8.4
+   16.5 s stiffness 1.0         total  14.0, minus flat   1.4 [ -1.3,   4.1], good  0, worse than flat  9 | apex  4.7 | plane removed  7.8, good  0 | level included  46.7 | in the bars 100%
+   16.5 s stiffness 0.3         total   7.0, minus flat  -5.6 [ -7.1,  -4.0], good  7, worse than flat  1 | apex  4.5 | plane removed  5.2, good  2 | level included  44.6 | in the bars 100%
+   16.5 s stiffness 0.1         total   7.3, minus flat  -5.3 [ -6.5,  -4.1], good  4, worse than flat  0 | apex  4.5 | plane removed  4.9, good  1 | level included  45.4 | in the bars 100%
+   16.5 s stiffness 0.03        total   8.9, minus flat  -3.7 [ -4.7,  -2.7], good  0, worse than flat  0 | apex  4.7 | plane removed  4.9, good  1 | level included  46.0 | in the bars 100%
+   16.5 s stiffness 0.0         total   9.1, minus flat  -3.4 [ -4.4,  -2.5], good  0, worse than flat  0 | apex  4.7 | plane removed  4.9, good  1 | level included  46.1 | in the bars 100%
+   16.5 s stiffness by evidence total   9.1, minus flat  -3.4 [ -4.5,  -2.5], good  0, worse than flat  0 | apex  4.7 | plane removed  4.9, good  1 | level included  46.1 | in the bars 100%
+   16.5 s stiffness apex only   total  10.6, minus flat  -1.9 [ -3.0,  -1.0], good  0, worse than flat  3 | apex  4.7 | plane removed  5.3, good  1 | level included   nan | in the bars nan%
+   60.0 s stiffness 1.0         total  12.6, minus flat   0.1 [ -3.1,   2.9], good  2, worse than flat  7 | apex  2.9 | plane removed  5.5, good  5 | level included  47.3 | in the bars 99%
+   60.0 s stiffness 0.3         total   5.4, minus flat  -7.1 [ -9.3,  -5.0], good  9, worse than flat  0 | apex  2.7 | plane removed  3.7, good  7 | level included  44.9 | in the bars 96%
+   60.0 s stiffness 0.1         total   4.3, minus flat  -8.3 [-10.0,  -6.7], good 13, worse than flat  0 | apex  2.6 | plane removed  3.2, good 12 | level included  44.7 | in the bars 93%
+   60.0 s stiffness 0.03        total   7.3, minus flat  -5.3 [ -6.6,  -4.1], good  2, worse than flat  0 | apex  2.9 | plane removed  3.5, good  9 | level included  45.4 | in the bars 93%
+   60.0 s stiffness 0.0         total   8.5, minus flat  -4.1 [ -5.4,  -3.0], good  1, worse than flat  0 | apex  3.0 | plane removed  3.5, good  9 | level included  45.8 | in the bars 93%
+   60.0 s stiffness by evidence total   7.7, minus flat  -4.9 [ -6.4,  -3.5], good  2, worse than flat  0 | apex  2.9 | plane removed  3.5, good  9 | level included  45.7 | in the bars 93%
+   60.0 s stiffness apex only   total  10.0, minus flat  -2.6 [ -3.7,  -1.5], good  0, worse than flat  2 | apex  2.9 | plane removed  3.9, good  8 | level included   nan | in the bars nan%
+  120.0 s stiffness 1.0         total  11.6, minus flat  -0.9 [ -3.3,   1.5], good  1, worse than flat  6 | apex  2.7 | plane removed  4.9, good  7 | level included  55.1 | in the bars 91%
+  120.0 s stiffness 0.3         total   5.7, minus flat  -6.9 [ -8.6,  -5.1], good 10, worse than flat  0 | apex  2.6 | plane removed  3.9, good  7 | level included  52.4 | in the bars 81%
+  120.0 s stiffness 0.1         total   3.7, minus flat  -8.9 [-10.5,  -7.3], good 14, worse than flat  0 | apex  2.5 | plane removed  3.1, good 12 | level included  51.8 | in the bars 78%
+  120.0 s stiffness 0.03        total   6.4, minus flat  -6.2 [ -7.5,  -4.9], good  7, worse than flat  0 | apex  2.5 | plane removed  3.3, good 10 | level included  52.7 | in the bars 75%
+  120.0 s stiffness 0.0         total   8.7, minus flat  -3.9 [ -5.1,  -2.8], good  1, worse than flat  0 | apex  2.7 | plane removed  3.4, good 10 | level included  53.4 | in the bars 72%
+  120.0 s stiffness by evidence total   6.4, minus flat  -6.2 [ -7.8,  -4.6], good  7, worse than flat  0 | apex  2.5 | plane removed  3.4, good 10 | level included  52.8 | in the bars 75%
+  120.0 s stiffness apex only   total   9.9, minus flat  -2.6 [ -3.9,  -1.6], good  0, worse than flat  1 | apex  2.7 | plane removed  3.7, good  9 | level included   nan | in the bars nan%
+  300.0 s stiffness 1.0         total  12.0, minus flat  -0.6 [ -3.2,   1.8], good  3, worse than flat  8 | apex  2.6 | plane removed  6.7, good  1 | level included  55.8 | in the bars 81%
+  300.0 s stiffness 0.3         total   6.2, minus flat  -6.3 [ -8.1,  -4.5], good  8, worse than flat  0 | apex  2.5 | plane removed  3.7, good  9 | level included  53.7 | in the bars 69%
+  300.0 s stiffness 0.1         total   3.9, minus flat  -8.6 [-10.2,  -7.0], good 14, worse than flat  0 | apex  2.4 | plane removed  3.2, good 10 | level included  53.3 | in the bars 44%
+  300.0 s stiffness 0.03        total   4.9, minus flat  -7.7 [ -9.2,  -6.2], good 13, worse than flat  0 | apex  2.4 | plane removed  3.2, good 11 | level included  53.7 | in the bars 37%
+  300.0 s stiffness 0.0         total   8.7, minus flat  -3.9 [ -5.1,  -2.7], good  1, worse than flat  0 | apex  2.6 | plane removed  3.3, good 10 | level included  54.6 | in the bars 41%
+  300.0 s stiffness by evidence total   4.8, minus flat  -7.8 [ -9.4,  -6.2], good 12, worse than flat  0 | apex  2.4 | plane removed  3.3, good 10 | level included  53.7 | in the bars 40%
+  300.0 s stiffness apex only   total  10.0, minus flat  -2.6 [ -3.8,  -1.5], good  0, worse than flat  2 | apex  2.6 | plane removed  3.7, good  9 | level included   nan | in the bars nan%
+
+new surfaces, morse, 15 surfaces, meV. Flat map: total 21.3, apex 11.4, total with a plane removed 11.0
+   16.5 s stiffness 1.0         total  16.8, minus flat  -4.6 [ -7.8,  -1.5], good  3, worse than flat  4 | apex  5.0 | plane removed  7.8, good  3 | level included 166.3 | in the bars 86%
+   16.5 s stiffness 0.3         total  12.3, minus flat  -9.1 [-11.4,  -7.0], good  5, worse than flat  0 | apex  4.9 | plane removed  5.2, good  7 | level included 165.9 | in the bars 67%
+   16.5 s stiffness 0.1         total  14.5, minus flat  -6.8 [ -8.3,  -5.3], good  1, worse than flat  0 | apex  4.9 | plane removed  4.7, good 10 | level included 166.1 | in the bars 62%
+   16.5 s stiffness 0.03        total  16.1, minus flat  -5.2 [ -6.6,  -3.8], good  0, worse than flat  0 | apex  5.0 | plane removed  4.7, good 10 | level included 166.2 | in the bars 60%
+   16.5 s stiffness 0.0         total  16.4, minus flat  -5.0 [ -6.4,  -3.5], good  0, worse than flat  0 | apex  5.1 | plane removed  4.7, good 10 | level included 166.2 | in the bars 60%
+   16.5 s stiffness by evidence total  16.4, minus flat  -5.0 [ -6.4,  -3.5], good  0, worse than flat  0 | apex  5.1 | plane removed  4.7, good 10 | level included 166.2 | in the bars 60%
+   16.5 s stiffness apex only   total  17.5, minus flat  -3.8 [ -5.3,  -2.4], good  0, worse than flat  1 | apex  5.0 | plane removed  4.9, good 10 | level included   nan | in the bars nan%
+   60.0 s stiffness 1.0         total  14.6, minus flat  -6.8 [ -9.5,  -4.0], good  3, worse than flat  2 | apex  2.8 | plane removed  5.6, good  7 | level included 153.0 | in the bars 50%
+   60.0 s stiffness 0.3         total   9.5, minus flat -11.8 [-14.1,  -9.7], good 10, worse than flat  0 | apex  2.7 | plane removed  3.8, good 14 | level included 152.1 | in the bars 16%
+   60.0 s stiffness 0.1         total  10.7, minus flat -10.6 [-12.7,  -8.7], good  9, worse than flat  0 | apex  2.7 | plane removed  2.5, good 15 | level included 152.3 | in the bars 5%
+   60.0 s stiffness 0.03        total  14.7, minus flat  -6.7 [ -8.1,  -5.2], good  2, worse than flat  0 | apex  2.9 | plane removed  2.4, good 15 | level included 152.7 | in the bars 4%
+   60.0 s stiffness 0.0         total  15.9, minus flat  -5.5 [ -6.9,  -4.0], good  1, worse than flat  0 | apex  3.0 | plane removed  2.5, good 15 | level included 152.8 | in the bars 5%
+   60.0 s stiffness by evidence total  14.1, minus flat  -7.2 [ -9.8,  -5.0], good  3, worse than flat  0 | apex  2.8 | plane removed  2.5, good 15 | level included 152.6 | in the bars 4%
+   60.0 s stiffness apex only   total  17.0, minus flat  -4.4 [ -6.0,  -2.9], good  0, worse than flat  1 | apex  2.8 | plane removed  2.6, good 15 | level included   nan | in the bars nan%
+  120.0 s stiffness 1.0         total  13.1, minus flat  -8.2 [-11.5,  -4.8], good  7, worse than flat  2 | apex  2.8 | plane removed  5.1, good  7 | level included 151.3 | in the bars 25%
+  120.0 s stiffness 0.3         total   9.4, minus flat -12.0 [-14.2, -10.0], good 11, worse than flat  0 | apex  2.7 | plane removed  3.9, good 13 | level included 150.6 | in the bars 2%
+  120.0 s stiffness 0.1         total   9.8, minus flat -11.5 [-13.8,  -9.4], good  7, worse than flat  0 | apex  2.6 | plane removed  2.5, good 15 | level included 150.8 | in the bars 0%
+  120.0 s stiffness 0.03        total  13.9, minus flat  -7.5 [ -9.2,  -5.9], good  3, worse than flat  0 | apex  2.7 | plane removed  2.3, good 15 | level included 151.2 | in the bars 0%
+  120.0 s stiffness 0.0         total  16.0, minus flat  -5.3 [ -6.9,  -3.8], good  1, worse than flat  0 | apex  2.8 | plane removed  2.3, good 15 | level included 151.5 | in the bars 0%
+  120.0 s stiffness by evidence total  13.3, minus flat  -8.0 [-11.3,  -5.1], good  5, worse than flat  0 | apex  2.7 | plane removed  2.4, good 15 | level included 151.1 | in the bars 0%
+  120.0 s stiffness apex only   total  17.0, minus flat  -4.4 [ -5.8,  -3.0], good  0, worse than flat  0 | apex  2.8 | plane removed  2.6, good 15 | level included   nan | in the bars nan%
+  300.0 s stiffness 1.0         total  12.6, minus flat  -8.7 [-11.9,  -5.6], good  7, worse than flat  0 | apex  2.7 | plane removed  6.7, good  7 | level included 150.6 | in the bars 9%
+  300.0 s stiffness 0.3         total   8.7, minus flat -12.7 [-14.9, -10.4], good 12, worse than flat  0 | apex  2.6 | plane removed  3.2, good 14 | level included 149.8 | in the bars 0%
+  300.0 s stiffness 0.1         total   8.9, minus flat -12.4 [-14.8, -10.4], good 12, worse than flat  0 | apex  2.5 | plane removed  2.6, good 15 | level included 149.7 | in the bars 0%
+  300.0 s stiffness 0.03        total  12.3, minus flat  -9.0 [-10.8,  -7.5], good  5, worse than flat  0 | apex  2.5 | plane removed  2.2, good 15 | level included 150.1 | in the bars 0%
+  300.0 s stiffness 0.0         total  16.1, minus flat  -5.3 [ -6.8,  -3.9], good  1, worse than flat  0 | apex  2.7 | plane removed  2.2, good 15 | level included 150.6 | in the bars 0%
+  300.0 s stiffness by evidence total  11.8, minus flat  -9.6 [-12.8,  -6.9], good  5, worse than flat  0 | apex  2.5 | plane removed  2.4, good 15 | level included 149.9 | in the bars 0%
+  300.0 s stiffness apex only   total  17.0, minus flat  -4.4 [ -5.9,  -3.0], good  0, worse than flat  0 | apex  2.7 | plane removed  2.5, good 15 | level included   nan | in the bars nan%
+
+new surfaces, slopes of the bulk part three times steeper, both families, 30 surfaces, meV. Flat map: total 41.0, apex 9.8, total with a plane removed 11.0
+   16.5 s stiffness 1.0         total  21.6, minus flat -19.4 [-23.9, -15.3], good 12, worse than flat  1 | apex  5.0 | plane removed  8.3, good  5 | level included 107.4 | in the bars 92%
+   16.5 s stiffness 0.3         total  19.6, minus flat -21.4 [-24.9, -18.3], good 16, worse than flat  0 | apex  5.0 | plane removed  6.4, good  7 | level included 106.9 | in the bars 84%
+   16.5 s stiffness 0.1         total  28.6, minus flat -12.4 [-14.3, -10.6], good  2, worse than flat  0 | apex  6.1 | plane removed  6.4, good  9 | level included 110.0 | in the bars 80%
+   16.5 s stiffness 0.03        total  34.5, minus flat  -6.5 [ -7.7,  -5.5], good  0, worse than flat  0 | apex  6.9 | plane removed  6.5, good  9 | level included 112.3 | in the bars 79%
+   16.5 s stiffness 0.0         total  35.3, minus flat  -5.7 [ -6.8,  -4.7], good  0, worse than flat  0 | apex  7.0 | plane removed  6.5, good  9 | level included 112.7 | in the bars 79%
+   16.5 s stiffness by evidence total  30.0, minus flat -11.0 [-14.9,  -7.9], good  3, worse than flat  0 | apex  6.1 | plane removed  6.5, good  8 | level included 110.6 | in the bars 79%
+   16.5 s stiffness apex only   total  39.3, minus flat  -1.7 [ -2.5,  -0.9], good  0, worse than flat  7 | apex  5.0 | plane removed  6.8, good 10 | level included   nan | in the bars nan%
+   60.0 s stiffness 1.0         total  19.0, minus flat -22.0 [-26.8, -17.5], good 18, worse than flat  2 | apex  3.0 | plane removed  6.0, good 14 | level included 100.9 | in the bars 74%
+   60.0 s stiffness 0.3         total  16.4, minus flat -24.6 [-28.7, -21.0], good 20, worse than flat  0 | apex  2.9 | plane removed  4.8, good 21 | level included  99.8 | in the bars 57%
+   60.0 s stiffness 0.1         total  20.3, minus flat -20.7 [-23.8, -17.7], good 17, worse than flat  0 | apex  3.3 | plane removed  4.6, good 21 | level included 100.9 | in the bars 53%
+   60.0 s stiffness 0.03        total  32.0, minus flat  -9.0 [-10.4,  -7.7], good  0, worse than flat  0 | apex  4.7 | plane removed  4.9, good 21 | level included 104.7 | in the bars 54%
+   60.0 s stiffness 0.0         total  35.6, minus flat  -5.4 [ -6.4,  -4.5], good  0, worse than flat  0 | apex  5.2 | plane removed  4.9, good 21 | level included 106.2 | in the bars 53%
+   60.0 s stiffness by evidence total  20.8, minus flat -20.2 [-24.5, -16.2], good 16, worse than flat  0 | apex  3.2 | plane removed  4.8, good 19 | level included 101.0 | in the bars 54%
+   60.0 s stiffness apex only   total  39.2, minus flat  -1.8 [ -2.6,  -1.1], good  0, worse than flat  6 | apex  3.0 | plane removed  5.2, good 18 | level included   nan | in the bars nan%
+  120.0 s stiffness 1.0         total  18.5, minus flat -22.5 [-27.1, -18.0], good 19, worse than flat  2 | apex  2.9 | plane removed  5.3, good 15 | level included 104.0 | in the bars 59%
+  120.0 s stiffness 0.3         total  16.3, minus flat -24.7 [-28.6, -21.0], good 24, worse than flat  0 | apex  2.8 | plane removed  4.9, good 19 | level included 102.8 | in the bars 44%
+  120.0 s stiffness 0.1         total  18.2, minus flat -22.8 [-26.3, -19.6], good 20, worse than flat  0 | apex  2.8 | plane removed  4.4, good 21 | level included 103.3 | in the bars 39%
+  120.0 s stiffness 0.03        total  29.4, minus flat -11.6 [-13.4,  -9.9], good  2, worse than flat  0 | apex  3.9 | plane removed  4.7, good 21 | level included 106.9 | in the bars 37%
+  120.0 s stiffness 0.0         total  36.2, minus flat  -4.8 [ -5.7,  -3.9], good  0, worse than flat  0 | apex  4.6 | plane removed  4.8, good 21 | level included 109.5 | in the bars 36%
+  120.0 s stiffness by evidence total  18.5, minus flat -22.5 [-26.5, -18.8], good 19, worse than flat  0 | apex  2.8 | plane removed  4.7, good 19 | level included 103.3 | in the bars 40%
+  120.0 s stiffness apex only   total  39.2, minus flat  -1.8 [ -2.6,  -1.1], good  0, worse than flat  6 | apex  2.9 | plane removed  5.1, good 20 | level included   nan | in the bars nan%
+  300.0 s stiffness 1.0         total  18.0, minus flat -23.0 [-27.5, -18.3], good 18, worse than flat  1 | apex  2.8 | plane removed  7.0, good  9 | level included 103.9 | in the bars 46%
+  300.0 s stiffness 0.3         total  15.6, minus flat -25.4 [-29.3, -21.7], good 28, worse than flat  0 | apex  2.7 | plane removed  4.5, good 22 | level included 103.0 | in the bars 35%
+  300.0 s stiffness 0.1         total  16.9, minus flat -24.2 [-27.9, -20.8], good 22, worse than flat  0 | apex  2.7 | plane removed  4.4, good 20 | level included 103.2 | in the bars 23%
+  300.0 s stiffness 0.03        total  24.8, minus flat -16.2 [-18.7, -13.9], good 11, worse than flat  0 | apex  3.3 | plane removed  4.6, good 21 | level included 105.5 | in the bars 22%
+  300.0 s stiffness 0.0         total  36.3, minus flat  -4.7 [ -5.6,  -3.9], good  0, worse than flat  0 | apex  4.5 | plane removed  4.8, good 20 | level included 109.8 | in the bars 23%
+  300.0 s stiffness by evidence total  17.0, minus flat -24.0 [-27.6, -20.6], good 20, worse than flat  0 | apex  2.6 | plane removed  4.5, good 19 | level included 103.3 | in the bars 24%
+  300.0 s stiffness apex only   total  39.2, minus flat  -1.8 [ -2.7,  -1.0], good  0, worse than flat  5 | apex  2.8 | plane removed  5.1, good 20 | level included   nan | in the bars nan%
+
+new surfaces, slopes of the bulk part three times steeper, exp, 15 surfaces, meV. Flat map: total 29.3, apex 8.2, total with a plane removed 11.0
+   16.5 s stiffness 1.0         total  14.8, minus flat -14.5 [-18.7, -10.1], good  7, worse than flat  1 | apex  4.7 | plane removed  8.8, good  2 | level included  46.9 | in the bars 100%
+   16.5 s stiffness 0.3         total   9.3, minus flat -19.9 [-23.8, -15.6], good 13, worse than flat  0 | apex  4.7 | plane removed  7.6, good  0 | level included  45.6 | in the bars 100%
+   16.5 s stiffness 0.1         total  16.9, minus flat -12.3 [-14.6,  -9.9], good  2, worse than flat  0 | apex  5.8 | plane removed  8.0, good  0 | level included  49.8 | in the bars 100%
+   16.5 s stiffness 0.03        total  23.1, minus flat  -6.2 [ -7.5,  -4.9], good  0, worse than flat  0 | apex  6.7 | plane removed  8.2, good  0 | level included  53.2 | in the bars 100%
+   16.5 s stiffness 0.0         total  24.0, minus flat  -5.3 [ -6.5,  -4.1], good  0, worse than flat  0 | apex  6.8 | plane removed  8.2, good  0 | level included  53.7 | in the bars 100%
+   16.5 s stiffness by evidence total  17.8, minus flat -11.5 [-15.4,  -7.9], good  2, worse than flat  0 | apex  5.8 | plane removed  8.1, good  0 | level included  50.3 | in the bars 100%
+   16.5 s stiffness apex only   total  28.5, minus flat  -0.8 [ -1.7,   0.1], good  0, worse than flat  5 | apex  4.7 | plane removed  8.7, good  0 | level included   nan | in the bars nan%
+   60.0 s stiffness 1.0         total  12.8, minus flat -16.5 [-21.3, -11.5], good  8, worse than flat  1 | apex  2.9 | plane removed  6.3, good  7 | level included  47.3 | in the bars 99%
+   60.0 s stiffness 0.3         total   7.9, minus flat -21.4 [-25.3, -17.4], good 13, worse than flat  0 | apex  2.8 | plane removed  5.8, good  7 | level included  45.7 | in the bars 96%
+   60.0 s stiffness 0.1         total   9.1, minus flat -20.2 [-23.9, -16.1], good 14, worse than flat  0 | apex  3.1 | plane removed  6.6, good  6 | level included  46.5 | in the bars 93%
+   60.0 s stiffness 0.03        total  20.6, minus flat  -8.7 [-10.5,  -7.0], good  0, worse than flat  0 | apex  4.6 | plane removed  7.3, good  6 | level included  51.1 | in the bars 92%
+   60.0 s stiffness 0.0         total  24.4, minus flat  -4.9 [ -6.1,  -3.8], good  0, worse than flat  0 | apex  5.1 | plane removed  7.4, good  6 | level included  53.0 | in the bars 90%
+   60.0 s stiffness by evidence total  10.6, minus flat -18.7 [-22.2, -15.0], good 13, worse than flat  0 | apex  3.0 | plane removed  6.8, good  5 | level included  46.9 | in the bars 96%
+   60.0 s stiffness apex only   total  28.5, minus flat  -0.8 [ -1.8,  -0.0], good  0, worse than flat  5 | apex  2.9 | plane removed  7.8, good  3 | level included   nan | in the bars nan%
+  120.0 s stiffness 1.0         total  12.4, minus flat -16.9 [-21.3, -12.2], good  9, worse than flat  1 | apex  2.7 | plane removed  5.5, good  8 | level included  55.2 | in the bars 91%
+  120.0 s stiffness 0.3         total   8.1, minus flat -21.2 [-24.7, -17.1], good 14, worse than flat  0 | apex  2.6 | plane removed  5.9, good  6 | level included  53.2 | in the bars 81%
+  120.0 s stiffness 0.1         total   7.9, minus flat -21.4 [-24.9, -17.4], good 15, worse than flat  0 | apex  2.6 | plane removed  6.3, good  6 | level included  53.3 | in the bars 76%
+  120.0 s stiffness 0.03        total  17.9, minus flat -11.4 [-13.6,  -9.1], good  2, worse than flat  0 | apex  3.6 | plane removed  7.1, good  6 | level included  57.5 | in the bars 69%
+  120.0 s stiffness 0.0         total  25.0, minus flat  -4.3 [ -5.4,  -3.2], good  0, worse than flat  0 | apex  4.4 | plane removed  7.3, good  6 | level included  60.9 | in the bars 66%
+  120.0 s stiffness by evidence total   8.5, minus flat -20.8 [-24.3, -16.7], good 14, worse than flat  0 | apex  2.6 | plane removed  6.5, good  5 | level included  53.3 | in the bars 77%
+  120.0 s stiffness apex only   total  28.4, minus flat  -0.9 [ -2.0,  -0.0], good  0, worse than flat  5 | apex  2.7 | plane removed  7.7, good  5 | level included   nan | in the bars nan%
+  300.0 s stiffness 1.0         total  12.8, minus flat -16.5 [-21.5, -11.7], good  8, worse than flat  1 | apex  2.7 | plane removed  7.4, good  2 | level included  55.8 | in the bars 81%
+  300.0 s stiffness 0.3         total   8.2, minus flat -21.1 [-25.0, -16.9], good 15, worse than flat  0 | apex  2.5 | plane removed  5.8, good  8 | level included  54.5 | in the bars 68%
+  300.0 s stiffness 0.1         total   7.8, minus flat -21.5 [-25.0, -17.5], good 15, worse than flat  0 | apex  2.4 | plane removed  6.2, good  5 | level included  54.7 | in the bars 46%
+  300.0 s stiffness 0.03        total  13.1, minus flat -16.2 [-19.4, -12.9], good 11, worse than flat  0 | apex  3.0 | plane removed  6.9, good  6 | level included  56.8 | in the bars 43%
+  300.0 s stiffness 0.0         total  25.1, minus flat  -4.2 [ -5.3,  -3.1], good  0, worse than flat  0 | apex  4.2 | plane removed  7.3, good  5 | level included  61.8 | in the bars 43%
+  300.0 s stiffness by evidence total   7.6, minus flat -21.7 [-25.7, -17.2], good 14, worse than flat  0 | apex  2.5 | plane removed  6.3, good  5 | level included  54.6 | in the bars 48%
+  300.0 s stiffness apex only   total  28.4, minus flat  -0.9 [ -1.9,   0.1], good  0, worse than flat  5 | apex  2.7 | plane removed  7.7, good  5 | level included   nan | in the bars nan%
+
+new surfaces, slopes of the bulk part three times steeper, morse, 15 surfaces, meV. Flat map: total 52.7, apex 11.4, total with a plane removed 11.0
+   16.5 s stiffness 1.0         total  28.5, minus flat -24.3 [-31.6, -17.6], good  5, worse than flat  0 | apex  5.2 | plane removed  7.8, good  3 | level included 168.0 | in the bars 85%
+   16.5 s stiffness 0.3         total  29.8, minus flat -22.9 [-28.6, -18.2], good  3, worse than flat  0 | apex  5.3 | plane removed  5.2, good  7 | level included 168.1 | in the bars 67%
+   16.5 s stiffness 0.1         total  40.2, minus flat -12.5 [-15.5,  -9.9], good  0, worse than flat  0 | apex  6.3 | plane removed  4.7, good  9 | level included 170.2 | in the bars 61%
+   16.5 s stiffness 0.03        total  45.8, minus flat  -6.9 [ -8.8,  -5.3], good  0, worse than flat  0 | apex  7.1 | plane removed  4.7, good  9 | level included 171.4 | in the bars 59%
+   16.5 s stiffness 0.0         total  46.6, minus flat  -6.1 [ -7.8,  -4.5], good  0, worse than flat  0 | apex  7.2 | plane removed  4.7, good  9 | level included 171.6 | in the bars 59%
+   16.5 s stiffness by evidence total  42.2, minus flat -10.5 [-17.0,  -5.7], good  1, worse than flat  0 | apex  6.4 | plane removed  4.8, good  8 | level included 170.9 | in the bars 58%
+   16.5 s stiffness apex only   total  50.2, minus flat  -2.5 [ -3.7,  -1.4], good  0, worse than flat  2 | apex  5.2 | plane removed  4.9, good 10 | level included   nan | in the bars nan%
+   60.0 s stiffness 1.0         total  25.2, minus flat -27.5 [-34.5, -20.8], good 10, worse than flat  1 | apex  3.1 | plane removed  5.6, good  7 | level included 154.5 | in the bars 49%
+   60.0 s stiffness 0.3         total  24.9, minus flat -27.8 [-34.0, -22.1], good  7, worse than flat  0 | apex  3.0 | plane removed  3.8, good 14 | level included 154.0 | in the bars 19%
+   60.0 s stiffness 0.1         total  31.5, minus flat -21.2 [-26.2, -17.0], good  3, worse than flat  0 | apex  3.5 | plane removed  2.5, good 15 | level included 155.3 | in the bars 13%
+   60.0 s stiffness 0.03        total  43.4, minus flat  -9.3 [-11.4,  -7.4], good  0, worse than flat  0 | apex  4.8 | plane removed  2.5, good 15 | level included 158.3 | in the bars 15%
+   60.0 s stiffness 0.0         total  46.9, minus flat  -5.8 [ -7.3,  -4.5], good  0, worse than flat  0 | apex  5.3 | plane removed  2.5, good 15 | level included 159.3 | in the bars 16%
+   60.0 s stiffness by evidence total  31.0, minus flat -21.7 [-29.5, -15.3], good  3, worse than flat  0 | apex  3.4 | plane removed  2.9, good 14 | level included 155.1 | in the bars 13%
+   60.0 s stiffness apex only   total  50.0, minus flat  -2.8 [ -3.9,  -1.7], good  0, worse than flat  1 | apex  3.1 | plane removed  2.6, good 15 | level included   nan | in the bars nan%
+  120.0 s stiffness 1.0         total  24.7, minus flat -28.0 [-34.8, -21.1], good 10, worse than flat  1 | apex  3.1 | plane removed  5.1, good  7 | level included 152.8 | in the bars 27%
+  120.0 s stiffness 0.3         total  24.5, minus flat -28.3 [-34.5, -22.6], good 10, worse than flat  0 | apex  3.0 | plane removed  3.9, good 13 | level included 152.4 | in the bars 6%
+  120.0 s stiffness 0.1         total  28.4, minus flat -24.3 [-30.0, -19.3], good  5, worse than flat  0 | apex  3.1 | plane removed  2.5, good 15 | level included 153.3 | in the bars 3%
+  120.0 s stiffness 0.03        total  41.0, minus flat -11.8 [-14.6,  -9.3], good  0, worse than flat  0 | apex  4.1 | plane removed  2.3, good 15 | level included 156.3 | in the bars 5%
+  120.0 s stiffness 0.0         total  47.4, minus flat  -5.4 [ -6.8,  -4.1], good  0, worse than flat  0 | apex  4.8 | plane removed  2.3, good 15 | level included 158.1 | in the bars 7%
+  120.0 s stiffness by evidence total  28.5, minus flat -24.2 [-31.2, -18.2], good  5, worse than flat  0 | apex  3.0 | plane removed  2.9, good 14 | level included 153.2 | in the bars 3%
+  120.0 s stiffness apex only   total  50.0, minus flat  -2.8 [ -3.8,  -1.9], good  0, worse than flat  1 | apex  3.1 | plane removed  2.6, good 15 | level included   nan | in the bars nan%
+  300.0 s stiffness 1.0         total  23.3, minus flat -29.4 [-35.6, -23.0], good 10, worse than flat  0 | apex  3.0 | plane removed  6.7, good  7 | level included 152.0 | in the bars 10%
+  300.0 s stiffness 0.3         total  23.1, minus flat -29.6 [-35.3, -24.1], good 13, worse than flat  0 | apex  2.9 | plane removed  3.2, good 14 | level included 151.4 | in the bars 2%
+  300.0 s stiffness 0.1         total  25.9, minus flat -26.8 [-33.0, -21.4], good  7, worse than flat  0 | apex  2.9 | plane removed  2.6, good 15 | level included 151.8 | in the bars 0%
+  300.0 s stiffness 0.03        total  36.4, minus flat -16.3 [-20.2, -13.0], good  0, worse than flat  0 | apex  3.6 | plane removed  2.2, good 15 | level included 154.3 | in the bars 1%
+  300.0 s stiffness 0.0         total  47.5, minus flat  -5.3 [ -6.7,  -4.0], good  0, worse than flat  0 | apex  4.7 | plane removed  2.2, good 15 | level included 157.7 | in the bars 2%
+  300.0 s stiffness by evidence total  26.4, minus flat -26.3 [-32.2, -20.9], good  6, worse than flat  0 | apex  2.8 | plane removed  2.7, good 14 | level included 151.9 | in the bars 0%
+  300.0 s stiffness apex only   total  50.0, minus flat  -2.8 [ -3.9,  -1.8], good  0, worse than flat  0 | apex  3.0 | plane removed  2.5, good 15 | level included   nan | in the bars nan%

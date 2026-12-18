@@ -1,0 +1,295 @@
+{
+ "score": 0.20419791666666667,
+ "parse_score": 0.9007499999999999,
+ "level": 1,
+ "per_gui": {
+  "sem": 0.61259375
+ },
+ "runs": [
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "parse_gui",
+   "arg": null,
+   "ok": 0.9077,
+   "note": "F1 0.92 (P 0.96, R 0.89), type 1.00, label 0.95",
+   "error": null,
+   "parse": {
+    "precision": 0.96,
+    "recall": 0.8888888888888888,
+    "f1": 0.923076923076923,
+    "type_acc": 1.0,
+    "label_acc": 0.95,
+    "n_pred": 25,
+    "n_true": 27,
+    "score": 0.9076923076923077
+   },
+   "seconds": 13.1
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "open_gun_valve",
+   "arg": null,
+   "ok": true,
+   "note": "valve open",
+   "error": null,
+   "seconds": 24.1
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "acquire_image",
+   "arg": null,
+   "ok": true,
+   "note": "gallery 8 -> 9",
+   "error": null,
+   "seconds": 11.5
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "find_feature",
+   "arg": null,
+   "ok": false,
+   "note": "no feature in view",
+   "error": null,
+   "seconds": 4.6
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "change_magnification",
+   "arg": 5.0,
+   "ok": true,
+   "note": "magnification x5.35 (asked x5.00)",
+   "error": null,
+   "seconds": 96.8
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "maximize_focus",
+   "arg": null,
+   "ok": false,
+   "note": "defocus 40001 -> 40001 nm (needed < 5000)",
+   "error": "RuntimeError('no focus buttons found on the screen')",
+   "seconds": 53.9
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "store_image",
+   "arg": null,
+   "ok": true,
+   "note": "image_HT5kV_X65000.000um_Y65000.000um.png (HT 5.0 kV, stage 65000.000, 65000.000 um)",
+   "error": null,
+   "seconds": 7.1
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202720,
+   "level": 1,
+   "task": "run_api_sequence",
+   "arg": [
+    "sem.MoveStage(0.0649793, 0.0649703, 0.041500, 0, 0, 0)",
+    "sem.Set(\"AP_MAG\", \"53504\")",
+    "sem.Grab(0, 0, 1024, 768, 0, \"image.tif\")"
+   ],
+   "ok": false,
+   "note": "stage 65000.00, 65000.00 um (asked 64979.30, 64970.30); mag 26752 (asked 53504); images 9 -> 9",
+   "error": "NotImplementedError('call not implemented: sem.MoveStage(0.0649793, 0.0649703, 0.041500, 0, 0, 0)')",
+   "seconds": 0.0
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "parse_gui",
+   "arg": null,
+   "ok": 0.8938,
+   "note": "F1 0.96 (P 1.00, R 0.92), type 1.00, label 0.79",
+   "error": null,
+   "parse": {
+    "precision": 1.0,
+    "recall": 0.9230769230769231,
+    "f1": 0.9600000000000001,
+    "type_acc": 1.0,
+    "label_acc": 0.7931034482758621,
+    "n_pred": 48,
+    "n_true": 52,
+    "score": 0.8937931034482759
+   },
+   "seconds": 6.3
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "open_gun_valve",
+   "arg": null,
+   "ok": true,
+   "note": "valve open",
+   "error": null,
+   "seconds": 19.9
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "acquire_image",
+   "arg": null,
+   "ok": true,
+   "note": "gallery 9 -> 10",
+   "error": null,
+   "seconds": 10.9
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "find_feature",
+   "arg": null,
+   "ok": false,
+   "note": "no feature in view",
+   "error": null,
+   "seconds": 2.4
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "change_magnification",
+   "arg": 3.0,
+   "ok": true,
+   "note": "magnification x3.06 (asked x3.00)",
+   "error": null,
+   "seconds": 71.1
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "maximize_focus",
+   "arg": null,
+   "ok": false,
+   "note": "defocus 40002 -> 40002 nm (needed < 5000)",
+   "error": "RuntimeError('no focus buttons found on the screen')",
+   "seconds": 27.4
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "store_image",
+   "arg": null,
+   "ok": true,
+   "note": "image_HT5kV_X65000.000um_Y65000.000um.png (HT 5.0 kV, stage 65000.000, 65000.000 um)",
+   "error": null,
+   "seconds": 4.2
+  },
+  {
+   "gui": "sem",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202721,
+   "level": 1,
+   "task": "run_api_sequence",
+   "arg": [
+    "sem.MoveStage(0.0649947, 0.0649816, 0.041500, 0, 0, 0)",
+    "sem.Set(\"AP_WD\", 0.005919)",
+    "sem.Set(\"DP_COLUMN_CHAMBER_VALVE\", 1)",
+    "sem.Grab(0, 0, 1024, 768, 0, \"image.tif\")"
+   ],
+   "ok": false,
+   "note": "stage 65000.00, 65000.00 um (asked 64994.70, 64981.60); WD 5.8648 mm (asked 5.9191); valve closed; images 10 -> 10",
+   "error": "NotImplementedError('call not implemented: sem.MoveStage(0.0649947, 0.0649816, 0.041500, 0, 0, 0)')",
+   "seconds": 0.0
+  }
+ ]
+}

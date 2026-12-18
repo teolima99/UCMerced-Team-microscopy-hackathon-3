@@ -1,0 +1,12 @@
+ 0.1  threshold                          n= 30 visible scans   0.0  correct: all 0.00 visible nan hidden 0.00  found 0.00  err nan nm  2sd nan
+ 0.1  same-line filter, each scan alone  n= 30 visible scans   0.0  correct: all 0.02 visible nan hidden 0.02  found 0.00  err nan nm  2sd nan
+ 0.1  tracker                            n= 30 visible scans   0.0  correct: all 0.02 visible nan hidden 0.02  found 0.00  err nan nm  2sd 0.32
+ 0.2  threshold                          n= 30 visible scans   5.0  correct: all 0.02 visible 0.03 hidden 0.02  found 0.03  err 52.94 nm  2sd nan
+ 0.2  same-line filter, each scan alone  n= 30 visible scans   5.0  correct: all 0.12 visible 0.34 hidden 0.11  found 0.10  err 22.01 nm  2sd nan
+ 0.2  tracker                            n= 30 visible scans   5.0  correct: all 0.16 visible 0.23 hidden 0.15  found 0.23  err 1350.88 nm  2sd 0.63
+ 0.4  threshold                          n= 30 visible scans  39.0  correct: all 0.13 visible 0.17 hidden 0.10  found 0.00  err 48.93 nm  2sd nan
+ 0.4  same-line filter, each scan alone  n= 30 visible scans  39.0  correct: all 0.44 visible 0.87 hidden 0.05  found 0.87  err 0.33 nm  2sd nan
+ 0.4  tracker                            n= 30 visible scans  39.0  correct: all 0.79 visible 1.00 hidden 0.60  found 1.00  err 0.30 nm  2sd 0.83
+ 1.0  threshold                          n= 30 visible scans  48.0  correct: all 0.57 visible 0.87 hidden 0.15  found 0.87  err 0.21 nm  2sd nan
+ 1.0  same-line filter, each scan alone  n= 30 visible scans  48.0  correct: all 0.58 visible 0.95 hidden 0.05  found 1.00  err 0.20 nm  2sd nan
+ 1.0  tracker                            n= 30 visible scans  48.0  correct: all 0.92 visible 1.00 hidden 0.81  found 1.00  err 0.25 nm  2sd 0.91

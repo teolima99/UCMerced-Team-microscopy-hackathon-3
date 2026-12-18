@@ -1,0 +1,51 @@
+{
+ "green left out, organisers' spoils": {
+  "f1": 0.896,
+  "found": 199,
+  "spoiled": 213,
+  "false_alarms": 32,
+  "wells": 3528
+ },
+ "green left out, photos as they are": {
+  "f1": 0.0,
+  "found": 0,
+  "spoiled": 0,
+  "false_alarms": 27,
+  "wells": 3528
+ },
+ "orange left out, organisers' spoils": {
+  "f1": 0.826,
+  "found": 190,
+  "spoiled": 196,
+  "false_alarms": 74,
+  "wells": 3384
+ },
+ "orange left out, photos as they are": {
+  "f1": 0.0,
+  "found": 0,
+  "spoiled": 0,
+  "false_alarms": 84,
+  "wells": 3384
+ },
+ "blue left out, organisers' spoils": {
+  "f1": 0.824,
+  "found": 204,
+  "spoiled": 211,
+  "false_alarms": 80,
+  "wells": 3504
+ },
+ "blue left out, photos as they are": {
+  "f1": 0.0,
+  "found": 0,
+  "spoiled": 0,
+  "false_alarms": 76,
+  "wells": 3504
+ },
+ "blue left out, the real photo with a hand": {
+  "f1": 0.812,
+  "found": 13,
+  "spoiled": 16,
+  "false_alarms": 3,
+  "wells": 24
+ }
+}

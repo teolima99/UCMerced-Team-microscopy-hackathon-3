@@ -1,0 +1,7 @@
+Organisers' SrTiO3 U-Net example (STO_unet.py, unchanged, default settings), trained on our 700 development images of In2Se3, one seed.
+Best step 20000, stopped at 23000. The 150 validation images below also decided when it stopped. Not scored on the test images or on the pushed columns.
+
+Validation images, pm, mean +- spread over the images; position error = rms per axis of the inner columns
+organisers' example, seed 1   columns missed 0.06 %, position 1.21, gap +0.01 +- 0.30, in-plane -0.01 +- 0.18, outer Se to In -0.02 +- 0.15, In to middle Se -0.01 +- 0.16
+our network, one crystal      columns missed 0.01 %, position 1.04, gap -0.04 +- 0.27, in-plane -0.02 +- 0.15, outer Se to In -0.02 +- 0.14, In to middle Se +0.00 +- 0.12
+our network, varied crystals  columns missed 0.01 %, position 2.36, gap -3.27 +- 1.62, in-plane -0.01 +- 0.16, outer Se to In +0.88 +- 0.57, In to middle Se +0.25 +- 0.34

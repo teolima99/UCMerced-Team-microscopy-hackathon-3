@@ -1,0 +1,41 @@
+specimen,size_nm,patterns_from,true_angle_mrad,angle_believed_mrad,zone,patterns,match,seconds
+Au_on_holey_carbon,9.3,two-beam,0.39,0.43,-2 1 1,2,1.0 1.0,2
+Au_on_holey_carbon,9.3,multislice,2.3,1.39,-2 1 1,8,1.0 0.99 0.96 0.99 1.0 0.99 1.0 0.99,28
+Au_on_holey_carbon,12.2,two-beam,0.65,0.52,0 -2 1,3,1.0 1.0 1.0,2
+Au_on_holey_carbon,12.2,multislice,1.01,37.17,0 -2 1,8,0.88 0.72 0.81 0.64 0.98 0.88 0.98 0.89,48
+Au_on_holey_carbon,10.6,two-beam,0.03,0.03,-1 -3 0,5,1.0 1.0 1.0 1.0 1.0,4
+Au_on_holey_carbon,10.6,multislice,2.52,4.7,-1 -3 0,8,1.0 1.0 0.92 0.98 1.0 1.0 0.96 1.0,41
+Au_on_holey_carbon,9.0,two-beam,0.39,0.45,-1 2 -1,2,1.0 1.0,2
+Au_on_holey_carbon,9.0,multislice,2.78,4.45,-1 2 -1,8,0.99 0.99 0.99 0.99 0.99 0.99 0.99 0.99,27
+Au_on_holey_carbon,11.8,two-beam,0.38,0.12,-2 0 -1,3,1.0 1.0 1.0,2
+Au_on_holey_carbon,11.8,multislice,1.45,0.17,-2 0 -1,3,0.98 0.9 0.98,11
+Au_on_holey_carbon,9.3,two-beam,0.6,0.61,-1 0 3,2,1.0 1.0,1
+Au_on_holey_carbon,9.3,multislice,0.51,2.01,-1 0 3,8,1.0 0.99 1.0 1.0 1.0 1.0 1.0 1.0,17
+Au_on_holey_carbon,9.7,two-beam,0.55,0.55,-1 3 0,3,1.0 1.0 1.0,2
+Au_on_holey_carbon,9.7,multislice,2.12,0.15,-1 3 0,7,1.0 0.99 1.0 1.0 0.99 0.99 0.98,18
+Au_on_holey_carbon,11.0,two-beam,0.26,0.28,-2 -1 -2,2,1.0 1.0,1
+Au_on_holey_carbon,11.0,multislice,0.72,1.98,-3 -1 -2,8,0.98 0.97 0.98 0.98 0.98 0.97 0.98 0.99,27
+Au_on_holey_carbon,11.2,two-beam,0.26,0.51,-2 3 -1,5,1.0 1.0 1.0 1.0 1.0,4
+Au_on_holey_carbon,11.2,multislice,32.54,85.33,-2 3 -1,8,1.0 0.67 1.0 0.85 1.0 0.99 1.0 0.98,41
+Au_on_holey_carbon,10.8,two-beam,0.22,0.19,0 -1 1,4,1.0 1.0 1.0 1.0,3
+Au_on_holey_carbon,10.8,multislice,4.85,37.86,0 -1 1,8,0.98 0.99 0.82 0.97 0.81 0.97 0.81 0.97,24
+MgO_small_cubes,14.9,two-beam,0.31,0.31,0 0 -1,2,1.0 1.0,2
+MgO_small_cubes,14.9,multislice,1.86,6.72,0 0 -1,8,0.99 1.0 0.97 0.95 0.97 0.95 0.97 0.96,96
+MgO_small_cubes,14.4,two-beam,0.3,0.31,0 0 -1,2,1.0 1.0,1
+MgO_small_cubes,14.4,multislice,0.04,0.0,0 0 -1,5,0.99 0.98 0.97 0.97 0.99,103
+MgO_small_cubes,17.0,two-beam,0.07,0.01,0 0 -1,3,1.0 1.0 1.0,2
+MgO_small_cubes,17.0,multislice,0.38,1.66,0 0 -1,8,0.99 0.95 0.93 0.93 0.9 0.95 0.95 0.83,109
+MgO_small_cubes,13.9,two-beam,0.07,0.11,0 0 -1,2,1.0 1.0,1
+MgO_small_cubes,13.9,multislice,0.67,0.78,0 0 -1,2,0.99 0.98,36
+MgO_small_cubes,11.9,two-beam,0.03,0.05,0 0 -1,2,1.0 1.0,1
+MgO_small_cubes,11.9,multislice,0.1,0.11,0 0 -1,5,0.99 0.99 0.93 0.99 0.85,51
+MgO_small_cubes,14.3,two-beam,0.07,0.09,0 0 -1,3,1.0 1.0 1.0,3
+MgO_small_cubes,14.3,multislice,6.01,6.51,0 0 -1,8,1.0 0.97 0.94 0.98 0.97 0.85 0.98 0.95,138
+MgO_small_cubes,9.9,two-beam,0.01,0.0,0 0 -1,3,1.0 1.0 1.0,2
+MgO_small_cubes,9.9,multislice,2.06,0.3,0 0 -1,5,1.0 1.0 0.97 1.0 0.99,51
+MgO_small_cubes,11.5,two-beam,0.05,0.02,0 0 -1,3,1.0 1.0 1.0,3
+MgO_small_cubes,11.5,multislice,3.03,5.93,0 0 -1,8,0.99 0.98 0.97 0.98 0.98 0.98 0.98 0.98,97
+MgO_small_cubes,9.8,two-beam,0.22,0.22,0 0 -1,2,1.0 1.0,2
+MgO_small_cubes,9.8,multislice,2.74,0.5,0 0 -1,4,0.99 0.99 0.99 0.92,37
+MgO_small_cubes,12.1,two-beam,0.04,0.0,0 0 -1,3,1.0 1.0 1.0,2
+MgO_small_cubes,12.1,multislice,0.1,0.1,0 0 -1,3,0.98 0.99 1.0,47

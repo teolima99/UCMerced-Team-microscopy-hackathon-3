@@ -1,0 +1,43 @@
+{
+  "shape": [
+    64,
+    128,
+    40000
+  ],
+  "source_file": "instfreq.npy",
+  "sample_rate_Hz": 10000000.0,
+  "light_onset_bin": 4000,
+  "baseline_bins": [
+    3000,
+    4000
+  ],
+  "window_bins": {
+    "early": [
+      4000,
+      5500
+    ],
+    "mid": [
+      5500,
+      9500
+    ],
+    "late": [
+      9500,
+      18000
+    ],
+    "dip_timing": [
+      4000,
+      6500
+    ]
+  },
+  "dip_smoothing_samples": 21,
+  "orientation_code": 0,
+  "orientation_scores": [
+    1.219787899183674,
+    0.09470648024800274,
+    0.03354953320923152,
+    0.07900375917524273
+  ],
+  "dip_vs_provided_shift_pearson": 0.9866092733597269,
+  "timing_vs_provided_tfp_pearson": -0.23317862582394697,
+  "timing_note": "Raw window-relative dip timing is not the supplied TFP definition or a PL lifetime."
+}

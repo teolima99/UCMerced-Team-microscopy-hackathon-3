@@ -1,0 +1,544 @@
+{
+ "score": 0.8676899515064654,
+ "tasks": {
+  "tem_autofocus": {
+   "score": 0.9252833680314595,
+   "success_rate": 1.0,
+   "mean_seconds": 24.224999999999998,
+   "runs": [
+    {
+     "seed": 601,
+     "ok": true,
+     "seconds": 31.6,
+     "error": null,
+     "defocus_nm": -9.418935627350834
+    },
+    {
+     "seed": 602,
+     "ok": true,
+     "seconds": 27.7,
+     "error": null,
+     "defocus_nm": 7.682388225920081
+    },
+    {
+     "seed": 603,
+     "ok": true,
+     "seconds": 23.8,
+     "error": null,
+     "defocus_nm": 12.834869684167655
+    },
+    {
+     "seed": 604,
+     "ok": true,
+     "seconds": 23.5,
+     "error": null,
+     "defocus_nm": -5.357240286502496
+    },
+    {
+     "seed": 605,
+     "ok": true,
+     "seconds": 21.2,
+     "error": null,
+     "defocus_nm": -14.110549723735545
+    },
+    {
+     "seed": 606,
+     "ok": true,
+     "seconds": 16.5,
+     "error": null,
+     "defocus_nm": 11.678286940942737
+    },
+    {
+     "seed": 607,
+     "ok": true,
+     "seconds": 16.3,
+     "error": null,
+     "defocus_nm": -5.596708017841561
+    },
+    {
+     "seed": 608,
+     "ok": true,
+     "seconds": 19.0,
+     "error": null,
+     "defocus_nm": -3.6566560174529004
+    },
+    {
+     "seed": 609,
+     "ok": true,
+     "seconds": 26.1,
+     "error": null,
+     "defocus_nm": -4.573174323694997
+    },
+    {
+     "seed": 610,
+     "ok": true,
+     "seconds": 28.5,
+     "error": null,
+     "defocus_nm": 11.344436597562398
+    },
+    {
+     "seed": 611,
+     "ok": true,
+     "seconds": 27.5,
+     "error": null,
+     "defocus_nm": 6.158018673737109
+    },
+    {
+     "seed": 612,
+     "ok": true,
+     "seconds": 29.0,
+     "error": null,
+     "defocus_nm": -13.881429388508629
+    }
+   ]
+  },
+  "eucentric_height": {
+   "score": 0.9099181073703367,
+   "success_rate": 1.0,
+   "mean_seconds": 29.699999999999992,
+   "runs": [
+    {
+     "seed": 601,
+     "ok": true,
+     "seconds": 34.8,
+     "error": null,
+     "start_um": 10.466288230475039,
+     "end_um": -0.02148333862678342
+    },
+    {
+     "seed": 602,
+     "ok": true,
+     "seconds": 24.9,
+     "error": null,
+     "start_um": -8.444115378102287,
+     "end_um": 0.024610168169008517
+    },
+    {
+     "seed": 603,
+     "ok": true,
+     "seconds": 27.9,
+     "error": null,
+     "start_um": 11.872878613695503,
+     "end_um": 0.0037712041916950767
+    },
+    {
+     "seed": 604,
+     "ok": true,
+     "seconds": 27.7,
+     "error": null,
+     "start_um": 10.52788110114634,
+     "end_um": 0.012700579475573903
+    },
+    {
+     "seed": 605,
+     "ok": true,
+     "seconds": 20.2,
+     "error": null,
+     "start_um": -10.981944135460072,
+     "end_um": 0.25091201151010445
+    },
+    {
+     "seed": 606,
+     "ok": true,
+     "seconds": 26.1,
+     "error": null,
+     "start_um": 14.31543165484909,
+     "end_um": 0.009218810690818202
+    },
+    {
+     "seed": 607,
+     "ok": true,
+     "seconds": 34.0,
+     "error": null,
+     "start_um": -8.394637493602932,
+     "end_um": 0.006080343083560535
+    },
+    {
+     "seed": 608,
+     "ok": true,
+     "seconds": 24.0,
+     "error": null,
+     "start_um": -5.497186460299417,
+     "end_um": 0.011411573461858282
+    },
+    {
+     "seed": 609,
+     "ok": true,
+     "seconds": 26.9,
+     "error": null,
+     "start_um": 9.684459249093198,
+     "end_um": -0.005070846812806451
+    },
+    {
+     "seed": 610,
+     "ok": true,
+     "seconds": 31.8,
+     "error": null,
+     "start_um": 7.403199704387226,
+     "end_um": 0.0014617994182071214
+    },
+    {
+     "seed": 611,
+     "ok": true,
+     "seconds": 34.7,
+     "error": null,
+     "start_um": 7.632067047036253,
+     "end_um": 0.007263762293913345
+    },
+    {
+     "seed": 612,
+     "ok": true,
+     "seconds": 43.4,
+     "error": null,
+     "start_um": -14.16237490125932,
+     "end_um": -0.026764147837610608
+    }
+   ]
+  },
+  "center_c2_aperture": {
+   "score": 0.8768511301636789,
+   "success_rate": 1.0,
+   "mean_seconds": 42.13333333333333,
+   "runs": [
+    {
+     "seed": 601,
+     "ok": true,
+     "seconds": 46.1,
+     "error": null,
+     "start": 0.4254832168808208,
+     "end": 0.0026095922431953644
+    },
+    {
+     "seed": 602,
+     "ok": true,
+     "seconds": 37.6,
+     "error": null,
+     "start": 0.2879548213933595,
+     "end": 0.0028397636000694806
+    },
+    {
+     "seed": 603,
+     "ok": true,
+     "seconds": 39.9,
+     "error": null,
+     "start": 0.30835673694731675,
+     "end": 0.002361114205026493
+    },
+    {
+     "seed": 604,
+     "ok": true,
+     "seconds": 50.7,
+     "error": null,
+     "start": 0.27995573710650207,
+     "end": 0.0022069064112075613
+    },
+    {
+     "seed": 605,
+     "ok": true,
+     "seconds": 40.7,
+     "error": null,
+     "start": 0.37546208234969525,
+     "end": 0.00308567587472334
+    },
+    {
+     "seed": 606,
+     "ok": true,
+     "seconds": 37.9,
+     "error": null,
+     "start": 0.4256639552023263,
+     "end": 0.0014620465726583834
+    },
+    {
+     "seed": 607,
+     "ok": true,
+     "seconds": 33.8,
+     "error": null,
+     "start": 0.30757356309797623,
+     "end": 0.0023699081803649105
+    },
+    {
+     "seed": 608,
+     "ok": true,
+     "seconds": 36.4,
+     "error": null,
+     "start": 0.35128213907126343,
+     "end": 0.0015529967433603191
+    },
+    {
+     "seed": 609,
+     "ok": true,
+     "seconds": 42.7,
+     "error": null,
+     "start": 0.4480740574956871,
+     "end": 0.0029054942628159806
+    },
+    {
+     "seed": 610,
+     "ok": true,
+     "seconds": 44.5,
+     "error": null,
+     "start": 0.3147934015584178,
+     "end": 0.0030962452206984015
+    },
+    {
+     "seed": 611,
+     "ok": true,
+     "seconds": 45.1,
+     "error": null,
+     "start": 0.2846701646689326,
+     "end": 0.003213508918222742
+    },
+    {
+     "seed": 612,
+     "ok": true,
+     "seconds": 50.2,
+     "error": null,
+     "start": 0.28285839310614397,
+     "end": 0.0028248602474653197
+    }
+   ]
+  },
+  "find_particles": {
+   "score": 0.8108473354655615,
+   "success_rate": 1.0,
+   "mean_seconds": 69.98333333333333,
+   "runs": [
+    {
+     "seed": 601,
+     "ok": true,
+     "seconds": 99.5,
+     "error": null,
+     "true": 45,
+     "found": 46,
+     "matched": 38,
+     "f1": 0.8351648351648352
+    },
+    {
+     "seed": 602,
+     "ok": true,
+     "seconds": 78.7,
+     "error": null,
+     "true": 48,
+     "found": 47,
+     "matched": 41,
+     "f1": 0.8631578947368421
+    },
+    {
+     "seed": 603,
+     "ok": true,
+     "seconds": 78.8,
+     "error": null,
+     "true": 457,
+     "found": 417,
+     "matched": 400,
+     "f1": 0.9153318077803204
+    },
+    {
+     "seed": 604,
+     "ok": true,
+     "seconds": 56.6,
+     "error": null,
+     "true": 154,
+     "found": 125,
+     "matched": 114,
+     "f1": 0.8172043010752688
+    },
+    {
+     "seed": 605,
+     "ok": true,
+     "seconds": 54.8,
+     "error": null,
+     "true": 46,
+     "found": 39,
+     "matched": 33,
+     "f1": 0.776470588235294
+    },
+    {
+     "seed": 606,
+     "ok": true,
+     "seconds": 63.9,
+     "error": null,
+     "true": 159,
+     "found": 134,
+     "matched": 116,
+     "f1": 0.7918088737201364
+    },
+    {
+     "seed": 607,
+     "ok": true,
+     "seconds": 56.0,
+     "error": null,
+     "true": 418,
+     "found": 382,
+     "matched": 369,
+     "f1": 0.9225000000000001
+    },
+    {
+     "seed": 608,
+     "ok": true,
+     "seconds": 66.0,
+     "error": null,
+     "true": 427,
+     "found": 380,
+     "matched": 369,
+     "f1": 0.9144981412639404
+    },
+    {
+     "seed": 609,
+     "ok": true,
+     "seconds": 68.5,
+     "error": null,
+     "true": 152,
+     "found": 136,
+     "matched": 120,
+     "f1": 0.8333333333333333
+    },
+    {
+     "seed": 610,
+     "ok": true,
+     "seconds": 78.1,
+     "error": null,
+     "true": 419,
+     "found": 372,
+     "matched": 356,
+     "f1": 0.9001264222503161
+    },
+    {
+     "seed": 611,
+     "ok": true,
+     "seconds": 73.7,
+     "error": null,
+     "true": 453,
+     "found": 400,
+     "matched": 388,
+     "f1": 0.9097303634232122
+    },
+    {
+     "seed": 612,
+     "ok": true,
+     "seconds": 65.2,
+     "error": null,
+     "true": 313,
+     "found": 373,
+     "matched": 296,
+     "f1": 0.8629737609329445
+    }
+   ]
+  },
+  "raster_count": {
+   "score": 0.8155498165012913,
+   "success_rate": 1.0,
+   "mean_seconds": 67.85000000000001,
+   "runs": [
+    {
+     "seed": 601,
+     "ok": true,
+     "seconds": 80.7,
+     "error": null,
+     "true": 239,
+     "count": 239,
+     "relative_error": 0.0
+    },
+    {
+     "seed": 602,
+     "ok": true,
+     "seconds": 88.5,
+     "error": null,
+     "true": 216,
+     "count": 213,
+     "relative_error": 0.013888888888888888
+    },
+    {
+     "seed": 603,
+     "ok": true,
+     "seconds": 90.1,
+     "error": null,
+     "true": 237,
+     "count": 234,
+     "relative_error": 0.012658227848101266
+    },
+    {
+     "seed": 604,
+     "ok": true,
+     "seconds": 76.5,
+     "error": null,
+     "true": 227,
+     "count": 225,
+     "relative_error": 0.00881057268722467
+    },
+    {
+     "seed": 605,
+     "ok": true,
+     "seconds": 81.4,
+     "error": null,
+     "true": 214,
+     "count": 212,
+     "relative_error": 0.009345794392523364
+    },
+    {
+     "seed": 606,
+     "ok": true,
+     "seconds": 52.7,
+     "error": null,
+     "true": 213,
+     "count": 214,
+     "relative_error": 0.004694835680751174
+    },
+    {
+     "seed": 607,
+     "ok": true,
+     "seconds": 60.3,
+     "error": null,
+     "true": 233,
+     "count": 231,
+     "relative_error": 0.008583690987124463
+    },
+    {
+     "seed": 608,
+     "ok": true,
+     "seconds": 58.6,
+     "error": null,
+     "true": 227,
+     "count": 226,
+     "relative_error": 0.004405286343612335
+    },
+    {
+     "seed": 609,
+     "ok": true,
+     "seconds": 55.2,
+     "error": null,
+     "true": 214,
+     "count": 214,
+     "relative_error": 0.0
+    },
+    {
+     "seed": 610,
+     "ok": true,
+     "seconds": 52.1,
+     "error": null,
+     "true": 243,
+     "count": 240,
+     "relative_error": 0.012345679012345678
+    },
+    {
+     "seed": 611,
+     "ok": true,
+     "seconds": 59.7,
+     "error": null,
+     "true": 248,
+     "count": 244,
+     "relative_error": 0.016129032258064516
+    },
+    {
+     "seed": 612,
+     "ok": true,
+     "seconds": 58.4,
+     "error": null,
+     "true": 230,
+     "count": 231,
+     "relative_error": 0.004347826086956522
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,96 @@
+frozen parameters (prior, unc, smooth) [0.02, 0.0, 3] 
+
+Are the numbers the time order? Correlation of whole images
+   001-093      80 files of (200, 300): 1 apart 0.98, 2 apart 0.97, 5 apart 0.93, 10 apart 0.85, 20 apart 0.65; most similar image at most 2 numbers away: 98% (by chance 4%); neighbours below 0.5: none; best match with a tuning image: 0.87 (334 images)
+   002-052 (2)  46 files of (200, 300): 1 apart 0.82, 2 apart 0.62, 5 apart 0.28, 10 apart 0.06, 20 apart -0.03; most similar image at most 2 numbers away: 100% (by chance 8%); neighbours below 0.5: ['24-26 (0.36)', '44-45 (0.49)']; best match with a tuning image: 0.66 (334 images)
+   02-33        27 files of (256, 256): 1 apart 0.88, 2 apart 0.77, 5 apart 0.65, 10 apart 0.44, 20 apart 0.19; most similar image at most 2 numbers away: 100% (by chance 12%); neighbours below 0.5: ['14-15 (0.06)', '18-19 (0.44)']; best match with a tuning image: no tuning image has this size
+
+001-093, 3 lines cut at top and bottom: 1 sequence(s), 79 frames planned. Mean squared error x 0.001 on the lines not measured
+                                                 15%     25%     40%     50%
+copy the last frame, measure nothing           2.016   2.016   2.016   2.016
+random lines                                   1.320   0.788   0.505   0.402
+even lines, always the same                    0.643   0.424   0.316   0.268
+even lines, shifted every other frame          0.610   0.428   0.321   0.279
+one fixed plan from the tuning recordings      0.648   0.421   0.339   0.307
+planned from frame 1, never renewed            0.737   0.512   0.384   0.351
+PLANNED AGAIN FOR EVERY FRAME                  0.438   0.312   0.243   0.213
+limit: planned on the frame itself             0.273   0.158   0.078   0.052
+   15%: planned / even 0.68 (95 % range 0.60-0.78; blocks of 12 frames 0.60-0.77), median of the frames 0.62, better in 97% of 79; first half 0.74, second half 0.59; against shifted even lines 0.72; even lines need 21%; worst frame 036.gwy.tiff 1.15
+   25%: planned / even 0.74 (95 % range 0.63-0.85; blocks of 12 frames 0.63-0.85), median of the frames 0.62, better in 96% of 79; first half 0.80, second half 0.60; against shifted even lines 0.73; even lines need 33%; worst frame 010.gwy.tiff 1.28
+   40%: planned / even 0.77 (95 % range 0.53-1.02; blocks of 12 frames 0.53-1.02), median of the frames 0.52, better in 97% of 79; first half 0.89, second half 0.49; against shifted even lines 0.76; even lines need 48%; worst frame 036.gwy.tiff 1.66
+   50%: planned / even 0.79 (95 % range 0.46-1.10; blocks of 12 frames 0.46-1.12), median of the frames 0.44, better in 97% of 79; first half 0.95, second half 0.42; against shifted even lines 0.76; even lines need 61%; worst frame 036.gwy.tiff 1.74
+
+002-052 (2), 3 lines cut at top and bottom: 1 sequence(s), 45 frames planned. Mean squared error x 0.001 on the lines not measured
+                                                 15%     25%     40%     50%
+copy the last frame, measure nothing          19.622  19.622  19.622  19.622
+random lines                                   3.028   1.798   1.067   0.930
+even lines, always the same                    1.452   0.880   0.618   0.503
+even lines, shifted every other frame          1.482   0.918   0.644   0.526
+one fixed plan from the tuning recordings      1.513   0.983   0.723   0.644
+planned from frame 1, never renewed            1.515   0.939   0.661   0.610
+PLANNED AGAIN FOR EVERY FRAME                  1.372   0.856   0.577   0.491
+limit: planned on the frame itself             1.009   0.608   0.359   0.274
+   15%: planned / even 0.94 (95 % range 0.91-0.99; blocks of 12 frames 0.91-0.99), median of the frames 0.94, better in 64% of 45; first half 0.98, second half 0.92; against shifted even lines 0.93; even lines need 16%; worst frame 006.gwy (2).tiff 1.15
+   25%: planned / even 0.97 (95 % range 0.89-1.04; blocks of 12 frames 0.89-1.04), median of the frames 0.97, better in 60% of 45; first half 1.03, second half 0.94; against shifted even lines 0.93; even lines need 26%; worst frame 008.gwy (2).tiff 1.31
+   40%: planned / even 0.93 (95 % range 0.84-1.04; blocks of 12 frames 0.84-1.05), median of the frames 0.96, better in 64% of 45; first half 1.05, second half 0.87; against shifted even lines 0.90; even lines need 42%; worst frame 008.gwy (2).tiff 1.47
+   50%: planned / even 0.98 (95 % range 0.89-1.09; blocks of 12 frames 0.89-1.11), median of the frames 1.00, better in 51% of 45; first half 1.09, second half 0.91; against shifted even lines 0.93; even lines need 51%; worst frame 009.gwy (2).tiff 1.50
+
+02-33, 3 lines cut at top and bottom: 1 sequence(s), 26 frames planned. Mean squared error x 0.001 on the lines not measured
+                                                 15%     25%     40%     50%
+copy the last frame, measure nothing           7.200   7.200   7.200   7.200
+random lines                                   1.260   0.624   0.401   0.371
+even lines, always the same                    0.568   0.403   0.318   0.282
+even lines, shifted every other frame          0.577   0.409   0.323   0.319
+one fixed plan from the tuning recordings      0.580   0.400   0.378   0.393
+planned from frame 1, never renewed            0.601   0.460   0.437   0.395
+PLANNED AGAIN FOR EVERY FRAME                  0.535   0.351   0.308   0.321
+limit: planned on the frame itself             0.199   0.108   0.056   0.044
+   15%: planned / even 0.94 (95 % range 0.73-1.21; blocks of 12 frames 0.92-1.18), median of the frames 0.70, better in 85% of 26; first half 0.96, second half 0.92; against shifted even lines 0.93; even lines need 16%; worst frame 15.gwy.tiff 2.57
+   25%: planned / even 0.87 (95 % range 0.72-1.15; blocks of 12 frames 0.86-1.13), median of the frames 0.69, better in 85% of 26; first half 0.93, second half 0.83; against shifted even lines 0.86; even lines need 28%; worst frame 15.gwy.tiff 2.47
+   40%: planned / even 0.97 (95 % range 0.72-1.30; blocks of 12 frames 0.95-1.27), median of the frames 0.63, better in 81% of 26; first half 0.99, second half 0.95; against shifted even lines 0.95; even lines need 42%; worst frame 15.gwy.tiff 3.19
+   50%: planned / even 1.14 (95 % range 0.76-1.49; blocks of 12 frames 1.01-1.41), median of the frames 0.55, better in 77% of 26; first half 1.10, second half 1.16; against shifted even lines 1.01; even lines need 47%; worst frame 15.gwy.tiff 3.97
+
+001-093, 0 lines cut at top and bottom: 1 sequence(s), 79 frames planned. Mean squared error x 0.001 on the lines not measured
+                                                 15%     25%     40%     50%
+copy the last frame, measure nothing           1.993   1.993   1.993   1.993
+random lines                                   1.424   0.768   0.533   0.471
+even lines, always the same                    0.745   0.475   0.359   0.296
+even lines, shifted every other frame          0.730   0.490   0.373   0.310
+one fixed plan from the tuning recordings      0.628   0.408   0.331   0.300
+planned from frame 1, never renewed            1.077   0.611   0.512   0.480
+PLANNED AGAIN FOR EVERY FRAME                  0.460   0.338   0.230   0.194
+limit: planned on the frame itself             0.265   0.150   0.075   0.048
+   15%: planned / even 0.62 (95 % range 0.55-0.70; blocks of 12 frames 0.54-0.72), median of the frames 0.60, better in 100% of 79; first half 0.70, second half 0.52; against shifted even lines 0.63; even lines need 23%; worst frame 017.gwy.tiff 0.98
+   25%: planned / even 0.71 (95 % range 0.58-0.85; blocks of 12 frames 0.59-0.87), median of the frames 0.58, better in 94% of 79; first half 0.83, second half 0.54; against shifted even lines 0.69; even lines need 33%; worst frame 077.gwy.tiff 1.89
+   40%: planned / even 0.64 (95 % range 0.42-0.87; blocks of 12 frames 0.41-0.91), median of the frames 0.50, better in 97% of 79; first half 0.84, second half 0.35; against shifted even lines 0.62; even lines need 55%; worst frame 036.gwy.tiff 1.36
+   50%: planned / even 0.66 (95 % range 0.39-0.89; blocks of 12 frames 0.37-0.91), median of the frames 0.40, better in 95% of 79; first half 0.84, second half 0.31; against shifted even lines 0.63; even lines need 67%; worst frame 004.gwy.tiff 1.51
+
+002-052 (2), 0 lines cut at top and bottom: 1 sequence(s), 45 frames planned. Mean squared error x 0.001 on the lines not measured
+                                                 15%     25%     40%     50%
+copy the last frame, measure nothing          19.713  19.713  19.713  19.713
+random lines                                   3.614   2.331   1.628   1.377
+even lines, always the same                    2.281   1.306   0.944   0.680
+even lines, shifted every other frame          2.510   1.462   1.047   0.779
+one fixed plan from the tuning recordings      1.580   1.031   0.757   0.701
+planned from frame 1, never renewed            1.908   1.067   0.718   0.610
+PLANNED AGAIN FOR EVERY FRAME                  1.619   0.918   0.616   0.531
+limit: planned on the frame itself             1.060   0.620   0.372   0.280
+   15%: planned / even 0.71 (95 % range 0.66-0.81; blocks of 12 frames 0.69-0.83), median of the frames 0.75, better in 98% of 45; first half 0.73, second half 0.70; against shifted even lines 0.65; even lines need 19%; worst frame 018.gwy (2).tiff 1.06
+   25%: planned / even 0.70 (95 % range 0.65-0.81; blocks of 12 frames 0.67-0.83), median of the frames 0.72, better in 91% of 45; first half 0.78, second half 0.66; against shifted even lines 0.63; even lines need 32%; worst frame 014.gwy (2).tiff 1.06
+   40%: planned / even 0.65 (95 % range 0.61-0.77; blocks of 12 frames 0.61-0.81), median of the frames 0.65, better in 93% of 45; first half 0.77, second half 0.60; against shifted even lines 0.59; even lines need 48%; worst frame 008.gwy (2).tiff 1.16
+   50%: planned / even 0.78 (95 % range 0.73-0.91; blocks of 12 frames 0.72-0.96), median of the frames 0.78, better in 84% of 45; first half 0.93, second half 0.71; against shifted even lines 0.68; even lines need 63%; worst frame 008.gwy (2).tiff 1.33
+
+02-33, 0 lines cut at top and bottom: 1 sequence(s), 26 frames planned. Mean squared error x 0.001 on the lines not measured
+                                                 15%     25%     40%     50%
+copy the last frame, measure nothing           7.067   7.067   7.067   7.067
+random lines                                   1.333   0.727   0.581   0.476
+even lines, always the same                    0.789   0.485   0.404   0.346
+even lines, shifted every other frame          0.763   0.514   0.437   0.340
+one fixed plan from the tuning recordings      0.616   0.438   0.457   0.419
+planned from frame 1, never renewed            0.907   0.625   0.583   0.612
+PLANNED AGAIN FOR EVERY FRAME                  0.510   0.383   0.394   0.275
+limit: planned on the frame itself             0.203   0.099   0.051   0.042
+   15%: planned / even 0.65 (95 % range 0.53-1.09; blocks of 12 frames 0.59-1.05), median of the frames 0.64, better in 88% of 26; first half 0.89, second half 0.53; against shifted even lines 0.67; even lines need 21%; worst frame 15.gwy.tiff 2.75
+   25%: planned / even 0.79 (95 % range 0.68-1.05; blocks of 12 frames 0.79-1.05), median of the frames 0.68, better in 81% of 26; first half 0.83, second half 0.77; against shifted even lines 0.75; even lines need 31%; worst frame 15.gwy.tiff 1.61
+   40%: planned / even 0.98 (95 % range 0.72-1.48; blocks of 12 frames 0.97-1.46), median of the frames 0.60, better in 77% of 26; first half 1.11, second half 0.92; against shifted even lines 0.90; even lines need 40%; worst frame 14.gwy.tiff 2.75
+   50%: planned / even 0.79 (95 % range 0.63-1.21; blocks of 12 frames 0.77-1.14), median of the frames 0.55, better in 85% of 26; first half 0.93, second half 0.74; against shifted even lines 0.81; even lines need 57%; worst frame 15.gwy.tiff 2.65

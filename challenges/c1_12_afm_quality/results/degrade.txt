@@ -1,0 +1,44 @@
+check, simulated pair without fault against the real scan (mean of 40):
+   noise_nm           real 0.0523  simulated 0.0578
+   sharp              real -2.2427  simulated -2.2420
+   lag_nm             real 4.2944  simulated 4.2852
+   detail_nm          real 5.9039  simulated 5.8129
+   fb_corr            real 0.9009  simulated 0.9009
+   rms_nm             real 0.1862  simulated 0.1860
+   floor              real -27.3764  simulated -27.3943
+   old_score          real 73.7637  simulated 73.2417
+   old_score_levelled real 69.6995  simulated 76.7903
+
+mean change, in units of the scan-to-scan spread of the real scans
+fault                 noise_nm       sharp      lag_nm   detail_nm     fb_corr      rms_nm       floor   old_score old_score_l
+noise         1.1          1.9         0.0        -0.0         2.1        -2.2         1.1         2.0        -0.1        -2.3
+noise        1.25          4.8        -0.0         0.0         4.3        -5.7         2.9         4.7        -0.3        -5.7
+noise         1.5          9.7         0.0        -0.1         7.2       -11.8         6.4         8.7        -0.7       -10.9
+noise           2         19.4         0.1         0.0        12.8       -24.3        14.8        15.4        -1.4       -19.7
+noise           3         38.6        -0.1         0.1        22.9       -46.7        36.0        25.3        -2.7       -32.0
+blunt           2          0.0        -0.0         0.0         0.2        -0.0         0.0        -0.0        -0.0        -0.0
+blunt           5          0.0        -0.8        -0.0         0.7        -0.0        -0.1         0.0        -0.0        -0.0
+blunt          10          0.1        -2.5        -0.0         2.0        -0.2        -0.7         0.4        -0.0         0.0
+blunt          20          0.0        -7.1        -0.1         5.0        -0.7        -3.2         0.2        -0.0        -0.2
+blunt          40          0.1       -16.9        -0.0         9.4        -1.9        -8.1        -0.7        -0.1        -0.9
+blunt          80          0.1       -31.8        -0.0        17.0        -3.8       -14.6        -1.8        -0.3        -2.5
+delay           1          0.1        -0.0        41.4         1.1        -0.5        -2.5        -0.3        -0.0        -0.7
+delay           2          0.0        -0.0        76.5         2.7        -2.0        -7.4        -0.8        -0.1        -2.9
+delay           4          0.0        -0.0       132.3         6.7        -6.5       -17.2        -1.4        -0.4        -9.9
+delay           8          0.0        -0.2       221.8        13.7       -17.0       -31.0        -2.1        -0.9       -22.0
+double tip    0.4          0.0         0.3         0.0        -0.5        -0.7        -3.2         0.8        -0.1        -1.0
+double tip    0.2          0.1         0.9        -0.1        -1.8        -2.4        -9.6         2.0        -0.1        -3.1
+double tip      0          0.0         1.6        -0.1        -2.7        -3.9       -14.3         2.7        -0.2        -5.1
+flat tip        2          0.0        -9.4        -0.1         5.7        -1.3        -5.5         1.4        -0.1        -0.9
+flat tip        5          0.0       -31.8        -0.1        10.1        -4.4       -16.1         0.1        -0.3        -4.1
+flat tip       10          0.0       -38.1        -0.2        25.7        -9.7       -28.2        -1.4        -0.7       -12.2
+flat tip       20          0.1       -43.7        -0.5        48.1       -16.0       -37.7        -2.3        -1.0       -22.0
+
+alarm against the first three scans of the session; limit = 3 x spread of scans 4-8 in Albert and Bob 1; scans 4-8 of the other three sessions
+   noise_nm           limit 0.0168  no fault (real):0% noise 1.1:0% noise 1.25:7% noise 1.5:100% noise 2:100% noise 3:100% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:0% blunt 40:0% blunt 80:0% delay 1:0% delay 2:0% delay 4:0% delay 8:0% double tip 0.4:0% double tip 0.2:0% double tip 0:0% flat tip 2:0% flat tip 5:0% flat tip 10:0% flat tip 20:0%
+   sharp              limit 0.4282  no fault (real):0% noise 1.1:0% noise 1.25:0% noise 1.5:0% noise 2:0% noise 3:0% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:100% blunt 40:100% blunt 80:100% delay 1:0% delay 2:0% delay 4:0% delay 8:0% double tip 0.4:0% double tip 0.2:0% double tip 0:0% flat tip 2:100% flat tip 5:100% flat tip 10:100% flat tip 20:100%
+   fb_corr            limit 0.0487  no fault (real):0% noise 1.1:0% noise 1.25:7% noise 1.5:100% noise 2:100% noise 3:100% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:0% blunt 40:0% blunt 80:0% delay 1:0% delay 2:0% delay 4:73% delay 8:100% double tip 0.4:0% double tip 0.2:0% double tip 0:0% flat tip 2:0% flat tip 5:0% flat tip 10:100% flat tip 20:100%
+   rms_nm             limit 0.0070  no fault (real):0% noise 1.1:0% noise 1.25:0% noise 1.5:0% noise 2:0% noise 3:0% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:33% blunt 40:100% blunt 80:100% delay 1:0% delay 2:100% delay 4:100% delay 8:100% double tip 0.4:20% double tip 0.2:100% double tip 0:100% flat tip 2:67% flat tip 5:100% flat tip 10:100% flat tip 20:100%
+   floor              limit 0.6632  no fault (real):0% noise 1.1:0% noise 1.25:7% noise 1.5:100% noise 2:100% noise 3:100% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:0% blunt 40:0% blunt 80:0% delay 1:0% delay 2:0% delay 4:0% delay 8:0% double tip 0.4:0% double tip 0.2:0% double tip 0:7% flat tip 2:0% flat tip 5:0% flat tip 10:0% flat tip 20:0%
+   old_score          limit 32.4618  no fault (real):0% noise 1.1:0% noise 1.25:0% noise 1.5:0% noise 2:0% noise 3:20% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:0% blunt 40:0% blunt 80:0% delay 1:0% delay 2:0% delay 4:0% delay 8:0% double tip 0.4:0% double tip 0.2:0% double tip 0:0% flat tip 2:0% flat tip 5:0% flat tip 10:0% flat tip 20:0%
+   old_score_levelled limit 3.4690  no fault (real):0% noise 1.1:7% noise 1.25:87% noise 1.5:100% noise 2:100% noise 3:100% blunt 2:0% blunt 5:0% blunt 10:0% blunt 20:0% blunt 40:0% blunt 80:0% delay 1:0% delay 2:33% delay 4:100% delay 8:100% double tip 0.4:0% double tip 0.2:27% double tip 0:80% flat tip 2:0% flat tip 5:47% flat tip 10:100% flat tip 20:100%

@@ -1,0 +1,44 @@
+1. Does the current repeat, and does the ratio defect / background repeat? (bias +0.5 V and above)
+  set 1 defect 1: first against second scan, typical factor: background current 1.148, ratio 1.029; trace against retrace: ratio 1.024
+  set 1 defect 2: first against second scan, typical factor: background current 1.236, ratio 1.026; trace against retrace: ratio 1.018
+  set 2 defect 1: first against second scan, typical factor: background current 1.231, ratio 1.050; trace against retrace: ratio 1.023
+  set 2 defect 2: first against second scan, typical factor: background current 1.227, ratio 1.033; trace against retrace: ratio 1.016
+  set 1 against set 2, defect 1: background current, factor 5.26 (largest 10.8); ratio, factor 1.16, range 0.67 to 1.25
+      at equal background current: factor 0.90, range 0.81 to 1.04
+  set 1 against set 2, defect 2: background current, factor 5.62 (largest 15.5); ratio, factor 1.20, range 0.72 to 1.47
+      at equal background current: factor 0.98, range 0.92 to 1.02
+
+2. Position of the pattern at strong negative bias against weak negative bias (nm; + x is to the right, + y down)
+  set 1 defect 1: dx, dy = [ 2.91 -1.27]  (1 and 4 biases)
+  set 1 defect 2: dx, dy = [ 2.43 -1.25]  (2 and 2 biases)
+  set 2 defect 1: dx, dy = [1.2 1.2]  (3 and 6 biases)
+  set 2 defect 2: dx, dy = [3.71 0.83]  (3 and 4 biases)
+  set 3 (tracker only): dx, dy = [2.93 0.62]
+  set 4 (tracker only): dx, dy = [3.95 2.79]
+  ordinary drift for comparison, largest change of position between scans at +0.5 V or above:
+    set 1: x 2.15 nm, y 0.80 nm in 574 s
+    set 2: x 0.28 nm, y 2.19 nm in 573 s
+
+3. Is the contrast a copy of the topography? Mean of all 82 scans in the frame of the defect (same measure as the current)
+  set 1 defect 1 height    :     0.0 pm; elsewhere   -0.5 +- 1.9 pm
+  set 1 defect 1 z sensor  :     3.2 pm; elsewhere   -0.7 +- 2.9 pm
+  set 1 defect 1 deflection:    -0.4 pm; elsewhere    0.2 +- 1.7 pm
+  set 1 defect 2 height    :    -5.0 pm; elsewhere   -0.5 +- 2.6 pm
+  set 1 defect 2 z sensor  :     2.5 pm; elsewhere    0.5 +- 2.7 pm
+  set 1 defect 2 deflection:    -0.6 pm; elsewhere    0.0 +- 2.2 pm
+  set 2 defect 1 height    :    -4.2 pm; elsewhere   -1.0 +- 2.7 pm
+  set 2 defect 1 z sensor  :    -3.1 pm; elsewhere    1.1 +- 4.0 pm
+  set 2 defect 1 deflection:     1.2 pm; elsewhere   -0.1 +- 1.7 pm
+  set 2 defect 2 height    :    -1.8 pm; elsewhere   -0.0 +- 2.2 pm
+  set 2 defect 2 z sensor  :    -2.5 pm; elsewhere   -0.5 +- 3.3 pm
+  set 2 defect 2 deflection:     2.1 pm; elsewhere   -0.4 +- 1.8 pm
+
+4. Tracker fed with one scan direction only: distance between the two tracks
+  set 1: defects 2 and 2; median 0.20 nm, 95 % 0.52 nm where both say the position is known (57 scans), 0.75 nm elsewhere
+  set 2: defects 2 and 2; median 0.49 nm, 95 % 1.55 nm where both say the position is known (76 scans), 0.48 nm elsewhere
+
+5. Real defects with the simple methods
+  set 1 defect 1: visible in both scans at 28 of 41 biases; threshold per scan 24; without drift correction the contrast in the second half of the series is 50 % of the corrected one (median), worst 19 %
+  set 1 defect 2: visible in both scans at 28 of 41 biases; threshold per scan 23; without drift correction the contrast in the second half of the series is 78 % of the corrected one (median), worst 50 %
+  set 2 defect 1: visible in both scans at 30 of 41 biases; threshold per scan 23; without drift correction the contrast in the second half of the series is 73 % of the corrected one (median), worst 46 %
+  set 2 defect 2: visible in both scans at 30 of 41 biases; threshold per scan 26; without drift correction the contrast in the second half of the series is 79 % of the corrected one (median), worst 65 %

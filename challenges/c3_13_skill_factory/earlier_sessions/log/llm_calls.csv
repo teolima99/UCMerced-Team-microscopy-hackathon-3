@@ -1,0 +1,242 @@
+call,task,what,input_tokens_new,input_tokens_cached,output_tokens
+1,shared,"Read the agent brief, challenge text and current folder state",34297,0,271
+2,shared,"Read decision rows, model README, and check state",7554,34295,379
+3,shared,Read the skill factory kit README and list the mlm3 package,3767,41847,314
+4,shared,"Read the bench code, example skill, and check for a running twin",3252,45612,290
+5,shared,Inspect how to start the TEM twin headless,5470,48862,341
+6,shared,Look for an existing venv with the AutoScript client,1325,54330,352
+7,shared,Create own venv with twin dependencies,1788,55653,386
+8,shared,Start the TEM twin headless on a private port,1423,57439,424
+9,shared,Run the kit example autofocus on two seeds,1321,58860,424
+10,shared,Explore twin metrics and AutoScript API surface,625,60179,781
+11,shared,Search twin source for eucentric and aperture handling,2093,60802,490
+12,shared,Read aperture handlers and autofunctions outline,2810,62893,459
+13,eucentric_height,Test stage tilt image shift versus eucentric error on the twin,3364,65701,1670
+14,shared,Read the twin's beam-tilt autofocus and C2 alignment notes,2964,69063,860
+15,center_c2_aperture,Find the definition of the c2Aperture misalignment metric,6458,72025,828
+16,center_c2_aperture,Read the twin's beam and C2 aperture alignment step,1531,78481,177
+17,center_c2_aperture,Read rest of the beam step and metric definition,2745,80010,348
+18,shared,"Explore C2 aperture task and the two particle tasks, save images",3118,82753,2331
+19,shared,Read an image or text file; Read an image or text file,4713,85869,981
+20,center_c2_aperture,"Measure beam response to intensity, beam shift and C2 position",2690,90580,2913
+21,shared,Check deflector units in the twin handlers,4455,93268,2872
+22,eucentric_height,Write shared helpers and test beam-tilt shift and contrast against height error,3813,97721,3162
+23,eucentric_height,Check the background exploration output and twin log,3431,101532,2022
+24,eucentric_height,Save tilted-beam frames at three height errors for inspection,4762,104961,2266
+25,eucentric_height,Read an image or text file,2315,109721,82
+26,eucentric_height,Write eucentric skill and run the bench on three development seeds,1013,112034,6260
+27,shared,Write the factory harness and run a logged turn for eucentric height,6708,113045,3694
+28,eucentric_height,"Revise eucentric skill with self-check and retries, run turn 2",4751,119751,2982
+29,shared,Write factory prompts and check the running turn,3428,124500,2168
+30,tem_autofocus,Write tem_autofocus skill and run turn 1 on development seeds,3933,127924,1537
+31,tem_autofocus,Read the autofocus turn output,1810,131855,1986
+32,center_c2_aperture,Scan beam centre and radius against intensity at low magnification,3406,133663,976
+33,center_c2_aperture,Test a Newton step on the C2 aperture from the beam walk with intensity,2349,137067,1587
+34,center_c2_aperture,Find how the twin models the C2 aperture offset in the beam,2138,139414,435
+35,center_c2_aperture,Read the twin's beam position model,2099,141550,151
+36,center_c2_aperture,Write the C2 aperture skill and run it on two development seeds,2842,143647,5867
+37,shared,Read the literature check for 3.13,6290,146487,111
+38,center_c2_aperture,Read C2 turn output and the AutoAligner interface,1164,152773,455
+39,center_c2_aperture,Wait for the C2 turn,2796,153935,320
+40,center_c2_aperture,Measure the beam sweep with the aperture at its true centre on three seeds,985,156729,2241
+41,scoring and write-up,Write reference wrappers around the kit example and AutoAligner,2473,157712,1529
+42,center_c2_aperture,Wait for the sweep measurement,2424,160183,314
+43,center_c2_aperture,Read the sweep measurement output,523,162605,181
+44,center_c2_aperture,Check whether the sweep measurement finished,557,163126,283
+45,center_c2_aperture,Read the sweep measurement output,335,163681,225
+46,center_c2_aperture,Rerun the sweep measurement with a live log,609,164014,596
+47,center_c2_aperture,Rerun sweep measurement following the skill's own sequence,883,164621,697
+48,center_c2_aperture,Read sweep results for remaining seeds,878,165502,295
+49,center_c2_aperture,Revise the C2 skill to target the calibrated sweep and start turn 2,652,166378,2125
+50,center_c2_aperture,Wait for C2 turn 2,2218,167028,1226
+51,center_c2_aperture,Read C2 turn 2 result,1429,169244,269
+52,center_c2_aperture,Make the beam mask robust and start C2 turn 3,1158,170671,1688
+53,shared,Prepare particle-image exploration and check C2 turn 3,1705,171827,1645
+54,shared,Read C2 turn 3 details and start the particle-image exploration,162492,12867,329
+55,center_c2_aperture,Add V-fit crossover and off-camera recovery to the C2 skill; check exploration,635,175357,1793
+56,raster_count,Wait for the particle-image exploration,2108,175990,288
+57,find_particles,Find the image-to-stage mapping by correlating truth with images,967,178096,2524
+58,find_particles,Read an image or text file,4234,179061,564
+59,shared,Test the self-calibrated stage-to-pixel mapping against truth; start C2 turn 4,1385,183293,1910
+60,find_particles,Rerun mapping test,1986,184676,304
+61,shared,Check C2 turn 4 and look at the multiscale specimen code,1123,186660,954
+62,raster_count,Read what the twin reports about the last rendered field,7066,187781,944
+63,raster_count,Read how the rendered field centre is derived from stage and projector,2001,194845,785
+64,raster_count,Test whether projector alignment removes the image-centre offset,2155,196844,1694
+65,raster_count,Collect raster-count calibration frames with truth counts,1910,198997,3577
+66,raster_count,Analyse blob detection counts against truth on the calibration frames,4237,200905,1382
+67,raster_count,Run the detection analysis,2148,205140,506
+68,raster_count,Read an image or text file,1296,207286,84
+69,raster_count,Test a threshold-and-label particle counter against truth,1055,208580,1238
+70,raster_count,Write raster_count skill and run turn 1,2532,209633,5222
+71,scoring and write-up,"Add naive raster reference, folder option for held-out scoring, inspect raster diagnostics",5396,212163,2422
+72,scoring and write-up,"Restart the twin fresh, start a second one, launch held-out scoring for skills and references",2830,217557,787
+73,scoring and write-up,Write the other-specimen stress test and check held-out progress,845,220385,2251
+74,scoring and write-up,Report,2516,221228,51
+75,scoring and write-up,Get default palette slots and held-out progress,3010,223742,276
+76,scoring and write-up,Find the second palette slot and read held-out progress,510,226748,286
+77,scoring and write-up,Read the categorical palette table,1816,227256,447
+78,scoring and write-up,Write the figure script and check held-out progress,869,229070,1396
+79,scoring and write-up,Read held-out progress,1667,229937,180
+80,scoring and write-up,Read held-out progress for C2 and raster,220034,12867,777
+81,scoring and write-up,Read held-out progress,986,232899,180
+82,scoring and write-up,"Stop the second twin, start the other-specimen stress test, summarise logged turns",2497,233883,748
+83,scoring and write-up,Keep the experiment scripts and read stress-test progress,1581,236378,565
+84,scoring and write-up,Read stress-test results,834,237957,198
+85,scoring and write-up,Write a file,372,238789,1804
+86,scoring and write-up,Read stress-test partial output,2248,239159,151
+87,scoring and write-up,Read remaining stress-test results,562,241405,445
+88,scoring and write-up,Read stress-test results,646,241965,176
+89,eucentric_height,Finish the stress test and run eucentric on more development seeds for diagnosis,1117,242609,434
+90,scoring and write-up,Write a file,664,243724,2841
+91,eucentric_height,Read the extra eucentric development run,2912,244386,338
+92,eucentric_height,Wait for the extra eucentric run,355,247296,132
+93,scoring and write-up,"Update log and README, pull result files, draw the figure, verify the table numbers",863,247649,1304
+94,scoring and write-up,Read an image or text file,1923,248508,156
+95,scoring and write-up,"Fix the legend, redraw, stop my twin, run lint, remove my temp files",1402,250429,699
+96,scoring and write-up,Read an image or text file,755,251829,89
+97,scoring and write-up,Report,1335,252582,972
+98,scoring and write-up,"Read README template, doubts file, and find paths",6885,253915,268
+99,scoring and write-up,Make experiment scripts path-independent and list remaining private paths,5259,260798,1355
+100,scoring and write-up,"Replace paths in factory, references, stress test and log",1673,266055,1508
+101,scoring and write-up,Check the licences of the kit and EDMORE,1659,267726,768
+102,scoring and write-up,Read an image or text file,850,269383,109
+103,scoring and write-up,Write a file,253,270231,3381
+104,scoring and write-up,Check README length and doubts file state,3455,270482,250
+105,scoring and write-up,Trim the README toward the length limit,289,273935,1992
+106,scoring and write-up,Second trim of the README,2133,274222,1885
+107,scoring and write-up,Final trim of the README,1894,276353,1395
+108,scoring and write-up,Read an image or text file; Confirm the end of the doubts file,1404,278245,278
+109,scoring and write-up,Edit a file,953,279647,442
+110,find_particles,Search the twin for the origin of the field offset,489,280598,411
+111,find_particles,Read view origin and stage move models,1096,281085,197
+112,find_particles,Find when the hidden stage offset resets and its random scale,5065,282179,1866
+113,find_particles,Read the stage calibration values,2419,287242,1219
+114,find_particles,Record the cause of the field offset in README and log,2025,289659,1691
+115,scoring and write-up,Edit a file,1736,291682,335
+116,scoring and write-up,Report,382,293416,720
+117,scoring and write-up,second session,26176,12866,346
+118,scoring and write-up,second session,19504,39040,561
+119,shared,second session,25031,58542,517
+120,scoring and write-up,second session,9235,83571,545
+121,shared,second session,1727,92804,669
+122,scoring and write-up,second session,7188,94529,621
+123,shared,second session,13358,101715,348
+124,shared,second session,10740,115071,289
+125,shared,second session,5529,125809,314
+126,shared,second session,10940,131336,2757
+127,shared,second session,12639,142274,2409
+128,shared,second session,13515,154911,1977
+129,center_c2_aperture,second session,20901,168424,5190
+130,center_c2_aperture,second session,12675,189323,3676
+131,shared,second session,20113,201996,2044
+132,shared,second session,10938,222107,2339
+133,shared,second session,2606,233043,113
+134,shared,second session,4209,235647,514
+135,shared,second session,2244,239854,437
+136,shared,second session,1294,242096,901
+137,shared,second session,7866,243388,239
+138,find_particles,second session,9914,251252,2832
+139,find_particles,second session,3633,261164,2098
+140,center_c2_aperture,second session,3535,264795,2743
+141,center_c2_aperture,second session,4156,268328,339
+142,find_particles,second session,1764,272482,2022
+143,center_c2_aperture,second session,6972,274244,1706
+144,scoring and write-up,second session,7569,281214,3606
+145,center_c2_aperture,second session,4540,288781,1292
+146,center_c2_aperture,second session,1301,293319,5143
+147,find_particles,second session,5587,294618,2063
+148,find_particles,second session,2739,300203,173
+149,find_particles,second session,2898,302940,2916
+150,find_particles,second session,4205,305836,98
+151,find_particles,second session,2823,310039,3596
+152,find_particles,second session,13612,312860,3324
+153,find_particles,second session,6213,326470,1667
+154,find_particles,second session,4387,332681,8271
+155,find_particles,second session,8619,337066,1753
+156,find_particles,second session,2393,345683,424
+157,find_particles,second session,2779,348074,1352
+158,find_particles,second session,1619,350851,98
+159,find_particles,second session,1315,352468,978
+160,find_particles,second session,3362,353781,1078
+161,find_particles,second session,1097,357141,135
+162,find_particles,second session,721,358236,415
+163,find_particles,second session,992,358955,349
+164,scoring and write-up,second session,1848,359943,1984
+165,find_particles,second session,4528,361789,2789
+166,find_particles,second session,5056,366315,823
+167,scoring and write-up,second session,1387,371369,1188
+168,shared,second session,3247,372754,146
+169,find_particles,second session,600,375999,1971
+170,find_particles,second session,3592,376597,1005
+171,shared,second session,2655,380187,471
+172,find_particles,second session,2256,382840,410
+173,center_c2_aperture,second session,2545,385094,829
+174,center_c2_aperture,second session,2167,387637,1091
+175,find_particles,second session,1618,389802,1039
+176,find_particles,second session,1747,391418,454
+177,center_c2_aperture,second session,1468,393163,1403
+178,shared,second session,3187,394629,672
+179,center_c2_aperture,second session,1221,397814,1810
+180,find_particles,second session,2594,399033,852
+181,shared,second session,1584,401625,532
+182,center_c2_aperture,second session,1731,403207,775
+183,center_c2_aperture,second session,2074,404936,1939
+184,center_c2_aperture,second session,4712,407008,1766
+185,shared,second session,1938,411718,1863
+186,center_c2_aperture,second session,3629,413654,1595
+187,center_c2_aperture,second session,3531,417281,656
+188,find_particles,second session,794,420810,711
+189,center_c2_aperture,second session,2069,421602,238
+190,center_c2_aperture,second session,823,423669,1228
+191,shared,second session,1771,424490,601
+192,center_c2_aperture,second session,4406,426259,972
+193,find_particles,second session,2472,430663,1395
+194,find_particles,second session,3093,433133,810
+195,find_particles,second session,1509,436224,279
+196,find_particles,second session,1285,437731,972
+197,scoring and write-up,second session,1411,439014,2292
+198,scoring and write-up,second session,2476,440423,1905
+199,scoring and write-up,second session,2942,442897,969
+200,scoring and write-up,second session,1007,445837,1835
+201,scoring and write-up,second session,2116,446842,223
+202,scoring and write-up,second session,879,448956,2931
+203,scoring and write-up,second session,3094,449833,1391
+204,scoring and write-up,second session,1669,452925,344
+205,scoring and write-up,second session,442534,12866,601
+206,scoring and write-up,second session,831,455398,465
+207,scoring and write-up,second session,446251,12866,166
+208,scoring and write-up,second session,2050,459115,400
+209,scoring and write-up,second session,1634,461163,1345
+210,scoring and write-up,second session,451538,12866,386
+211,scoring and write-up,second session,1348,464402,964
+212,scoring and write-up,second session,2850,465748,1987
+213,shared,"third session, reading",25926,12866,265
+214,shared,"third session, reading",18649,38790,427
+215,shared,"third session, reading",12602,57437,468
+216,shared,"third session, reading",15270,70037,489
+217,shared,"third session, reading",7885,85305,569
+218,shared,"third session, correction of the aperture reference",16755,93188,533
+219,shared,"third session, correction of the aperture reference",13847,109941,529
+220,shared,"third session, correction of the aperture reference",13705,123786,1364
+221,shared,"third session, correction of the aperture reference",7601,137489,1466
+222,raster_count,third session,3580,145088,1330
+223,shared,"third session, correction of the aperture reference",15455,148666,4920
+224,shared,"third session, correction of the aperture reference",7691,164119,1557
+225,raster_count,third session,2253,171808,1635
+226,shared,"third session, correction of the aperture reference",2595,174059,1706
+227,raster_count,third session,2588,176652,2207
+228,raster_count,third session,2418,179238,397
+229,raster_count,third session,510,181654,132
+230,raster_count,third session,1647,182162,259
+231,raster_count,third session,6204,183807,6547
+232,raster_count,third session,8032,190009,476
+233,raster_count,third session,1925,198039,530
+234,raster_count,third session,1962,199962,2200
+235,raster_count,third session,3047,201922,1461
+236,raster_count,third session,3928,204967,575
+237,raster_count,third session,3235,208893,1531
+238,raster_count,third session,2241,212126,1335
+239,raster_count,third session,1889,214365,507
+240,raster_count,third session,206384,12866,691
+241,raster_count,third session,208844,12866,2247

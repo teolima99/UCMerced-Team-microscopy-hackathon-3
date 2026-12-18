@@ -1,0 +1,218 @@
+{
+ "OCR only (baseline) | level 1 all": {
+  "n": 36,
+  "score": 0.28,
+  "f1": 0.329,
+  "precision": 0.296,
+  "recall": 0.39,
+  "type_acc": 0.551,
+  "label_acc": 0.955
+ },
+ "OCR only (baseline) | level 1 sem as started": {
+  "n": 6,
+  "score": 0.363,
+  "f1": 0.418,
+  "precision": 0.408,
+  "recall": 0.442,
+  "type_acc": 0.66,
+  "label_acc": 0.948
+ },
+ "OCR only (baseline) | level 1 sem maximised": {
+  "n": 3,
+  "score": 0.362,
+  "f1": 0.396,
+  "precision": 0.342,
+  "recall": 0.474,
+  "type_acc": 0.79,
+  "label_acc": 0.955
+ },
+ "OCR only (baseline) | level 1 tem200 as started": {
+  "n": 7,
+  "score": 0.27,
+  "f1": 0.34,
+  "precision": 0.296,
+  "recall": 0.41,
+  "type_acc": 0.394,
+  "label_acc": 0.964
+ },
+ "OCR only (baseline) | level 1 tem200 maximised": {
+  "n": 2,
+  "score": 0.258,
+  "f1": 0.294,
+  "precision": 0.248,
+  "recall": 0.362,
+  "type_acc": 0.626,
+  "label_acc": 1.0
+ },
+ "OCR only (baseline) | level 1 tem300 as started": {
+  "n": 15,
+  "score": 0.231,
+  "f1": 0.277,
+  "precision": 0.246,
+  "recall": 0.344,
+  "type_acc": 0.49,
+  "label_acc": 0.938
+ },
+ "OCR only (baseline) | level 1 tem300 maximised": {
+  "n": 3,
+  "score": 0.317,
+  "f1": 0.346,
+  "precision": 0.308,
+  "recall": 0.399,
+  "type_acc": 0.719,
+  "label_acc": 1.0
+ },
+ "OCR only (baseline) | level 2 all": {
+  "n": 21,
+  "score": 0.312,
+  "f1": 0.381,
+  "precision": 0.347,
+  "recall": 0.435,
+  "type_acc": 0.492,
+  "label_acc": 0.969
+ },
+ "OCR only (baseline) | level 2 sem as started": {
+  "n": 7,
+  "score": 0.265,
+  "f1": 0.332,
+  "precision": 0.327,
+  "recall": 0.351,
+  "type_acc": 0.456,
+  "label_acc": 0.943
+ },
+ "OCR only (baseline) | level 2 sem maximised": {
+  "n": 3,
+  "score": 0.377,
+  "f1": 0.435,
+  "precision": 0.403,
+  "recall": 0.473,
+  "type_acc": 0.615,
+  "label_acc": 0.989
+ },
+ "OCR only (baseline) | level 2 tem200 as started": {
+  "n": 4,
+  "score": 0.33,
+  "f1": 0.417,
+  "precision": 0.34,
+  "recall": 0.543,
+  "type_acc": 0.367,
+  "label_acc": 1.0
+ },
+ "OCR only (baseline) | level 2 tem300 as started": {
+  "n": 7,
+  "score": 0.321,
+  "f1": 0.386,
+  "precision": 0.347,
+  "recall": 0.442,
+  "type_acc": 0.548,
+  "label_acc": 0.97
+ },
+ "detector + OCR | level 1 all": {
+  "n": 36,
+  "score": 0.917,
+  "f1": 0.988,
+  "precision": 0.988,
+  "recall": 0.99,
+  "type_acc": 1.0,
+  "label_acc": 0.783
+ },
+ "detector + OCR | level 1 sem as started": {
+  "n": 6,
+  "score": 0.902,
+  "f1": 0.991,
+  "precision": 0.986,
+  "recall": 0.997,
+  "type_acc": 1.0,
+  "label_acc": 0.732
+ },
+ "detector + OCR | level 1 sem maximised": {
+  "n": 3,
+  "score": 0.989,
+  "f1": 0.998,
+  "precision": 0.996,
+  "recall": 1.0,
+  "type_acc": 1.0,
+  "label_acc": 0.974
+ },
+ "detector + OCR | level 1 tem200 as started": {
+  "n": 7,
+  "score": 0.925,
+  "f1": 0.996,
+  "precision": 1.0,
+  "recall": 0.992,
+  "type_acc": 1.0,
+  "label_acc": 0.787
+ },
+ "detector + OCR | level 1 tem200 maximised": {
+  "n": 2,
+  "score": 0.983,
+  "f1": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "type_acc": 1.0,
+  "label_acc": 0.948
+ },
+ "detector + OCR | level 1 tem300 as started": {
+  "n": 15,
+  "score": 0.881,
+  "f1": 0.978,
+  "precision": 0.977,
+  "recall": 0.98,
+  "type_acc": 1.0,
+  "label_acc": 0.706
+ },
+ "detector + OCR | level 1 tem300 maximised": {
+  "n": 3,
+  "score": 0.986,
+  "f1": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "type_acc": 1.0,
+  "label_acc": 0.958
+ },
+ "detector + OCR | level 2 all": {
+  "n": 21,
+  "score": 0.935,
+  "f1": 0.99,
+  "precision": 0.986,
+  "recall": 0.995,
+  "type_acc": 1.0,
+  "label_acc": 0.831
+ },
+ "detector + OCR | level 2 sem as started": {
+  "n": 7,
+  "score": 0.899,
+  "f1": 0.989,
+  "precision": 0.993,
+  "recall": 0.985,
+  "type_acc": 1.0,
+  "label_acc": 0.724
+ },
+ "detector + OCR | level 2 sem maximised": {
+  "n": 3,
+  "score": 0.993,
+  "f1": 0.998,
+  "precision": 0.996,
+  "recall": 1.0,
+  "type_acc": 1.0,
+  "label_acc": 0.985
+ },
+ "detector + OCR | level 2 tem200 as started": {
+  "n": 4,
+  "score": 0.981,
+  "f1": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "type_acc": 1.0,
+  "label_acc": 0.944
+ },
+ "detector + OCR | level 2 tem300 as started": {
+  "n": 7,
+  "score": 0.92,
+  "f1": 0.982,
+  "precision": 0.968,
+  "recall": 1.0,
+  "type_acc": 1.0,
+  "label_acc": 0.808
+ }
+}

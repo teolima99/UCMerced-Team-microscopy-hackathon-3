@@ -1,0 +1,11 @@
+method,split,accepted,wrong,bar_holds,frames,mean_error
+ours,validation,0.3767,0.01549,0.958,12.44,0.009905
+ours,test,0.3383,0.02463,0.936,12.33,0.01078
+"kit as given (level 0.05, contrast 0.08, K inf)",validation,0.2592,0.009646,0.9582,24.42,0.00807
+"kit as given (level 0.05, contrast 0.08, K inf)",test,0.2292,0.01818,0.9527,24.63,0.008681
+"kit, tuned for most accepted (level 0.2, contrast 0.12, K inf)",validation,0.3725,0.04698,0.8904,20.7,0.01078
+"kit, tuned for most accepted (level 0.2, contrast 0.12, K inf)",test,0.3425,0.03406,0.8881,21.22,0.01154
+"kit, tuned, with forecast, most accepted (level 0.25, contrast 0.18, K 1.25)",validation,0.3758,0.04878,0.878,13.63,0.01095
+"kit, tuned, with forecast, most accepted (level 0.25, contrast 0.18, K 1.25)",test,0.345,0.04589,0.872,13.79,0.01176
+"kit, 95 % level kept, with forecast (level 0.05, contrast 0.18, K 1.5)",validation,0.2558,0.009772,0.9577,15.53,0.008051
+"kit, 95 % level kept, with forecast (level 0.05, contrast 0.18, K 1.5)",test,0.2267,0.01838,0.9522,15.03,0.008574

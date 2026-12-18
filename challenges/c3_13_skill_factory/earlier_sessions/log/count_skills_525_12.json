@@ -1,0 +1,120 @@
+{
+ "score": 0.1754428714149955,
+ "tasks": {
+  "raster_count": {
+   "score": 0.8772143570749775,
+   "success_rate": 1.0,
+   "mean_seconds": 41.99166666666667,
+   "runs": [
+    {
+     "seed": 525,
+     "ok": true,
+     "seconds": 46.0,
+     "error": null,
+     "true": 246,
+     "count": 244,
+     "relative_error": 0.008130081300813009
+    },
+    {
+     "seed": 526,
+     "ok": true,
+     "seconds": 43.0,
+     "error": null,
+     "true": 230,
+     "count": 226,
+     "relative_error": 0.017391304347826087
+    },
+    {
+     "seed": 527,
+     "ok": true,
+     "seconds": 46.8,
+     "error": null,
+     "true": 201,
+     "count": 199,
+     "relative_error": 0.009950248756218905
+    },
+    {
+     "seed": 528,
+     "ok": true,
+     "seconds": 47.1,
+     "error": null,
+     "true": 249,
+     "count": 250,
+     "relative_error": 0.004016064257028112
+    },
+    {
+     "seed": 529,
+     "ok": true,
+     "seconds": 43.0,
+     "error": null,
+     "true": 216,
+     "count": 212,
+     "relative_error": 0.018518518518518517
+    },
+    {
+     "seed": 530,
+     "ok": true,
+     "seconds": 41.2,
+     "error": null,
+     "true": 238,
+     "count": 237,
+     "relative_error": 0.004201680672268907
+    },
+    {
+     "seed": 531,
+     "ok": true,
+     "seconds": 41.4,
+     "error": null,
+     "true": 228,
+     "count": 228,
+     "relative_error": 0.0
+    },
+    {
+     "seed": 532,
+     "ok": true,
+     "seconds": 36.0,
+     "error": null,
+     "true": 210,
+     "count": 207,
+     "relative_error": 0.014285714285714285
+    },
+    {
+     "seed": 533,
+     "ok": true,
+     "seconds": 39.2,
+     "error": null,
+     "true": 221,
+     "count": 222,
+     "relative_error": 0.004524886877828055
+    },
+    {
+     "seed": 534,
+     "ok": true,
+     "seconds": 37.5,
+     "error": null,
+     "true": 197,
+     "count": 196,
+     "relative_error": 0.005076142131979695
+    },
+    {
+     "seed": 535,
+     "ok": true,
+     "seconds": 38.8,
+     "error": null,
+     "true": 227,
+     "count": 224,
+     "relative_error": 0.013215859030837005
+    },
+    {
+     "seed": 536,
+     "ok": true,
+     "seconds": 43.9,
+     "error": null,
+     "true": 188,
+     "count": 189,
+     "relative_error": 0.005319148936170213
+    }
+   ]
+  }
+ }
+}

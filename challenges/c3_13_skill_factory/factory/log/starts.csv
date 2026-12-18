@@ -1,0 +1,29 @@
+order,task,start,simulator,counted_in,outcome,calls,tokens_input,tokens_output,usd,experiments,tests,gate_attempts,simulator_seconds,model_seconds,how_it_ended
+1,tem_autofocus,1,old,first starts,passed,8,69398,5600,0.223,7,1,1,271,66,PASSED: all unseen cases passed
+2,eucentric_height,1,old,first starts,passed,12,204327,17666,0.601,10,2,1,523,215,PASSED: all unseen cases passed
+3,center_c2_aperture,1,old,first starts,passed,14,189018,14193,0.489,13,1,1,800,142,PASSED: all unseen cases passed
+4,find_particles,1,old,first starts,failed,48,5221608,195735,7.408,30,15,1,6086,1761,limit of 15 tests reached
+5,raster_count,1,old,first starts,passed,23,733723,38005,1.344,21,2,1,996,396,PASSED: all unseen cases passed
+6,tem_autofocus,2,old,"old simulator, extra start",passed,6,52438,5134,0.179,5,1,1,947,53,PASSED: all unseen cases passed
+7,tem_autofocus,3,new,repeats,passed,10,99444,8945,0.279,9,1,1,324,97,PASSED: all unseen cases passed
+8,eucentric_height,3,new,repeats,passed,19,432801,21378,0.844,17,2,1,572,217,PASSED: all unseen cases passed
+9,center_c2_aperture,3,new,repeats,passed,14,179042,12102,0.429,13,1,1,434,122,PASSED: all unseen cases passed
+10,find_particles,3,new,repeats,passed,23,686575,40461,1.377,22,1,1,962,405,PASSED: all unseen cases passed
+11,raster_count,3,new,"fault of ours, not counted",passed,42,2431842,96778,3.438,30,12,4,2070,914,PASSED: all unseen cases passed
+12,tem_autofocus,4,new,repeats,passed,8,73673,5465,0.190,7,1,1,531,61,PASSED: all unseen cases passed
+13,eucentric_height,4,new,"aborted, not counted",aborted,1,5791,665,0.026,1,0,0,8,7,fault of our loop: the API refused a message with pictures marked as an error; repeated as start 12
+14,eucentric_height,12,new,repeats,passed,12,146270,8950,0.321,11,1,1,250,95,PASSED: all unseen cases passed
+15,center_c2_aperture,4,new,repeats,passed,21,394475,23905,0.818,20,1,1,226,238,PASSED: all unseen cases passed
+16,find_particles,4,new,repeats,passed,29,1158091,54574,2.099,27,2,2,1796,521,PASSED: all unseen cases passed
+17,raster_count,4,new,repeats,passed,23,773988,41853,1.605,20,3,2,732,400,PASSED: all unseen cases passed
+18,raster_count,11,new,repeats,passed,25,724693,40721,1.407,22,3,1,663,395,PASSED: all unseen cases passed
+19,tem_autofocus,5,new,repeats,passed,7,74906,4858,0.200,6,1,1,665,64,PASSED: all unseen cases passed
+20,eucentric_height,5,new,repeats,passed,15,236135,15700,0.559,14,1,1,201,154,PASSED: all unseen cases passed
+21,center_c2_aperture,5,new,repeats,passed,11,113058,8460,0.297,10,1,1,334,83,PASSED: all unseen cases passed
+22,find_particles,5,new,repeats,passed,28,1171645,50826,1.931,25,3,1,812,508,PASSED: all unseen cases passed
+23,raster_count,5,new,repeats,passed,31,1142874,48428,1.783,28,3,2,1271,508,PASSED: all unseen cases passed
+24,tem_autofocus,6,new,repeats,passed,8,76058,6770,0.273,6,2,2,1010,72,PASSED: all unseen cases passed
+25,eucentric_height,6,new,repeats,passed,8,86145,9585,0.304,7,1,1,212,99,PASSED: all unseen cases passed
+26,center_c2_aperture,6,new,repeats,passed,21,490763,31814,1.072,20,1,1,385,307,PASSED: all unseen cases passed
+27,find_particles,6,new,repeats,failed,49,4169200,132117,5.212,30,15,0,2227,1229,the model gave up: 4 answers without a tool call
+28,raster_count,6,new,repeats,passed,18,384494,25559,0.880,17,1,1,326,237,PASSED: all unseen cases passed

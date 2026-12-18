@@ -1,0 +1,142 @@
+{
+ "lifetimes_ns": {
+  "peak1": 110.9,
+  "peak2": 109.1,
+  "peak3": 99.8,
+  "valley1": 114.5,
+  "valley2": 94.9,
+  "valley3": 110.6
+ },
+ "paper_figure_S2b": {
+  "pearson_lifetime_vs_efm": 0.8701478212776402
+ },
+ "sites: helper file, our registration": {
+  "pl_at_site": [
+   1751.0,
+   1779.0,
+   1840.0,
+   1742.0,
+   1855.0,
+   1620.0
+  ],
+  "efm_tfp_us_at_site": [
+   103.09,
+   103.59,
+   103.6,
+   103.85,
+   102.93,
+   103.57
+  ],
+  "pearson_efm_vs_lifetime": 0.5630022824575832,
+  "pearson_efm_vs_paper_efm": 0.3028970529178097,
+  "p_exact_efm_vs_lifetime": 0.2111111111111111,
+  "p_exact_efm_vs_paper_efm": 0.4777777777777778,
+  "loo_rmse_ns_line_in_efm": 9.329599495927118,
+  "loo_rmse_ns_constant": 8.307008241530022,
+  "best_pearson_over_all_720_assignments": 0.9944928165574671,
+  "share_of_assignments_with_r_at_least_0.88": 0.041666666666666664
+ },
+ "sites: helper file, no registration": {
+  "pl_at_site": [
+   1751.0,
+   1779.0,
+   1840.0,
+   1742.0,
+   1855.0,
+   1620.0
+  ],
+  "efm_tfp_us_at_site": [
+   104.09,
+   103.67,
+   104.45,
+   103.71,
+   102.13,
+   103.0
+  ],
+  "pearson_efm_vs_lifetime": 0.38857743217241036,
+  "pearson_efm_vs_paper_efm": 0.04558793914462606,
+  "p_exact_efm_vs_lifetime": 0.45,
+  "p_exact_efm_vs_paper_efm": 0.9208333333333333,
+  "loo_rmse_ns_line_in_efm": 13.24960332754093,
+  "loo_rmse_ns_constant": 8.307008241530022,
+  "best_pearson_over_all_720_assignments": 0.9777635175703885,
+  "share_of_assignments_with_r_at_least_0.88": 0.020833333333333332
+ },
+ "sites: Zenodo text, our registration": {
+  "pl_at_site": [
+   1693.0,
+   1733.0,
+   1789.0,
+   1755.0,
+   1751.0,
+   1737.0
+  ],
+  "efm_tfp_us_at_site": [
+   103.5,
+   102.68,
+   102.85,
+   104.15,
+   102.85,
+   103.84
+  ],
+  "pearson_efm_vs_lifetime": 0.7173291585380256,
+  "pearson_efm_vs_paper_efm": 0.9223189603607906,
+  "p_exact_efm_vs_lifetime": 0.13055555555555556,
+  "p_exact_efm_vs_paper_efm": 0.04027777777777778,
+  "loo_rmse_ns_line_in_efm": 7.2673599624840275,
+  "loo_rmse_ns_constant": 8.307008241530022,
+  "best_pearson_over_all_720_assignments": 0.8303201908759804,
+  "share_of_assignments_with_r_at_least_0.88": 0.0
+ },
+ "sites: Zenodo text, no registration": {
+  "pl_at_site": [
+   1693.0,
+   1733.0,
+   1789.0,
+   1755.0,
+   1751.0,
+   1737.0
+  ],
+  "efm_tfp_us_at_site": [
+   102.64,
+   103.75,
+   103.45,
+   103.93,
+   103.3,
+   103.65
+  ],
+  "pearson_efm_vs_lifetime": 0.21231084076222612,
+  "pearson_efm_vs_paper_efm": 0.07775642841406812,
+  "p_exact_efm_vs_lifetime": 0.6944444444444444,
+  "p_exact_efm_vs_paper_efm": 0.9125,
+  "loo_rmse_ns_line_in_efm": 16.815640722418696,
+  "loo_rmse_ns_constant": 8.307008241530022,
+  "best_pearson_over_all_720_assignments": 0.9479368202083577,
+  "share_of_assignments_with_r_at_least_0.88": 0.016666666666666666
+ },
+ "paper mark: cross, 111 ns": {
+  "pl": 1804.71875,
+  "um_to_nearest_released_site": {
+   "helper file": 1.3228000604777728,
+   "Zenodo text": 2.5
+  }
+ },
+ "paper mark: plus, 100 ns": {
+  "pl": 1593.7525390624999,
+  "um_to_nearest_released_site": {
+   "helper file": 2.133283853592859,
+   "Zenodo text": 1.0735455276791939
+  }
+ },
+ "peak3 (100 ns), helper file": {
+  "um_from_paper_mark": 6.32468378656198
+ },
+ "peak3 (100 ns), Zenodo text": {
+  "um_from_paper_mark": 5.338773267333985
+ },
+ "pl_percentiles_10_50_90": [
+  1549.6703125,
+  1683.6201171875,
+  1820.1434570312501
+ ]
+}

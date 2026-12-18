@@ -1,0 +1,33 @@
+segmentations with more than 2 % wrong: 17 of 507, in 15 images; they hold 31 % of all the wrong area
+share of the wrong area found       | 2 % of all, one list: all, the bad ones | 2 % of each: all, the bad ones | 5 % of each: all, the bad ones
+learned map                         | 0.96 0.97 | 0.76 0.36 | 0.91 0.74
+   one list opens every pixel above a chance of error of 0.013: median segmentation 1.6 % of its area, the bad ones 7.6 % (mean), at most 12.0 %
+disagreement, then nearest border   | 0.94 0.96 | 0.74 0.35 | 0.90 0.73
+a perfect map                       | 1.00 1.00 | 0.81 0.39 | 0.93 0.78
+at least 8 details agree: 69 places; 78 % of the images show a place that is also in another batch
+at least 15 details agree: 81 places; 69 % of the images show a place that is also in another batch
+at least 30 details agree: 94 places; 59 % of the images show a place that is also in another batch
+batches left out: best first 0.66, worst last 0.86, overlap of the choice 0.9634
+   minus agreement         best first +0.11 (-0.02 to 0.25), overlap +0.0173 (0.0016 to 0.0383), intervals over places
+   minus majority vote     best first +0.12 (-0.01 to 0.24), overlap +0.0125 (0.0031 to 0.0241), intervals over places
+   minus the same program  best first +0.04 (-0.10 to 0.18), overlap +0.0198 (0.0043 to 0.0409), intervals over places
+places left out, draw 0: best first 0.66, worst last 0.81, overlap of the choice 0.9642
+   minus agreement         best first +0.12 (-0.01 to 0.25), overlap +0.0182 (0.0030 to 0.0392), intervals over places
+   minus majority vote     best first +0.12 (0.01 to 0.25), overlap +0.0134 (0.0041 to 0.0247), intervals over places
+   minus the same program  best first +0.04 (-0.09 to 0.18), overlap +0.0206 (0.0051 to 0.0419), intervals over places
+places left out, draw 1: best first 0.67, worst last 0.82, overlap of the choice 0.9633
+   minus agreement         best first +0.12 (0.00 to 0.25), overlap +0.0172 (0.0027 to 0.0375), intervals over places
+   minus majority vote     best first +0.13 (0.01 to 0.25), overlap +0.0124 (0.0040 to 0.0229), intervals over places
+   minus the same program  best first +0.05 (-0.08 to 0.19), overlap +0.0197 (0.0047 to 0.0404), intervals over places
+places left out, draw 2: best first 0.67, worst last 0.83, overlap of the choice 0.9629
+   minus agreement         best first +0.13 (0.01 to 0.26), overlap +0.0168 (0.0022 to 0.0372), intervals over places
+   minus majority vote     best first +0.14 (0.02 to 0.26), overlap +0.0120 (0.0034 to 0.0227), intervals over places
+   minus the same program  best first +0.05 (-0.09 to 0.20), overlap +0.0193 (0.0042 to 0.0401), intervals over places
+map with places left out: one list 0.95, each image 0.75
+figure: img_0101, model_3, wrong 5.2 %, found: 38 % with 2 % of this image, 99 % with every pixel above the cut (7.0 % of the image)
+figure: img_0085, model_3, wrong 10.0 %, found: 20 % with 2 % of this image, 100 % with every pixel above the cut (12.7 % of the image)
+BUDGET DONE
+
+real	5m11.744s
+user	13m5.859s
+sys	0m20.577s

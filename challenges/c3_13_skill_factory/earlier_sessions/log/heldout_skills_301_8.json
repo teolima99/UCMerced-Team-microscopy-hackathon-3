@@ -1,0 +1,293 @@
+{
+ "score": 0.5669704983500828,
+ "tasks": {
+  "tem_autofocus": {
+   "score": 0.9350163627863487,
+   "success_rate": 1.0,
+   "mean_seconds": 20.85,
+   "runs": [
+    {
+     "seed": 301,
+     "ok": true,
+     "seconds": 19.5,
+     "error": null,
+     "defocus_nm": -11.273246212026939
+    },
+    {
+     "seed": 302,
+     "ok": true,
+     "seconds": 21.6,
+     "error": null,
+     "defocus_nm": -10.44876151365881
+    },
+    {
+     "seed": 303,
+     "ok": true,
+     "seconds": 21.7,
+     "error": null,
+     "defocus_nm": -26.39980232573723
+    },
+    {
+     "seed": 304,
+     "ok": true,
+     "seconds": 21.6,
+     "error": null,
+     "defocus_nm": -9.664928163587925
+    },
+    {
+     "seed": 305,
+     "ok": true,
+     "seconds": 19.5,
+     "error": null,
+     "defocus_nm": -4.650242479297299
+    },
+    {
+     "seed": 306,
+     "ok": true,
+     "seconds": 20.7,
+     "error": null,
+     "defocus_nm": -27.785284195412984
+    },
+    {
+     "seed": 307,
+     "ok": true,
+     "seconds": 20.9,
+     "error": null,
+     "defocus_nm": -4.569852199962806
+    },
+    {
+     "seed": 308,
+     "ok": true,
+     "seconds": 21.3,
+     "error": null,
+     "defocus_nm": -10.08722892256724
+    }
+   ]
+  },
+  "eucentric_height": {
+   "score": 0.9224028594488642,
+   "success_rate": 1.0,
+   "mean_seconds": 25.2375,
+   "runs": [
+    {
+     "seed": 301,
+     "ok": true,
+     "seconds": 38.0,
+     "error": null,
+     "start_um": 19.298646992538124,
+     "end_um": -0.004160885681478987
+    },
+    {
+     "seed": 302,
+     "ok": true,
+     "seconds": 23.6,
+     "error": null,
+     "start_um": -57.967180369404225,
+     "end_um": -0.034210076068056594
+    },
+    {
+     "seed": 303,
+     "ok": true,
+     "seconds": 19.5,
+     "error": null,
+     "start_um": 67.55995723234815,
+     "end_um": -0.005120744113042974
+    },
+    {
+     "seed": 304,
+     "ok": true,
+     "seconds": 21.1,
+     "error": null,
+     "start_um": 0.0009303124396353724,
+     "end_um": 0.009534760750035787
+    },
+    {
+     "seed": 305,
+     "ok": true,
+     "seconds": 23.4,
+     "error": null,
+     "start_um": 6.882713619991343,
+     "end_um": 0.009209898641252323
+    },
+    {
+     "seed": 306,
+     "ok": true,
+     "seconds": 23.8,
+     "error": null,
+     "start_um": -73.89882702765436,
+     "end_um": 0.015402145465671424
+    },
+    {
+     "seed": 307,
+     "ok": true,
+     "seconds": 25.7,
+     "error": null,
+     "start_um": 55.87856659923291,
+     "end_um": -0.007951449732434668
+    },
+    {
+     "seed": 308,
+     "ok": true,
+     "seconds": 26.8,
+     "error": null,
+     "start_um": -50.561784502714076,
+     "end_um": 0.014234538732289082
+    }
+   ]
+  },
+  "center_c2_aperture": {
+   "score": 0.5068081224448424,
+   "success_rate": 0.625,
+   "mean_seconds": 69.96249999999999,
+   "runs": [
+    {
+     "seed": 301,
+     "ok": true,
+     "seconds": 29.4,
+     "error": null,
+     "start": 0.3827991281139203,
+     "end": 0.0029226038121179594
+    },
+    {
+     "seed": 302,
+     "ok": true,
+     "seconds": 28.2,
+     "error": null,
+     "start": 0.5470334730605559,
+     "end": 0.002437087452631627
+    },
+    {
+     "seed": 303,
+     "ok": true,
+     "seconds": 52.1,
+     "error": null,
+     "start": 1.0681697523088736,
+     "end": 0.0035010522653409187
+    },
+    {
+     "seed": 304,
+     "ok": true,
+     "seconds": 77.1,
+     "error": null,
+     "start": 0.12296576132572067,
+     "end": 0.002682513184128125
+    },
+    {
+     "seed": 305,
+     "ok": true,
+     "seconds": 40.8,
+     "error": null,
+     "start": 0.5395569900713642,
+     "end": 0.0036335461029213386
+    },
+    {
+     "seed": 306,
+     "ok": false,
+     "seconds": 92.8,
+     "error": "RuntimeError('the beam does not fit on the camera on both sides of crossover')",
+     "start": 0.5416651152799351,
+     "end": 0.5416651152799351
+    },
+    {
+     "seed": 307,
+     "ok": false,
+     "seconds": 87.8,
+     "error": "RuntimeError('the beam does not fit on the camera on both sides of crossover')",
+     "start": 0.49614070849464165,
+     "end": 0.49614070849464165
+    },
+    {
+     "seed": 308,
+     "ok": false,
+     "seconds": 151.5,
+     "error": "RuntimeError('the beam does not fit on the camera on both sides of crossover')",
+     "start": 0.22114591910190592,
+     "end": 0.22114591910190592
+    }
+   ]
+  },
+  "find_particles": {
+   "score": 0.0,
+   "note": "no skill"
+  },
+  "raster_count": {
+   "score": 0.47062514707035846,
+   "success_rate": 0.75,
+   "mean_seconds": 178.0875,
+   "runs": [
+    {
+     "seed": 301,
+     "ok": true,
+     "seconds": 170.7,
+     "error": null,
+     "true": 217,
+     "count": 207,
+     "relative_error": 0.04608294930875576
+    },
+    {
+     "seed": 302,
+     "ok": true,
+     "seconds": 173.7,
+     "error": null,
+     "true": 230,
+     "count": 205,
+     "relative_error": 0.10869565217391304
+    },
+    {
+     "seed": 303,
+     "ok": true,
+     "seconds": 180.0,
+     "error": null,
+     "true": 225,
+     "count": 204,
+     "relative_error": 0.09333333333333334
+    },
+    {
+     "seed": 304,
+     "ok": false,
+     "seconds": 206.8,
+     "error": null,
+     "true": 218,
+     "count": 253,
+     "relative_error": 0.16055045871559634
+    },
+    {
+     "seed": 305,
+     "ok": true,
+     "seconds": 177.5,
+     "error": null,
+     "true": 216,
+     "count": 221,
+     "relative_error": 0.023148148148148147
+    },
+    {
+     "seed": 306,
+     "ok": false,
+     "seconds": 224.6,
+     "error": null,
+     "true": 198,
+     "count": 228,
+     "relative_error": 0.15151515151515152
+    },
+    {
+     "seed": 307,
+     "ok": true,
+     "seconds": 146.6,
+     "error": null,
+     "true": 227,
+     "count": 242,
+     "relative_error": 0.06607929515418502
+    },
+    {
+     "seed": 308,
+     "ok": true,
+     "seconds": 144.8,
+     "error": null,
+     "true": 234,
+     "count": 205,
+     "relative_error": 0.12393162393162394
+    }
+   ]
+  }
+ }
+}

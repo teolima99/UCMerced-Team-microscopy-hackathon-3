@@ -1,0 +1,44 @@
+TRUTH start: euc -36.89 um, tilt [5.140959601172963, -1.8316417363701074]
+  13.2 s  beam centred at 8.3 kx (radius 2492 nm at intensity 0.58)
+  47.2 s  defocus -37182 nm (picture moves 0.0040 nm per nm at 2 mrad; expected 0.0040)
+  73.1 s  defocus 249 nm (picture moves 0.0080 nm per nm at 4 mrad; expected 0.0080)
+  96.7 s  defocus 12 nm (picture moves 0.0080 nm per nm at 4 mrad; expected 0.0080)
+ 138.0 s  rotation centre: beam tilt off the axis 0.17 -> 0.05 mrad
+   TRUTH eucentric: euc 0.038 um, defocus 41 nm (Scherzer -61), beam tilt off axis 0.11 mrad
+ 149.1 s  stage response (picture nm per stage nm): [[-0.083, -0.919], [-0.756, 0.056]]
+ 152.6 s  search: 66 objects; target of 20 nm at (-349, 98) nm
+ 167.5 s  target 13 nm from the centre at 28.5 kx (10 um under focus)
+ 183.6 s  particle 3 nm from the centre
+   TRUTH target: object {'a': 16.89} at 0.005 of the field
+ 214.2 s  condenser stigmator: disc 405 x 404 nm -> 405 x 405 nm
+ 243.1 s  condenser stigmator: disc 120 x 120 nm -> 120 x 120 nm
+ 261.0 s  crossover at intensity 0.4786; 87 nm of radius per 0.01
+ 266.2 s  nano-beam: 18 x 18 nm, 0.0 nm from the centre
+ 303.9 s  nano-beam: 18 x 18 nm, 0.1 nm from the centre
+ 306.3 s  pattern: 0.00645 nA, camera length 185 mm, 108 mrad across, at most 2.3e+04 e/px/s, 0.68 s in 18 frames
+ 307.5 s  pattern 0 at alpha 0.00 beta -0.07: [001] is 49.8 mrad from the beam (33.8, 36.6), t 17 nm, match 0.998, ambiguous
+   TRUTH pattern: beam r 18 nm, 1 nm from a 17 nm cube (next 144 nm); model two-beam (mesoscale); true tilt (34.1, -37.5) = 50.7 mrad; nearest zone [0, 0, -1] at 50.7 mrad; stage 0.00 -0.07
+ 336.8 s  nano-beam: 18 x 18 nm, 0.0 nm from the centre
+ 339.2 s  pattern: 0.00646 nA, camera length 185 mm, 108 mrad across, at most 2.3e+04 e/px/s, 0.68 s in 18 frames
+ 342.5 s  pattern 1 at alpha 1.17 beta -1.33: [001] is 57.0 mrad from the beam (10.2, 56.1), t 17 nm, match 0.987, ambiguous
+   TRUTH pattern: beam r 18 nm, 3 nm from a 17 nm cube (next 144 nm); model two-beam (mesoscale); true tilt (10.9, -57.9) = 58.9 mrad; nearest zone [0, 0, -1] at 58.8 mrad; stage 1.17 -1.40
+ 372.3 s  nano-beam: 18 x 18 nm, 0.0 nm from the centre
+ 374.6 s  pattern: 0.00652 nA, camera length 185 mm, 108 mrad across, at most 2.4e+04 e/px/s, 0.67 s in 18 frames
+ 377.8 s  pattern 2 at alpha -0.44 beta -1.62: [001] is 28.9 mrad from the beam (5.8, 28.3), t 17 nm, match 0.975, sure
+   TRUTH pattern: beam r 18 nm, 5 nm from a 17 nm cube (next 143 nm); model two-beam (mesoscale); true tilt (5.9, -28.6) = 29.2 mrad; nearest zone [0, 0, -1] at 29.2 mrad; stage -0.51 -1.68
+ 416.0 s  nano-beam: 18 x 18 nm, 0.0 nm from the centre
+ 418.8 s  pattern: 0.00656 nA, camera length 185 mm, 108 mrad across, at most 2.4e+04 e/px/s, 0.66 s in 18 frames
+ 419.4 s  pattern 3 at alpha -2.06 beta -1.96: [001] is 0.7 mrad from the beam (-0.1, 0.7), t 17 nm, match 1.000, sure
+   TRUTH pattern: beam r 18 nm, 1 nm from a 17 nm cube (next 145 nm); model two-beam (mesoscale); true tilt (-0.1, -0.6) = 0.6 mrad; nearest zone [0, 0, -1] at 0.6 mrad; stage -2.11 -2.03
+ 446.7 s  nano-beam: 18 x 18 nm, 0.1 nm from the centre
+ 449.2 s  pattern: 0.00654 nA, camera length 185 mm, 108 mrad across, at most 2.3e+04 e/px/s, 0.67 s in 18 frames
+ 449.7 s  pattern 4 at alpha -2.10 beta -1.95: [001] is 0.4 mrad from the beam (0.4, 0.2), t 17 nm, match 1.000, sure
+   TRUTH pattern: beam r 18 nm, 2 nm from a 17 nm cube (next 145 nm); model two-beam (mesoscale); true tilt (0.3, -0.1) = 0.3 mrad; nearest zone [0, 0, -1] at 0.3 mrad; stage -2.14 -2.00
+ 469.6 s  particle 3.0 nm from the centre before HRTEM
+ 484.7 s  beam condensed to 151 x 150 nm
+ 494.1 s  the beam walks 75 and 69 nm per mrad of beam tilt along x and y
+ 629.7 s  focus: defocus 20 nm, moved to -61 nm
+   TRUTH focus: euc 0.038 um, defocus -46 nm (Scherzer -61), beam tilt off axis 0.11 mrad
+ 659.4 s  beam condensed to 90 x 90 nm
+ 820.3 s  HRTEM: 2 images at 660 kx, pixel 0.0874 nm
+{"sample": "MgO_small_cubes", "found": true, "centre_offset_fraction": 0.12797364766500793, "misorientation_mrad": 0.3363171584066752, "zone_axis": [0, 0, -1], "alpha_deg": -2.1416272662628626, "beta_deg": -2.001096736231428, "n_images": 2, "defocus_error_nm": 21.2, "focus": 0.788, "overexposed_frames": 0, "damage_risk_frames": 0, "camera": 1.0, "seconds": 820.3, "score": 0.5230255277751718}

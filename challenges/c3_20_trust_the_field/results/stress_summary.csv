@@ -1,0 +1,71 @@
+group,method,scenes,accepted,wrongly_accepted,pairs,mean_error
+"none, 15 counts",fixed 16 pairs,40,1,0,16,0.00858
+"none, 15 counts",kit gate,40,0.15,0,15.5,0.007994
+"none, 15 counts",gate a=0.2 v=0.12,40,0.825,0.025,14.5,0.009495
+"none, 15 counts",ours,40,1,0,16,0.00862
+"none, 15 counts","ours, Poisson noise assumed",40,1,0,16,0.00862
+"fringe_jumps, 15 counts",fixed 16 pairs,40,1,0,16,0.009048
+"fringe_jumps, 15 counts",kit gate,40,0.275,0.025,15.8,0.009769
+"fringe_jumps, 15 counts",gate a=0.2 v=0.12,40,0.8,0,13.4,0.01064
+"fringe_jumps, 15 counts",ours,40,1,0,16,0.008876
+"fringe_jumps, 15 counts","ours, Poisson noise assumed",40,1,0,16,0.008876
+"noisy_detector, 15 counts",fixed 16 pairs,40,1,0.325,16,0.02074
+"noisy_detector, 15 counts",kit gate,40,0,0,16,0.02074
+"noisy_detector, 15 counts",gate a=0.2 v=0.12,40,0.05,0,15.6,0.0212
+"noisy_detector, 15 counts",ours,40,0,0,4,0.04077
+"noisy_detector, 15 counts","ours, Poisson noise assumed",40,0,0,4,0.04077
+"reference_drifts, 15 counts",fixed 16 pairs,40,1,1,16,0.05873
+"reference_drifts, 15 counts",kit gate,40,0.075,0.075,15.5,0.05776
+"reference_drifts, 15 counts",gate a=0.2 v=0.12,40,0.45,0.375,14.5,0.05339
+"reference_drifts, 15 counts",ours,40,0,0,15.2,0.05641
+"reference_drifts, 15 counts","ours, Poisson noise assumed",40,0,0,15.2,0.05641
+"specimen_drifts, 15 counts",fixed 16 pairs,40,1,0.525,16,0.03442
+"specimen_drifts, 15 counts",kit gate,40,0.075,0,15.8,0.03331
+"specimen_drifts, 15 counts",gate a=0.2 v=0.12,40,0.6,0.25,14.4,0.03154
+"specimen_drifts, 15 counts",ours,40,0,0,8.8,0.0208
+"specimen_drifts, 15 counts","ours, Poisson noise assumed",40,0,0,8.8,0.0208
+"reference_tilt, 15 counts",fixed 16 pairs,40,1,0.975,16,0.05931
+"reference_tilt, 15 counts",kit gate,40,0.2,0.2,15.8,0.0596
+"reference_tilt, 15 counts",gate a=0.2 v=0.12,40,0.775,0.775,13.9,0.06055
+"reference_tilt, 15 counts",ours,40,1,0.975,16,0.05937
+"reference_tilt, 15 counts","ours, Poisson noise assumed",40,1,0.975,16,0.05937
+"sharp_object, 15 counts",fixed 16 pairs,40,1,0,16,0.01153
+"sharp_object, 15 counts",kit gate,40,0.2,0,16,0.01153
+"sharp_object, 15 counts",gate a=0.2 v=0.12,40,0.825,0,14.6,0.01195
+"sharp_object, 15 counts",ours,40,0.975,0,15.8,0.01155
+"sharp_object, 15 counts","ours, Poisson noise assumed",40,0.975,0,15.8,0.01155
+"none, 50 counts",fixed 16 pairs,40,1,0,16,0.004995
+"none, 50 counts",kit gate,40,1,0,11.1,0.005996
+"none, 50 counts",gate a=0.2 v=0.12,40,1,0,7.5,0.007649
+"none, 50 counts",ours,40,1,0,4,0.01068
+"none, 50 counts","ours, Poisson noise assumed",40,1,0,4,0.01068
+"fringe_jumps, 50 counts",fixed 16 pairs,40,1,0,16,0.005213
+"fringe_jumps, 50 counts",kit gate,40,1,0,12,0.006839
+"fringe_jumps, 50 counts",gate a=0.2 v=0.12,40,1,0,7.2,0.007907
+"fringe_jumps, 50 counts",ours,40,1,0,4,0.009679
+"fringe_jumps, 50 counts","ours, Poisson noise assumed",40,1,0,4,0.009679
+"noisy_detector, 50 counts",fixed 16 pairs,40,1,0,16,0.01028
+"noisy_detector, 50 counts",kit gate,40,0.45,0.025,15.6,0.01137
+"noisy_detector, 50 counts",gate a=0.2 v=0.12,40,0.975,0.05,13,0.01214
+"noisy_detector, 50 counts",ours,40,0.975,0,16,0.01018
+"noisy_detector, 50 counts","ours, Poisson noise assumed",40,0.975,0.1,8,0.01328
+"reference_drifts, 50 counts",fixed 16 pairs,40,1,1,16,0.05908
+"reference_drifts, 50 counts",kit gate,40,0.375,0.225,14,0.05221
+"reference_drifts, 50 counts",gate a=0.2 v=0.12,40,0.975,0.425,8.3,0.03066
+"reference_drifts, 50 counts",ours,40,0.975,0.125,4.1,0.01554
+"reference_drifts, 50 counts","ours, Poisson noise assumed",40,0.975,0.125,4.1,0.01554
+"specimen_drifts, 50 counts",fixed 16 pairs,40,1,0.525,16,0.03319
+"specimen_drifts, 50 counts",kit gate,40,0.65,0.125,13,0.02944
+"specimen_drifts, 50 counts",gate a=0.2 v=0.12,40,0.95,0.1,8.4,0.01797
+"specimen_drifts, 50 counts",ours,40,0.75,0.1,5,0.01527
+"specimen_drifts, 50 counts","ours, Poisson noise assumed",40,0.75,0.1,5,0.01527
+"reference_tilt, 50 counts",fixed 16 pairs,40,1,1,16,0.05909
+"reference_tilt, 50 counts",kit gate,40,1,1,11.2,0.06052
+"reference_tilt, 50 counts",gate a=0.2 v=0.12,40,1,1,6.7,0.06045
+"reference_tilt, 50 counts",ours,40,1,1,4,0.06244
+"reference_tilt, 50 counts","ours, Poisson noise assumed",40,1,1,4,0.06244
+"sharp_object, 50 counts",fixed 16 pairs,40,1,0,16,0.005323
+"sharp_object, 50 counts",kit gate,40,1,0,12.4,0.005733
+"sharp_object, 50 counts",gate a=0.2 v=0.12,40,1,0,7.6,0.009477
+"sharp_object, 50 counts",ours,40,1,0,4.1,0.01221
+"sharp_object, 50 counts","ours, Poisson noise assumed",40,1,0,4.1,0.01221

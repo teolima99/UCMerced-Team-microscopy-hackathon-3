@@ -1,0 +1,12 @@
+300.0 s, mean over 5 surfaces (meV)            contrast error: total, apex | error with the mean level: total, apex
+  decay lengths assumed  frequencies measured       [11.   2.9 34.1  9.5]
+  decay lengths assumed  frequencies exact          [ 8.1  2.8 31.4  9.3]
+  decay lengths assumed  frequencies exact + noise  [10.4  2.8 29.6  9.3]
+  decay lengths true     frequencies measured       [11.9  0.8 15.1  0.8]
+  decay lengths true     frequencies exact          [1.5 0.3 4.7 0.3]
+  decay lengths true     frequencies exact + noise  [ 6.9  0.7 10.7  0.8]
+measured minus exact frequency (Hz), mean and spread: all, below 1 A, above 5 A: [0.0031 0.086  0.0104 0.0864 0.0012 0.085 ]
+frequency shift of 10 meV of energy with decay length 0.5 A: 5.077 Hz
+frequency shift of 10 meV of energy with decay length 1.2 A: 0.881 Hz
+frequency shift of 10 meV of energy with decay length 4.0 A: 0.079 Hz
+frequency shift of 10 meV of energy with decay length 9.0 A: 0.016 Hz

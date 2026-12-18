@@ -1,0 +1,9 @@
+holes, typical: 2022-04-14_15-50-18__0013r.tiff, smooth 7.91, network 19.29, ratio 2.44
+holes, worst: 2022-04-14_16-18-02__0014r.tiff, smooth 22.31, network 101.11, ratio 4.53
+001-093: 047.gwy.tiff, planned 0.176, even 0.283, ratio 0.62 (median of the recording 0.62)
+02-33: 15.gwy.tiff, planned 1.208, even 0.490, ratio 2.47 (median of the recording 0.69)
+one cell, June 16-17, 2020 55 frames: 25 % ratio 0.83 (0.76-0.87), median 0.79, better in 96%; 40 % ratio 0.68 (0.58-0.75), median 0.65, better in 96%
+one cell, files 001-093 79 frames: 25 % ratio 0.74 (0.63-0.85), median 0.62, better in 96%; 40 % ratio 0.77 (0.53-1.02), median 0.52, better in 97%
+one cell, two jumps, files 02-33 26 frames: 25 % ratio 0.87 (0.72-1.15), median 0.69, better in 85%; 40 % ratio 0.97 (0.72-1.30), median 0.63, better in 81%
+many cells, fast, files 002-052 (2) 45 frames: 25 % ratio 0.97 (0.89-1.04), median 0.97, better in 60%; 40 % ratio 0.93 (0.84-1.04), median 0.96, better in 64%
+7 days of 2022, faulty images left out 22 frames: 25 % ratio 1.02 (0.95-1.04), median 0.99, better in 55%; 40 % ratio 1.04 (0.95-1.08), median 1.02, better in 45%

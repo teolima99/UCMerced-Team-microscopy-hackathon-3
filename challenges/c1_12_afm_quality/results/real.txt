@@ -1,0 +1,72 @@
+0. Scores of the first version reproduced: largest difference 0.0005
+   same formula with heights in nm: 66.8 to 90.7
+
+1. Old score against the background that levelling removes: Spearman 0.83 (40 scans)
+   the same inside each session: Albert 0.79 Bob 1 0.79 Bob 2 0.98 Diana 0.86 Clara 1.00
+   old score by order in the session (1st to 8th scan): [84.1 80.1 75.3 73.9 69.5 68.7 69.5 68.9]
+   old score after line levelling: 60.7 to 81.2
+   Albert  old_score 70.469+-2.516 old_score_levelled 62.866+-1.212 noise_nm 0.062+-0.006 sharp -2.300+-0.149 lag_nm 5.976+-0.008 detail_nm 7.090+-0.336 fb_corr 0.857+-0.016 rms_nm 0.178+-0.001 floor -27.446+-0.192
+   Bob 1   old_score 72.771+-8.626 old_score_levelled 65.438+-0.599 noise_nm 0.041+-0.002 sharp -2.101+-0.084 lag_nm 5.016+-0.065 detail_nm 5.691+-0.168 fb_corr 0.911+-0.003 rms_nm 0.173+-0.002 floor -27.865+-0.088
+   Bob 2   old_score 75.237+-5.552 old_score_levelled 65.589+-0.770 noise_nm 0.041+-0.001 sharp -2.051+-0.072 lag_nm 4.841+-0.053 detail_nm 5.332+-0.096 fb_corr 0.911+-0.002 rms_nm 0.171+-0.001 floor -27.763+-0.040
+   Diana   old_score 75.843+-6.765 old_score_levelled 80.429+-0.774 noise_nm 0.053+-0.001 sharp -2.213+-0.054 lag_nm 2.582+-0.041 detail_nm 4.923+-0.081 fb_corr 0.940+-0.002 rms_nm 0.219+-0.002 floor -26.865+-0.114
+   Clara   old_score 74.498+-7.930 old_score_levelled 74.175+-1.095 noise_nm 0.065+-0.002 sharp -2.548+-0.062 lag_nm 3.057+-0.043 detail_nm 6.484+-0.211 fb_corr 0.886+-0.009 rms_nm 0.191+-0.002 floor -26.943+-0.063
+   distance between directions (nm) [5.98 5.02 4.84 2.58 3.06] deflection sensitivity (nm/V) [373. 288. 288. 178. 202.] ratio [1.6  1.74 1.68 1.45 1.51]
+
+2. Same place scanned twice in a row: the measured correlation against the prediction from each single scan
+   21 pairs, measured r 0.937 (0.874 to 0.962), predicted 0.955; measured/predicted 0.900 to 0.993
+   without the pairs that contain the first scan of a session (strong drift): 16 pairs, measured 0.944, predicted 0.955, ratio 0.985 to 0.993
+     Albert_A_1 Albert_A_2 r 0.921 predicted 0.933 old 72.6
+     Albert_A_2 Albert_B_3 r 0.917 predicted 0.928 old 71.9
+     Albert_B_4 Albert_B_5 r 0.928 predicted 0.938 old 70.6
+     Albert_B_5 Albert_C_6 r 0.920 predicted 0.926 old 66.9
+     Albert_C_7 Albert_C_8 r 0.941 predicted 0.951 old 70.4
+     Bob_A_1 Bob_B_2 r 0.874 predicted 0.971 old 85.5
+     Bob_B_3 Bob_C_4 r 0.961 predicted 0.973 old 71.7
+     Bob_C_5 Bob_A_6 r 0.962 predicted 0.971 old 66.7
+     Bob_A_19 Bob_B_20 r 0.950 predicted 0.970 old 83.0
+     Bob_B_21 Bob_C_22 r 0.958 predicted 0.973 old 75.0
+     Bob_C_23 Bob_A_24 r 0.961 predicted 0.971 old 71.5
+     Diana_A_1 Diana_A_2 r 0.923 predicted 0.971 old 85.6
+     Diana_A_2 Diana_B_3 r 0.959 predicted 0.971 old 82.8
+     Diana_B_4 Diana_B_5 r 0.959 predicted 0.969 old 73.3
+     Diana_B_5 Diana_C_6 r 0.959 predicted 0.969 old 70.7
+     Diana_C_7 Diana_C_8 r 0.959 predicted 0.970 old 70.2
+     Clara_A_1 Clara_A_2 r 0.909 predicted 0.932 old 83.9
+     Clara_A_2 Clara_B_3 r 0.925 predicted 0.934 old 76.6
+     Clara_B_4 Clara_B_5 r 0.929 predicted 0.942 old 75.3
+     Clara_B_5 Clara_C_6 r 0.932 predicted 0.942 old 69.7
+     Clara_C_7 Clara_C_8 r 0.932 predicted 0.945 old 66.9
+   Spearman of r with predicted     0.65
+   Spearman of r with detail        0.61
+   Spearman of r with noise         0.62
+   Spearman of r with sharp         0.61
+   Spearman of r with fb_corr       0.57
+   Spearman of r with old           -0.35
+   Spearman of r with old_levelled  0.27
+
+3. Reward: the average of two scans is better than each of them. Judge: correlation with a third scan of the same place.
+    ['Albert_A_1', 'Albert_B_3'] judge Albert_A_2 judge 0.923/0.918/0.939 old 71.8/71.6/68.9 noise_nm 0.0584/0.0623/0.043 sharp -2.39/-2.4/-2.41 detail_nm 7.08/7.12/6.57
+    ['Albert_B_4', 'Albert_C_6'] judge Albert_B_5 judge 0.928/0.924/0.943 old 73.6/66.7/68.4 noise_nm 0.0579/0.0652/0.0438 sharp -2.43/-2.5/-2.47 detail_nm 7.01/7.8/6.66
+    ['Bob_A_1', 'Bob_B_7'] judge Bob_B_2 judge 0.916/0.742/0.895 old 83.2/68.1/74.5 noise_nm 0.0368/0.04/0.0274 sharp -2.19/-2.21/-2.22 detail_nm 5.75/5.69/4.98
+    ['Bob_B_3', 'Bob_C_8'] judge Bob_C_4 judge 0.967/0.963/0.973 old 74.3/67.6/67.6 noise_nm 0.0343/0.0406/0.0269 sharp -2.09/-2.02/-2.06 detail_nm 5.82/5.81/5.47
+    ['Bob_A_19', 'Bob_B_25'] judge Bob_B_20 judge 0.956/0.956/0.966 old 79/69.6/74.2 noise_nm 0.0379/0.0387/0.0268 sharp -2/-2/-2.01 detail_nm 5.48/5.24/5.01
+    ['Bob_B_21', 'Bob_C_26'] judge Bob_C_22 judge 0.961/0.96/0.969 old 75.7/73.4/74.8 noise_nm 0.0369/0.0382/0.0266 sharp -2.1/-2.04/-2.08 detail_nm 5.38/5.36/5.09
+    ['Diana_A_1', 'Diana_B_3'] judge Diana_A_2 judge 0.935/0.962/0.962 old 78.7/78.3/77.6 noise_nm 0.047/0.0471/0.0335 sharp -2.35/-2.26/-2.32 detail_nm 5/4.82/4.52
+    ['Diana_B_4', 'Diana_C_6'] judge Diana_B_5 judge 0.961/0.96/0.97 old 74.6/70.7/72.4 noise_nm 0.0518/0.0513/0.0366 sharp -2.18/-2.26/-2.23 detail_nm 4.8/4.92/4.28
+    ['Clara_A_1', 'Clara_B_3'] judge Clara_A_2 judge 0.914/0.926/0.939 old 87.7/74.5/86.3 noise_nm 0.0622/0.06/0.0438 sharp -2.59/-2.59/-2.61 detail_nm 6.77/6.65/5.94
+    ['Clara_B_4', 'Clara_C_6'] judge Clara_B_5 judge 0.933/0.935/0.949 old 81.2/70.4/78.9 noise_nm 0.0555/0.0598/0.0415 sharp -2.59/-2.62/-2.62 detail_nm 6.44/6.24/5.78
+   average ranked above the single scan by judge    18 of 20
+   average ranked above the single scan by noise    20 of 20
+   average ranked above the single scan by detail   20 of 20
+   average ranked above the single scan by fb_corr  20 of 20
+   average ranked above the single scan by old      7 of 20
+   average ranked above the single scan by old_lev  20 of 20
+   average ranked above the single scan by sharp    5 of 20
+   average ranked above the single scan by rms_nm   0 of 20
+
+4. Wear: change of sharpness with the order of the scans, same place compared with itself
+   Albert  sharp     slope per scan +0.0339 +- 0.0205    Albert  noise_nm  slope per scan -0.0011 +- 0.0009    Albert  lag_nm    slope per scan +0.0017 +- 0.0011 
+   Bob 1   sharp     slope per scan +0.0150 +- 0.0127    Bob 1   noise_nm  slope per scan +0.0005 +- 0.0001    Bob 1   lag_nm    slope per scan +0.0250 +- 0.0037 
+   Bob 2   sharp     slope per scan -0.0095 +- 0.0113    Bob 2   noise_nm  slope per scan +0.0001 +- 0.0001    Bob 2   lag_nm    slope per scan +0.0189 +- 0.0041 
+   Diana   sharp     slope per scan +0.0152 +- 0.0065    Diana   noise_nm  slope per scan +0.0004 +- 0.0001    Diana   lag_nm    slope per scan +0.0157 +- 0.0022 
+   Clara   sharp     slope per scan +0.0108 +- 0.0093    Clara   noise_nm  slope per scan -0.0007 +- 0.0002    Clara   lag_nm    slope per scan +0.0157 +- 0.0034 

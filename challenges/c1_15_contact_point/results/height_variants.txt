@@ -1,0 +1,14 @@
+2026-10-13_11-47-28_WMNMA_WM0.8PTD_SBS-PS_SP0.06.nhf
+  stored                         median 254, uncertainty 19.1, flagged 71 %, scans differ 17.0; moves: no height background 3.0, cone 4.0; no admissible fit 54 %; against stored 0.0
+  stiffest                       median 242, uncertainty 48.5, flagged 78 %, scans differ 18.0; moves: no height background 4.0, cone 4.0; no admissible fit 61 %; against stored 2.0
+  stored factor, stiffest phase  median 253, uncertainty 25.0, flagged 74 %, scans differ 17.0; moves: no height background 3.0, cone 5.0; no admissible fit 58 %; against stored 0.0
+  stored, phase ignored          median 257, uncertainty 3.4, flagged 43 %, scans differ 5.0; moves: no height background 0.0, cone 2.0; no admissible fit 41 %; against stored 6.0
+  stored +5%                     median 258, uncertainty 5.2, flagged 52 %, scans differ 9.0; moves: no height background 1.0, cone 1.0; no admissible fit 48 %; against stored 1.0
+  stored -5%                     median 242, uncertainty 48.0, flagged 80 %, scans differ 18.0; moves: no height background 4.0, cone 4.0; no admissible fit 61 %; against stored 1.0
+2026-10-20_13-55-19_WMNMA_WM0.8PTD_SBS-PS_10kHz.nhf
+  stored                         median 245, uncertainty 9.1, flagged 68 %, scans differ 8.0; moves: no height background 1.0, cone 7.0; no admissible fit 45 %; against stored 0.0
+  stiffest                       median 244, uncertainty 8.1, flagged 66 %, scans differ 8.0; moves: no height background 1.0, cone 6.0; no admissible fit 47 %; against stored 0.0
+  stored factor, stiffest phase  median 238, uncertainty 9.1, flagged 67 %, scans differ 9.0; moves: no height background 1.0, cone 7.0; no admissible fit 50 %; against stored 0.0
+  stored, phase ignored          median 245, uncertainty 2.5, flagged 37 %, scans differ 4.0; moves: no height background 0.0, cone 2.0; no admissible fit 15 %; against stored 2.0
+  stored +5%                     median 246, uncertainty 5.2, flagged 53 %, scans differ 7.0; moves: no height background 0.0, cone 3.0; no admissible fit 31 %; against stored 1.0
+  stored -5%                     median 221, uncertainty 19.1, flagged 73 %, scans differ 14.0; moves: no height background 1.0, cone 12.0; no admissible fit 56 %; against stored 1.0

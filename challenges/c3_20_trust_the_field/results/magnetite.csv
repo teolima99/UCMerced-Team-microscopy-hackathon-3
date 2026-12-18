@@ -1,0 +1,45 @@
+kind,row,column,value,bar,decision,flags,pairs,decision_with_check,reason,pairs_with_check,later_14_pairs,later_bar,published,kit_value,kit_bar,kit_decision,kit_pairs
+empty corner,0,24,-0.10297,0.023245,accept,,4,invalid,not flat where there is no specimen,4,-0.075796,0.021195,0.077859,-0.10282,0.013281,accept,4
+empty corner,775,791,-0.20447,0.02249,accept,,4,invalid,not flat where there is no specimen,4,-0.18523,0.012069,-0.030928,-0.20168,0.017725,accept,8
+cube or film edge,32,16,-0.74374,0.02315,accept,,4,invalid,not flat where there is no specimen,4,-0.45972,0.088816,-0.50431,-0.64735,0.051085,acquire_more,16
+cube or film edge,32,144,0.33511,0.038147,invalid,object moves|object trend,8,invalid,unstable,8,0.30176,0.045795,0.4596,0.33494,0.023887,accept,8
+film,32,272,-0.21513,0.024159,accept,,4,invalid,not flat where there is no specimen,4,-0.22837,0.013085,-0.066338,-0.22457,0.026481,accept,8
+film,32,400,-0.12511,0.024223,accept,,4,invalid,not flat where there is no specimen,4,-0.12692,0.013263,0.037151,-0.12561,0.015708,accept,4
+film,32,528,-0.15789,0.024043,accept,,4,invalid,not flat where there is no specimen,4,-0.16093,0.013356,0.008278,-0.15606,0.029141,accept,8
+film,32,656,-0.15375,0.023712,accept,,4,invalid,not flat where there is no specimen,4,-0.1439,0.013144,0.0029768,-0.15332,0.025889,accept,4
+cube or film edge,160,16,-0.033062,0.024021,accept,,4,invalid,not flat where there is no specimen,4,0.0027758,0.023085,0.14782,-0.0062648,0.023655,accept,16
+film,160,144,-0.17141,0.024239,accept,,4,invalid,not flat where there is no specimen,4,-0.16616,0.013183,0.0080246,-0.15301,0.013689,accept,16
+film,160,272,-0.13311,0.023901,accept,,4,invalid,not flat where there is no specimen,4,-0.14183,0.013263,0.018906,-0.13725,0.020145,accept,8
+film,160,400,-0.15921,0.023951,accept,,4,invalid,not flat where there is no specimen,4,-0.14842,0.013459,0.010926,-0.17014,0.021828,accept,8
+film,160,528,-0.18929,0.02327,accept,,4,invalid,not flat where there is no specimen,4,-0.18474,0.013031,-0.024465,-0.19409,0.024494,accept,8
+film,160,656,-0.16948,0.023263,accept,,4,invalid,not flat where there is no specimen,4,-0.18115,0.012801,-0.012075,-0.17569,0.025722,accept,8
+film,288,16,-0.12918,0.02357,accept,,4,invalid,not flat where there is no specimen,4,-0.12054,0.013175,0.029856,-0.12966,0.029098,accept,4
+film,288,144,-0.090703,0.023942,accept,,4,invalid,not flat where there is no specimen,4,-0.1177,0.013268,0.059432,-0.08535,0.027191,accept,8
+film,288,272,-0.14915,0.023934,accept,,4,invalid,not flat where there is no specimen,4,-0.14269,0.013449,0.026428,-0.14076,0.017874,accept,8
+cube or film edge,288,400,-0.36684,0.042677,invalid,object moves|object trend,8,invalid,unstable,8,-0.35599,0.056211,-0.20684,-0.3666,0.028413,accept,8
+film,288,528,-0.13803,0.023484,accept,,4,invalid,not flat where there is no specimen,4,-0.15925,0.012751,0.012826,-0.1477,0.021194,accept,16
+film,288,656,-0.20326,0.023176,accept,,4,invalid,not flat where there is no specimen,4,-0.2014,0.012566,-0.030253,-0.19489,0.022666,accept,8
+film,416,16,-0.13875,0.023645,accept,,4,invalid,not flat where there is no specimen,4,-0.12995,0.013412,0.030877,-0.12151,0.019311,accept,16
+film,416,144,-0.11283,0.0242,accept,,4,invalid,not flat where there is no specimen,4,-0.08011,0.013022,0.065507,-0.11096,0.017746,accept,8
+cube or film edge,416,272,-0.4022,0.023891,accept,,4,invalid,not flat where there is no specimen,4,-0.59832,0.10225,-0.21723,-0.47226,0.038309,acquire_more,16
+cube or film edge,416,400,0.93578,0.092261,invalid,object moves|object trend,8,invalid,unstable,8,0.84092,0.065387,0.86807,0.93847,0.033621,acquire_more,16
+cube or film edge,416,528,-0.060828,0.023379,accept,,4,invalid,not flat where there is no specimen,4,-0.047641,0.012642,0.1189,-0.056309,0.020269,accept,8
+film,416,656,-0.12522,0.023229,accept,,4,invalid,not flat where there is no specimen,4,-0.12747,0.012571,0.035991,-0.12512,0.013504,accept,4
+film,544,16,-0.17248,0.023589,accept,,4,invalid,not flat where there is no specimen,4,-0.15916,0.012989,-0.0010111,-0.16915,0.023803,accept,8
+film,544,144,-0.11531,0.02286,accept,,4,invalid,not flat where there is no specimen,4,-0.12951,0.012562,0.035137,-0.11962,0.021741,accept,8
+film,544,272,-0.16242,0.023186,accept,,4,invalid,not flat where there is no specimen,4,-0.16966,0.012647,-0.0077166,-0.17044,0.016738,accept,8
+film,544,400,-0.22164,0.023171,accept,,4,invalid,not flat where there is no specimen,4,-0.22165,0.012625,-0.05367,-0.21891,0.029441,accept,8
+film,544,528,-0.15322,0.023215,accept,,4,invalid,not flat where there is no specimen,4,-0.14845,0.012709,0.0068785,-0.16351,0.018705,accept,16
+film,544,656,-0.14525,0.023065,accept,,4,invalid,not flat where there is no specimen,4,-0.14725,0.012557,0.0029569,-0.15568,0.021638,accept,8
+film,672,16,-0.12198,0.023432,accept,,4,invalid,not flat where there is no specimen,4,-0.13813,0.012708,0.03295,-0.1326,0.026175,accept,8
+film,672,144,-0.12438,0.023373,accept,,4,invalid,not flat where there is no specimen,4,-0.14669,0.012785,0.017407,-0.126,0.023871,accept,8
+film,672,272,-0.085082,0.023205,accept,,4,invalid,not flat where there is no specimen,4,-0.094185,0.012514,0.067655,-0.080058,0.02505,accept,8
+film,672,400,-0.24257,0.022813,accept,,4,invalid,not flat where there is no specimen,4,-0.22787,0.012606,-0.069576,-0.2276,0.01716,accept,16
+cube or film edge,672,528,-0.65738,0.023998,accept,,4,invalid,not flat where there is no specimen,4,-0.55812,0.05955,-0.48825,-0.63337,0.023361,accept,16
+cube or film edge,672,656,0.54382,0.02207,accept,,4,invalid,not flat where there is no specimen,4,0.84358,0.13673,0.71552,0.62791,0.050092,acquire_more,16
+film,800,16,-0.075761,0.023108,accept,,4,invalid,not flat where there is no specimen,4,-0.070812,0.01262,0.095842,-0.062295,0.02095,accept,16
+film,800,144,-0.25728,0.022897,accept,,4,invalid,not flat where there is no specimen,4,-0.23376,0.012533,-0.078991,-0.23795,0.027524,accept,8
+cube or film edge,800,272,-0.16542,0.023415,accept,,4,invalid,not flat where there is no specimen,4,-0.1517,0.024158,-0.0037855,-0.15865,0.025494,accept,8
+cube or film edge,800,400,1.622,0.023604,accept,,4,invalid,not flat where there is no specimen,4,1.37,0.1547,1.7664,1.5546,0.048023,acquire_more,16
+cube or film edge,800,528,-0.18714,0.021891,accept,,4,invalid,not flat where there is no specimen,4,-0.19426,0.015453,-0.031631,-0.18683,0.025209,accept,4
+film,800,656,-0.20134,0.022746,accept,,4,invalid,not flat where there is no specimen,4,-0.2073,0.011732,-0.038503,-0.20025,0.016573,accept,8

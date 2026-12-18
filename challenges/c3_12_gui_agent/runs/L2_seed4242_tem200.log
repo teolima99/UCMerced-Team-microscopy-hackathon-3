@@ -1,0 +1,201 @@
+starting tem200: tem_twin3 --no-browser --port 7525 --link-port 8778 --workbench-port 8781 --instrument talos_f200x
+ext/MLM3_Challenges/mlm3/gui_agent.py:465: DeprecationWarning: The function 'unblank' is deprecated and will be removed in version 1.21
+  m.vacuum.column_valves.open(); m.optics.unblank()
+challenges/c3_12_gui_agent/detector.py:122: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  r = _model([torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div(255).to(device)])[0]
+   [agent] parse: window back in place: True
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "parse_gui", "arg": null, "ok": 0.9023, "note": "F1 0.95 (P 0.90, R 1.00), type 1.00, label 0.86", "error": null, "parse": {"precision": 0.9, "recall": 1.0, "f1": 0.9473684210526316, "type_acc": 1.0, "label_acc": 0.8571428571428571, "n_pred": 10, "n_true": 9, "score": 0.9022556390977444}, "seconds": 20.4}
+   [agent] panel beam at (942, 617, 1230, 914): 5 controls; Specimen/Beam | X | Specimen/Beam | Specimen | Holder IN | Exchange. | Beam | Filament ON | BeamValve
+   [agent] valves closed: pressing 'beamvalve'
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "open_gun_valve", "arg": null, "ok": true, "note": "valve open", "error": null, "seconds": 22.6}
+   [agent] panel camera at (37, 645, 335, 804): 11 controls; CameraControl | X | View | Acquire | Live FFT | Exposure | 1s | Binning | 1 | Processing | Gain/dark | Gain/darkraw | Screenin | Screenout
+   [agent] acquire: pressing 'acquire'
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "acquire_image", "arg": null, "ok": true, "note": "gallery 0 -> 1", "error": null, "seconds": 24.7}
+   [agent] panel mag at (1128, 313, 1429, 427): 7 controls; Magnification | Magnification | Mag= | 36kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 36000 -> 46000 (goal 94000)
+   [agent] mag: 3 presses, 46000 -> 94000 (goal 94000)
+   [agent] floating panel not found (None)
+   [agent] panel camera: not located, again
+   [agent] panel camera at (44, 526, 364, 685): 11 controls; CameraControl | View | Acquire | Live FFT | Exposure | 1s | Binning | 1 | Processing | Gain/dark | Gain/darkraw | Screenin | Screenout
+   [agent] camera view: on, running
+   [agent] panel stage at (154, 420, 444, 760): 10 controls; Goniometer | Goniometer | Stage at | x 346.4 nm y 200.0 nm | ×/ Y (μm) | Go | Z= | 0.000 μm · step 40 nm | -z | +Z | Tilt α = | 0.0° | -α | +α | =d1 | 0.0° | -β
+   [agent] panel stage moved to the left edge: 11 controls, 10 before
+   [agent] find_feature: field 0.51 um, 12 particles
+   [agent] stage [0.3464 0.2   ] -> [0.399 0.2  ] (goal [0.39875106 0.2       ])
+   [agent] stage [0.399 0.2  ] -> [0.399 0.252] (goal [0.399      0.25235106])
+   [agent] stage [0.399 0.252] -> [0.37  0.279] (goal [0.36970346 0.27857682])
+   [agent] particle moved by [-0.02929654  0.02657682] um; now 128 px from the centre
+   [agent] stage [0.37  0.279] -> [0.346 0.2  ] (goal [0.3464 0.2   ])
+   [agent] panel mag at (653, 701, 967, 815): 6 controls; Magnification | Magnification | Mag= | 94kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 94000 -> 120000 (goal 36000)
+   [agent] mag: -5 presses, 120000 -> 36000 (goal 36000)
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "find_feature", "arg": null, "ok": true, "note": "feature in view", "error": null, "seconds": 156.1}
+   [agent] panel mag at (821, 355, 1135, 802): 7 controls; Magnification | Magnification | Mag = | 36kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 36000 -> 46000 (goal 108000)
+   [agent] mag: 3 presses, 46000 -> 94000 (goal 108000)
+   [agent] mag: 1 presses, 94000 -> 120000 (goal 108000)
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "change_magnification", "arg": 3.0, "ok": true, "note": "magnification x3.32 (asked x3.00)", "error": null, "seconds": 24.1}
+   [agent] panel illum at (1023, 305, 1323, 403): 5 controls; Brightness / Spot | Brightness/Spot | Brightness | 45.714 | Spot | 3
+   [agent] beam 1.07 um
+   [agent] illum: 1 presses, 1.07 -> 0.818 (goal 0.535)
+   [agent] illum: 2 presses, 0.818 -> 0.469 (goal 0.535)
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "change_beam_diameter", "arg": 0.5, "ok": true, "note": "beam size x0.44 (asked x0.50)", "error": null, "seconds": 35.4}
+   [agent] panel mag at (770, 534, 1094, 676): 7 controls; Magnification | Magnification | Mag = | 120kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] panel mag at (863, 688, 1151, 802): 7 controls; Magnification | Magnification | Mag= | 120kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 120000 -> 150000 (goal 190000)
+   [agent] mag: 1 presses, 150000 -> 190000 (goal 190000)
+   [agent] panel illum at (778, 645, 1079, 743): 5 controls; Brightness / Spot | X | Brightness/Spot | Brightness | 46.867 | Spot | 3
+   [agent] beam 0.449 um
+   [agent] illum: 1 presses, 0.449 -> 0.354 (goal 1.3)
+   [agent] illum: -5 presses, 0.354 -> 1.1 (goal 1.3)
+   [agent] illum: -1 presses, 1.1 -> 1.36 (goal 1.3)
+   [agent] floating panel not found (None)
+   [agent] panel camera: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel camera: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel camera: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel camera: not located, again
+   [agent] panel camera at (1132, 575, 1453, 805): 11 controls; CameraControl | View | Acquire | Live FFT | Exposure | 1s | Binning | Processing | Gain/dark | Gain/darkraw | Screen in | Screen out
+   [agent] camera view: on, running
+   [agent] panel focus at (870, 279, 1166, 449): 5 controls; Focus | + | C10 (defocus) | 2000 nm | Eucentric | Fine | Coarse
+   [agent] panel focus moved to the left edge: 6 controls, 5 before
+   [agent] focus: 1 presses, 2000 -> 2100 (goal -500)
+   [agent] focus: -26 presses, 2100 -> -500 (goal -500)
+   [agent] focus: 5 presses, -500 -> 0 (goal 0)
+   [agent] focus: 5 presses, 0 -> 500 (goal 500)
+   [agent] focus: 5 presses, 500 -> 1000 (goal 1000)
+   [agent] focus: 5 presses, 1000 -> 1500 (goal 1500)
+   [agent] focus: 5 presses, 1500 -> 2000 (goal 2000)
+   [agent] focus: 5 presses, 2000 -> 2500 (goal 2500)
+   [agent] focus: 5 presses, 2500 -> 3000 (goal 3000)
+   [agent] focus: 5 presses, 3000 -> 3500 (goal 3500)
+   [agent] focus: 5 presses, 3500 -> 4000 (goal 4000)
+   [agent] focus: 5 presses, 4000 -> 4500 (goal 4500)
+   [agent] focus: -49 presses, 4500 -> -400 (goal -380)
+   [agent] focus: 3 presses, -400 -> -100 (goal -130)
+   [agent] focus: 2 presses, -100 -> 100 (goal 120)
+   [agent] focus: 1 presses, 100 -> 110 (goal -170)
+   [agent] focus: -28 presses, 110 -> -170 (goal -170)
+   [agent] focus: 12 presses, -170 -> -50 (goal -50)
+   [agent] focus: 12 presses, -50 -> 70 (goal 70)
+   [agent] defocus series (nm: detail): -500: 23.0, -400: 17.4, -170: 8.8, -100: 2.7, -50: 1.0, 0: -0.1, 70: 1.5, 100: 3.1, 500: 53.9, 1000: 181.2, 1500: 265.3, 2000: 259.4, 2500: 322.6, 3000: 317.2, 3500: 310.5, 4000: 280.4, 4500: 299.2 -> -20
+   [agent] focus: -9 presses, 70 -> -20 (goal -20)
+   [agent] panel illum at (111, 471, 402, 569): 5 controls; Brightness/ Spot | Brightness/Spot | Brightness | 45.124 | Spot | 3
+   [agent] beam 1.38 um
+   [agent] illum: 1 presses, 1.38 -> 1.12 (goal 0.449)
+   [agent] illum: 4 presses, 1.12 -> 0.469 (goal 0.449)
+   [agent] panel mag at (256, 63, 563, 233): 7 controls; Magnification | Magnification | Mag= | 190kx | -Mag | +Mag | LM | Mi | SA | Mh | CETA | CETA SEARCH·0.1 S
+   [agent] mag: 1 presses, 190000 -> 245000 (goal 120000)
+   [agent] mag: -3 presses, 245000 -> 120000 (goal 120000)
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "maximize_focus", "arg": null, "ok": true, "note": "defocus 2003 -> 23 nm (needed < 300)", "error": null, "seconds": 401.2}
+   [agent] panel stage at (1097, 60, 1420, 400): 11 controls; Goniometer | OU | Goniometer | Stage at | x346.0nmy200.0nm | cre | X / Y (μm) | 0.346 | 0.200 | Go | Z = | 0.000 μm · step 40 nm | z- | +Z | Tilt α = | 0.0° | -
+ext/MLM3_Challenges/mlm3/gui_agent.py:303: DeprecationWarning: The property 'value' is deprecated and will be removed in version 1.21
+  return float(self.m.optics.acceleration_voltage.value) / 1e3 if self.m else float(self.s.Get("AP_MANUALKV", 0)[1]) / 1e3
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "store_image", "arg": null, "ok": true, "note": "image_HT200kV_X0.346um_Y0.200um.png (HT 200.0 kV, stage 0.346, 0.200 um)", "error": null, "seconds": 18.0}
+   [agent] panel beam at (1161, 233, 1445, 393): 5 controls; Specimen/Beam | Specimen/Beam | Specimen | Holder IN | Exchange. | Beam | FilamentON | BeamValve
+   [agent] valves closed: pressing 'beamvalve'
+   [agent] panel stage at (529, 474, 846, 729): 12 controls; Goniometer | Goniometer | Stage at | x346.0 nmy200.0nm | X / Y (μm) | 0.346 | 0.200 | Go | Z = | 0.000 μm·step 40 nm | -Z | +Z | =D1I | 0.00 | -α | +a | =d= | 0
+   [agent] stage [0.346 0.2  ] -> [ 1.05 -0.3 ] (goal [ 1.046 -0.3  ])
+   [agent] floating panel not found (None)
+   [agent] panel camera: not located, again
+   [agent] panel camera at (1283, 438, 1600, 914): 11 controls; Camera Control | View | Acquire | Live FFT | Exposure | 1s | + | Binning | 1 | Processing | Gain/dark | Gain/darkraw | Screenin | Screen out
+   [agent] acquire: pressing 'acquire'
+{"gui": "tem200", "placement": [40, 20], "layout": "random", "layout_seed": 424210, "level": 2, "task": "run_api_sequence", "arg": ["m.vacuum.column_valves.open()", "m.specimen.stage.relative_move(StagePosition(x=7e-07, y=-5e-07))", "m.acquisition.acquire_camera_image(CameraType.BM_CETA, 1024, 0.5)"], "ok": true, "note": "valve open; stage 1.05, -0.30 um (asked 1.05, -0.30); images 2 -> 3", "error": null, "seconds": 72.3}
+ext/MLM3_Challenges/mlm3/gui_agent.py:465: DeprecationWarning: The function 'unblank' is deprecated and will be removed in version 1.21
+  m.vacuum.column_valves.open(); m.optics.unblank()
+   [agent] parse: window back in place: True
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "parse_gui", "arg": null, "ok": 0.9401, "note": "F1 0.97 (P 0.95, R 1.00), type 1.00, label 0.90", "error": null, "parse": {"precision": 0.9487179487179487, "recall": 1.0, "f1": 0.9736842105263158, "type_acc": 1.0, "label_acc": 0.896551724137931, "n_pred": 39, "n_true": 37, "score": 0.9401088929219602}, "seconds": 19.2}
+   [agent] panel beam at (572, 600, 861, 698): 5 controls; BeamSettings | BeamSettings | HolderIn | SampleExchange... | Beam | Col.Valves Closed
+   [agent] valves closed: pressing 'colvalvesclosed'
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "open_gun_valve", "arg": null, "ok": true, "note": "valve open", "error": null, "seconds": 24.1}
+   [agent] panel camera at (1238, 183, 1529, 409): 11 controls; Camera | X | Camera | Search | Acquire | Live FFT | Exposuretime | 1s | Exp.< | Exp. > | Binning | 1 | Bin< | Bin > | Processing | Gain/dark | Screen | Processi
+   [agent] acquire: pressing 'acquire'
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "acquire_image", "arg": null, "ok": true, "note": "gallery 0 -> 1", "error": null, "seconds": 27.5}
+   [agent] panel mag at (929, 322, 1212, 436): 7 controls; Magnification | Magnification | Mag= | 36kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 36000 -> 46000 (goal 94000)
+   [agent] mag: 3 presses, 46000 -> 94000 (goal 94000)
+   [agent] panel camera at (16, 615, 311, 841): 11 controls; Camera | Camera | Search | Acquire | Live FFT | Exposuretime | 1s | Exp.< | Exp. > | Binning | 1 | Bin< | Bin > | Processing | Gain/dark | Screen | Processing |
+   [agent] camera view: on, running
+   [agent] floating panel not found (None)
+   [agent] panel stage: not located, again
+   [agent] panel stage at (142, 414, 446, 754): 13 controls; Stage | Stage | x346.4 nmy 200.0 nm | 0.000 μm · | Z | step40nm | 0.0° | Tilt Y | 0.0° | Stage Neutral (tilt)
+   [agent] panel stage moved to the left edge: 13 controls, 13 before
+   [agent] find_feature: field 0.54 um, 13 particles
+   [agent] stage arrows [-3 -7] presses -> [0.3973 0.1948] (goal [0.39875106 0.2       ])
+   [agent] stage arrows [ 1 -3] presses -> [0.4025 0.2457] (goal [0.3973     0.24715106])
+   [agent] stage arrows [-11  -7] presses -> [0.4431 0.1387] (goal [0.44021668 0.142486  ])
+   [agent] particle moved by [ 0.03771668 -0.103214  ] um; now 10 px from the centre
+   [agent] panel mag at (832, 474, 1122, 587): 7 controls; Magnification | x | Magnification | Mag= | 94kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 94000 -> 120000 (goal 36000)
+   [agent] mag: -5 presses, 120000 -> 36000 (goal 36000)
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "find_feature", "arg": null, "ok": true, "note": "feature in view", "error": null, "seconds": 180.8}
+   [agent] panel mag at (455, 485, 749, 599): 7 controls; Magnification | Magnification | Mag= | 36kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 36000 -> 46000 (goal 72000)
+   [agent] mag: 2 presses, 46000 -> 74000 (goal 72000)
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "change_magnification", "arg": 2.0, "ok": true, "note": "magnification x2.05 (asked x2.00)", "error": null, "seconds": 23.6}
+   [agent] panel illum at (28, 206, 337, 366): 5 controls; Brightness/ Spot | Brightness/Spot | Brightness | 45.714 | Spot | 3
+   [agent] beam 1.07 um
+   [agent] illum: 1 presses, 1.07 -> 0.818 (goal 2.14)
+   [agent] illum: -4 presses, 0.818 -> 2.37 (goal 2.14)
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "change_beam_diameter", "arg": 2.0, "ok": true, "note": "beam size x2.21 (asked x2.00)", "error": null, "seconds": 50.4}
+   [agent] panel mag at (1203, 510, 1504, 623): 7 controls; Magnification | Magnification | Mag= | 74kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] panel mag at (1210, 655, 1509, 825): 7 controls; Magnification | Magnification | Mag = | 74kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 74000 -> 94000 (goal 190000)
+   [agent] mag: 3 presses, 94000 -> 190000 (goal 190000)
+   [agent] panel camera at (600, 669, 904, 894): 11 controls; Camera | X | Camera | Search | Acquire | Live FFT | Exposuretime | 1s | Exp.< | Exp. > | Binning | 1 | Bin< | Bin > | Processing | Gain/dark | Screen | Processi
+   [agent] camera view: on, running
+   [agent] panel focus at (783, 652, 1094, 822): 5 controls; OBJFOCUS | Defocus | 2000 nm | STDFocus | Step | FINE | COARSE
+   [agent] panel focus moved to the left edge: 6 controls, 5 before
+   [agent] focus: 1 presses, 2000 -> 2100 (goal -500)
+   [agent] focus: -26 presses, 2100 -> -500 (goal -500)
+   [agent] focus: 5 presses, -500 -> 0 (goal 0)
+   [agent] focus: 5 presses, 0 -> 500 (goal 500)
+   [agent] focus: 5 presses, 500 -> 1000 (goal 1000)
+   [agent] focus: 5 presses, 1000 -> 1500 (goal 1500)
+   [agent] focus: 5 presses, 1500 -> 2000 (goal 2000)
+   [agent] focus: 5 presses, 2000 -> 2500 (goal 2500)
+   [agent] focus: 5 presses, 2500 -> 3000 (goal 3000)
+   [agent] focus: 5 presses, 3000 -> 3500 (goal 3500)
+   [agent] focus: 5 presses, 3500 -> 4000 (goal 4000)
+   [agent] focus: 5 presses, 4000 -> 4500 (goal 4500)
+   [agent] focus: -47 presses, 4500 -> -200 (goal -160)
+   [agent] focus: 3 presses, -200 -> 100 (goal 90)
+   [agent] focus: 2 presses, 100 -> 300 (goal 340)
+   [agent] focus: 1 presses, 300 -> 310 (goal -80)
+   [agent] focus: -39 presses, 310 -> -80 (goal -80)
+   [agent] focus: 12 presses, -80 -> 40 (goal 40)
+   [agent] focus: 12 presses, 40 -> 160 (goal 160)
+   [agent] defocus series (nm: detail): -500: 22.4, -200: 4.1, -80: 1.1, 0: 0.2, 40: -0.2, 100: 1.2, 160: 3.0, 300: 4.6, 500: 18.0, 1000: 19.5, 1500: 80.0, 2000: 104.1, 2500: 95.6, 3000: 108.6, 3500: 33.3, 4000: 105.7, 4500: 97.0 -> 20
+   [agent] focus: -14 presses, 160 -> 20 (goal 20)
+   [agent] panel mag at (730, 473, 1023, 586): 6 controls; Magnification | Magnification | Mag= | 190kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 190000 -> 245000 (goal 74000)
+   [agent] mag: -5 presses, 245000 -> 74000 (goal 74000)
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "maximize_focus", "arg": null, "ok": true, "note": "defocus 2003 -> 17 nm (needed < 300)", "error": null, "seconds": 385.8}
+   [agent] floating panel not found (None)
+   [agent] panel stage: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel stage: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel stage: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel stage: not located, again
+   [agent] floating panel not found (None)
+   [agent] panel stage: not located, again
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "store_image", "arg": null, "ok": false, "note": "no file named ..._HT<kV>kV_X<x>um_Y<y>um: ", "error": "RuntimeError('the stage panel was not found')", "seconds": 73.4}
+ext/MLM3_Challenges/mlm3/gui_agent.py:347: DeprecationWarning: The property 'defocus' is deprecated and will be removed in version 1.17
+  return float(self.m.optics.defocus)
+   [agent] panel focus at (902, 292, 1200, 382): 4 controls; OBJFOCUS | Defocus | 20 nm | STDFocus
+   [agent] focus: 1 presses, 20 -> 40 (goal 540)
+   [agent] focus: 25 presses, 40 -> 540 (goal 540)
+   [agent] panel beam at (972, 101, 1271, 261): 5 controls; BeamSettings | BeamSettings | HolderIn | Sample Exchange | Beam | Col.ValvesClosed
+   [agent] valves closed: pressing 'colvalvesclosed'
+   [agent] panel mag at (65, 513, 363, 627): 7 controls; Magnification | Magnification | Mag= | 74kx | -Mag | +Mag | LM | Mi | SA | Mh
+   [agent] mag: 1 presses, 74000 -> 94000 (goal 150568)
+   [agent] mag: 2 presses, 94000 -> 150000 (goal 150568)
+   [agent] panel camera at (177, 398, 471, 624): 11 controls; Camera | Camera | Search | Acquire | Live FFT | Exposuretime | 1s | Exp.< | Exp. > | Binning | 1 | Bin< | Bin > | Processing | Gain/dark | Screen | Processing |
+   [agent] acquire: pressing 'acquire'
+{"gui": "tem200", "placement": [-260, 60], "layout": "random", "layout_seed": 424211, "level": 2, "task": "run_api_sequence", "arg": ["m.optics.defocus += 5.2e-07", "m.vacuum.column_valves.open()", "m.optics.magnification.value = 150568", "m.acquisition.acquire_camera_image(CameraType.BM_CETA, 1024, 0.5)"], "ok": true, "note": "defocus 540 nm (asked 540); valve open; mag 150568 (asked 150568); images 2 -> 3", "error": null, "seconds": 115.1}
+
+level 2 score 0.312 (parse 0.921)  {'tem200': 0.9356888888888888}

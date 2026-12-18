@@ -1,0 +1,109 @@
+{
+ "tem_autofocus": {
+  "pass_rate": 1.0,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": true,
+    "seconds": 18.5,
+    "error": null,
+    "defocus_nm": 16.58645458081553
+   },
+   {
+    "seed": 202,
+    "ok": true,
+    "seconds": 21.5,
+    "error": null,
+    "defocus_nm": -29.767758302593293
+   },
+   {
+    "seed": 203,
+    "ok": true,
+    "seconds": 20.4,
+    "error": null,
+    "defocus_nm": 3.7509194454020953
+   }
+  ]
+ },
+ "eucentric_height": {
+  "pass_rate": 1.0,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": true,
+    "seconds": 21.8,
+    "error": null,
+    "end_um": -0.04094188494681106
+   },
+   {
+    "seed": 202,
+    "ok": true,
+    "seconds": 20.9,
+    "error": null,
+    "end_um": 0.007796946622395495
+   },
+   {
+    "seed": 203,
+    "ok": true,
+    "seconds": 19.8,
+    "error": null,
+    "end_um": -0.012652836583683325
+   }
+  ]
+ },
+ "center_c2_aperture": {
+  "pass_rate": 0.6666666666666666,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": true,
+    "seconds": 34.4,
+    "error": null,
+    "end": 0.0031715091417607324
+   },
+   {
+    "seed": 202,
+    "ok": true,
+    "seconds": 39.4,
+    "error": null,
+    "end": 0.003379397432387157
+   },
+   {
+    "seed": 203,
+    "ok": false,
+    "seconds": 54.4,
+    "error": null,
+    "end": 0.014029980739749053
+   }
+  ]
+ },
+ "raster_count": {
+  "pass_rate": 0.0,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": false,
+    "seconds": 76.6,
+    "error": null,
+    "true": 131,
+    "count": 303
+   },
+   {
+    "seed": 202,
+    "ok": false,
+    "seconds": 53.0,
+    "error": null,
+    "true": 84,
+    "count": 258
+   },
+   {
+    "seed": 203,
+    "ok": false,
+    "seconds": 54.9,
+    "error": null,
+    "true": 136,
+    "count": 272
+   }
+  ]
+ }
+}

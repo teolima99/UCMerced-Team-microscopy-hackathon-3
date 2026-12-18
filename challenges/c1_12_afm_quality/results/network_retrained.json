@@ -1,0 +1,131 @@
+{
+  "protocol": "Held-out Diana subject; synthetic perturbations only",
+  "train_source_files": 32,
+  "test_source_files": 8,
+  "history": [
+    {
+      "epoch": 1,
+      "train_cross_entropy": 1.100779812335968,
+      "heldout_accuracy": 0.3645833333333333
+    },
+    {
+      "epoch": 2,
+      "train_cross_entropy": 0.5821556460857391,
+      "heldout_accuracy": 0.7739583333333333
+    },
+    {
+      "epoch": 3,
+      "train_cross_entropy": 0.3770503032207489,
+      "heldout_accuracy": 0.796875
+    },
+    {
+      "epoch": 4,
+      "train_cross_entropy": 0.2950711941719055,
+      "heldout_accuracy": 0.903125
+    },
+    {
+      "epoch": 5,
+      "train_cross_entropy": 0.27718233823776245,
+      "heldout_accuracy": 0.8947916666666667
+    },
+    {
+      "epoch": 6,
+      "train_cross_entropy": 0.24544607758522033,
+      "heldout_accuracy": 0.8375
+    },
+    {
+      "epoch": 7,
+      "train_cross_entropy": 0.23928552448749543,
+      "heldout_accuracy": 0.8239583333333333
+    }
+  ],
+  "classification_report": {
+    "unmodified": {
+      "precision": 0.5402985074626866,
+      "recall": 0.9427083333333334,
+      "f1-score": 0.6869070208728653,
+      "support": 192.0
+    },
+    "added_random_noise": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 192.0
+    },
+    "added_line_offsets": {
+      "precision": 1.0,
+      "recall": 0.17708333333333334,
+      "f1-score": 0.3008849557522124,
+      "support": 192.0
+    },
+    "synthetic_blur": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 192.0
+    },
+    "synthetic_double_tip": {
+      "precision": 0.927536231884058,
+      "recall": 1.0,
+      "f1-score": 0.9624060150375939,
+      "support": 192.0
+    },
+    "accuracy": 0.8239583333333333,
+    "macro avg": {
+      "precision": 0.8935669478693489,
+      "recall": 0.8239583333333333,
+      "f1-score": 0.7900395983325343,
+      "support": 960.0
+    },
+    "weighted avg": {
+      "precision": 0.893566947869349,
+      "recall": 0.8239583333333333,
+      "f1-score": 0.7900395983325343,
+      "support": 960.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      181,
+      0,
+      0,
+      0,
+      11
+    ],
+    [
+      0,
+      192,
+      0,
+      0,
+      0
+    ],
+    [
+      154,
+      0,
+      34,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      192,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      192
+    ]
+  ],
+  "labels": [
+    "unmodified",
+    "added_random_noise",
+    "added_line_offsets",
+    "synthetic_blur",
+    "synthetic_double_tip"
+  ]
+}

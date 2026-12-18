@@ -1,0 +1,12 @@
+tem_autofocus {'seed': 201, 'ok': True, 'seconds': 18.5, 'error': None, 'defocus_nm': 16.58645458081553}
+tem_autofocus {'seed': 202, 'ok': True, 'seconds': 21.5, 'error': None, 'defocus_nm': -29.767758302593293}
+tem_autofocus {'seed': 203, 'ok': True, 'seconds': 20.4, 'error': None, 'defocus_nm': 3.7509194454020953}
+eucentric_height {'seed': 201, 'ok': True, 'seconds': 21.8, 'error': None, 'end_um': -0.04094188494681106}
+eucentric_height {'seed': 202, 'ok': True, 'seconds': 20.9, 'error': None, 'end_um': 0.007796946622395495}
+eucentric_height {'seed': 203, 'ok': True, 'seconds': 19.8, 'error': None, 'end_um': -0.012652836583683325}
+center_c2_aperture {'seed': 201, 'ok': True, 'seconds': 34.4, 'error': None, 'end': 0.0031715091417607324}
+center_c2_aperture {'seed': 202, 'ok': True, 'seconds': 39.4, 'error': None, 'end': 0.003379397432387157}
+center_c2_aperture {'seed': 203, 'ok': False, 'seconds': 54.4, 'error': None, 'end': 0.014029980739749053}
+raster_count {'seed': 201, 'ok': False, 'seconds': 76.6, 'error': None, 'true': 131, 'count': 303}
+raster_count {'seed': 202, 'ok': False, 'seconds': 53.0, 'error': None, 'true': 84, 'count': 258}
+raster_count {'seed': 203, 'ok': False, 'seconds': 54.9, 'error': None, 'true': 136, 'count': 272}

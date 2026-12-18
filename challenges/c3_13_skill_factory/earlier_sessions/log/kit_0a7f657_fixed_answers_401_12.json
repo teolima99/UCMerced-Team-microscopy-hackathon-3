@@ -1,0 +1,494 @@
+{
+ "raster_count": [
+  {
+   "seed": 401,
+   "ok": true,
+   "true": 249,
+   "count": 227,
+   "relative_error": 0.08835341365461848
+  },
+  {
+   "seed": 402,
+   "ok": true,
+   "true": 232,
+   "count": 227,
+   "relative_error": 0.021551724137931036
+  },
+  {
+   "seed": 403,
+   "ok": true,
+   "true": 214,
+   "count": 227,
+   "relative_error": 0.06074766355140187
+  },
+  {
+   "seed": 404,
+   "ok": true,
+   "true": 209,
+   "count": 227,
+   "relative_error": 0.0861244019138756
+  },
+  {
+   "seed": 405,
+   "ok": true,
+   "true": 247,
+   "count": 227,
+   "relative_error": 0.08097165991902834
+  },
+  {
+   "seed": 406,
+   "ok": true,
+   "true": 202,
+   "count": 227,
+   "relative_error": 0.12376237623762376
+  },
+  {
+   "seed": 407,
+   "ok": true,
+   "true": 205,
+   "count": 227,
+   "relative_error": 0.1073170731707317
+  },
+  {
+   "seed": 408,
+   "ok": true,
+   "true": 228,
+   "count": 227,
+   "relative_error": 0.0043859649122807015
+  },
+  {
+   "seed": 409,
+   "ok": true,
+   "true": 216,
+   "count": 227,
+   "relative_error": 0.05092592592592592
+  },
+  {
+   "seed": 410,
+   "ok": true,
+   "true": 246,
+   "count": 227,
+   "relative_error": 0.07723577235772358
+  },
+  {
+   "seed": 411,
+   "ok": false,
+   "true": 195,
+   "count": 227,
+   "relative_error": 0.1641025641025641
+  },
+  {
+   "seed": 412,
+   "ok": true,
+   "true": 227,
+   "count": 227,
+   "relative_error": 0.0
+  }
+ ],
+ "find_particles (a)": [
+  {
+   "seed": 401,
+   "ok": false,
+   "true": 36,
+   "found": 0,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 402,
+   "ok": false,
+   "true": 179,
+   "found": 156,
+   "matched": 4,
+   "f1": 0.023880597014925377
+  },
+  {
+   "seed": 403,
+   "ok": false,
+   "true": 44,
+   "found": 0,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 404,
+   "ok": false,
+   "true": 40,
+   "found": 0,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 405,
+   "ok": false,
+   "true": 201,
+   "found": 205,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 406,
+   "ok": false,
+   "true": 449,
+   "found": 434,
+   "matched": 10,
+   "f1": 0.022650056625141562
+  },
+  {
+   "seed": 407,
+   "ok": false,
+   "true": 158,
+   "found": 156,
+   "matched": 1,
+   "f1": 0.006369426751592356
+  },
+  {
+   "seed": 408,
+   "ok": false,
+   "true": 145,
+   "found": 156,
+   "matched": 2,
+   "f1": 0.013289036544850499
+  },
+  {
+   "seed": 409,
+   "ok": false,
+   "true": 34,
+   "found": 0,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 410,
+   "ok": false,
+   "true": 165,
+   "found": 156,
+   "matched": 1,
+   "f1": 0.006230529595015577
+  },
+  {
+   "seed": 411,
+   "ok": false,
+   "true": 39,
+   "found": 0,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 412,
+   "ok": false,
+   "true": 149,
+   "found": 156,
+   "matched": 1,
+   "f1": 0.006557377049180328
+  }
+ ],
+ "find_particles (b)": [
+  {
+   "seed": 401,
+   "ok": false,
+   "true": 36,
+   "found": 35,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 402,
+   "ok": false,
+   "true": 179,
+   "found": 175,
+   "matched": 3,
+   "f1": 0.01694915254237288
+  },
+  {
+   "seed": 403,
+   "ok": false,
+   "true": 44,
+   "found": 44,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 404,
+   "ok": false,
+   "true": 40,
+   "found": 37,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 405,
+   "ok": false,
+   "true": 201,
+   "found": 211,
+   "matched": 2,
+   "f1": 0.00970873786407767
+  },
+  {
+   "seed": 406,
+   "ok": false,
+   "true": 449,
+   "found": 452,
+   "matched": 8,
+   "f1": 0.01775804661487236
+  },
+  {
+   "seed": 407,
+   "ok": false,
+   "true": 158,
+   "found": 157,
+   "matched": 1,
+   "f1": 0.006349206349206348
+  },
+  {
+   "seed": 408,
+   "ok": false,
+   "true": 145,
+   "found": 163,
+   "matched": 2,
+   "f1": 0.012987012987012988
+  },
+  {
+   "seed": 409,
+   "ok": false,
+   "true": 34,
+   "found": 35,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 410,
+   "ok": false,
+   "true": 165,
+   "found": 169,
+   "matched": 4,
+   "f1": 0.023952095808383235
+  },
+  {
+   "seed": 411,
+   "ok": false,
+   "true": 39,
+   "found": 46,
+   "matched": 0,
+   "f1": 0.0
+  },
+  {
+   "seed": 412,
+   "ok": false,
+   "true": 149,
+   "found": 155,
+   "matched": 2,
+   "f1": 0.013157894736842105
+  }
+ ],
+ "center_c2_aperture": [
+  {
+   "seed": 401,
+   "ok": false,
+   "start": 0.321658673977945,
+   "end": 0.22287307248383958
+  },
+  {
+   "seed": 402,
+   "ok": false,
+   "start": 0.30265929844696077,
+   "end": 0.30265929844696077
+  },
+  {
+   "seed": 403,
+   "ok": false,
+   "start": 0.28358091867994517,
+   "end": 0.28358091867994517
+  },
+  {
+   "seed": 404,
+   "ok": false,
+   "start": 0.25370199655881154,
+   "end": 0.25370199655881154
+  },
+  {
+   "seed": 405,
+   "ok": false,
+   "start": 0.4060015874402597,
+   "end": 0.4060015874402597
+  },
+  {
+   "seed": 406,
+   "ok": false,
+   "start": 0.35093024437082926,
+   "end": 0.35093024437082926
+  },
+  {
+   "seed": 407,
+   "ok": false,
+   "start": 0.2458447663206607,
+   "end": 0.2458447663206607
+  },
+  {
+   "seed": 408,
+   "ok": false,
+   "start": 0.23112870949553319,
+   "end": 0.23112870949553319
+  },
+  {
+   "seed": 409,
+   "ok": false,
+   "start": 0.3625814612954855,
+   "end": 0.3625814612954855
+  },
+  {
+   "seed": 410,
+   "ok": false,
+   "start": 0.24084820950636637,
+   "end": 0.24084820950636637
+  },
+  {
+   "seed": 411,
+   "ok": false,
+   "start": 0.2504526979313231,
+   "end": 0.2504526979313231
+  },
+  {
+   "seed": 412,
+   "ok": false,
+   "start": 0.4011715636216105,
+   "end": 0.4011715636216105
+  }
+ ],
+ "tem_autofocus": [
+  {
+   "seed": 401,
+   "ok": false,
+   "defocus_nm": 639.8197392186912
+  },
+  {
+   "seed": 402,
+   "ok": false,
+   "defocus_nm": 1110.203135066697
+  },
+  {
+   "seed": 403,
+   "ok": false,
+   "defocus_nm": 1198.9430454595413
+  },
+  {
+   "seed": 404,
+   "ok": false,
+   "defocus_nm": 1266.8949904280896
+  },
+  {
+   "seed": 405,
+   "ok": false,
+   "defocus_nm": 2242.9756198426735
+  },
+  {
+   "seed": 406,
+   "ok": false,
+   "defocus_nm": -2951.48805523809
+  },
+  {
+   "seed": 407,
+   "ok": false,
+   "defocus_nm": -2960.6180259603907
+  },
+  {
+   "seed": 408,
+   "ok": false,
+   "defocus_nm": 1021.1070248623967
+  },
+  {
+   "seed": 409,
+   "ok": false,
+   "defocus_nm": 526.3290297569755
+  },
+  {
+   "seed": 410,
+   "ok": false,
+   "defocus_nm": 2636.307321454018
+  },
+  {
+   "seed": 411,
+   "ok": false,
+   "defocus_nm": -2999.977220563825
+  },
+  {
+   "seed": 412,
+   "ok": false,
+   "defocus_nm": -911.3420354784796
+  }
+ ],
+ "eucentric_height": [
+  {
+   "seed": 401,
+   "ok": false,
+   "start_um": 7.26363027181942,
+   "end_um": 7.26363027181942
+  },
+  {
+   "seed": 402,
+   "ok": false,
+   "start_um": -8.941556585021317,
+   "end_um": -8.941556585021317
+  },
+  {
+   "seed": 403,
+   "ok": false,
+   "start_um": -5.274968211119995,
+   "end_um": -5.274968211119995
+  },
+  {
+   "seed": 404,
+   "ok": false,
+   "start_um": 7.77577719592955,
+   "end_um": 7.77577719592955
+  },
+  {
+   "seed": 405,
+   "ok": false,
+   "start_um": 8.725691286823713,
+   "end_um": 8.725691286823713
+  },
+  {
+   "seed": 406,
+   "ok": false,
+   "start_um": -9.670758711104282,
+   "end_um": -9.670758711104282
+  },
+  {
+   "seed": 407,
+   "ok": false,
+   "start_um": -9.48110114140436,
+   "end_um": -9.48110114140436
+  },
+  {
+   "seed": 408,
+   "ok": false,
+   "start_um": 13.801928309770302,
+   "end_um": 13.801928309770302
+  },
+  {
+   "seed": 409,
+   "ok": false,
+   "start_um": 9.58288660319522,
+   "end_um": 9.58288660319522
+  },
+  {
+   "seed": 410,
+   "ok": false,
+   "start_um": -12.772048036870547,
+   "end_um": -12.772048036870547
+  },
+  {
+   "seed": 411,
+   "ok": false,
+   "start_um": -13.246240086550825,
+   "end_um": -13.246240086550825
+  },
+  {
+   "seed": 412,
+   "ok": false,
+   "start_um": 12.608018514560536,
+   "end_um": 12.608018514560536
+  }
+ ]
+}

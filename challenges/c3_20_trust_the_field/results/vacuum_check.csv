@@ -1,0 +1,7 @@
+counts,reference_error_rad,scenes,accepted,wrongly_accepted,accepted_with_check,wrongly_accepted_with_check,error_bar_of_check_rad
+15,0.0,100,1,0.02,0.93,0.02,0.04007
+15,0.06,100,1,0.98,0.25,0.24,0.04066
+15,0.12,100,0.99,0.99,0,0,0.0414
+50,0.0,100,1,0,0.95,0,0.04385
+50,0.06,100,1,0.99,0.37,0.36,0.044
+50,0.12,100,1,1,0.01,0.01,0.04652

@@ -1,0 +1,16 @@
+raster_count         seed 401  FAIL  56.3 s  {"true": 205, "count": 172, "relative_error": 0.16097560975609757}
+raster_count         seed 402  ok    63.9 s  {"true": 229, "count": 260, "relative_error": 0.13537117903930132}
+raster_count         seed 403  ok    59.8 s  {"true": 196, "count": 205, "relative_error": 0.04591836734693878}
+raster_count         seed 404  ok    52.4 s  {"true": 236, "count": 230, "relative_error": 0.025423728813559324}
+raster_count         seed 405  ok    52.8 s  {"true": 237, "count": 229, "relative_error": 0.03375527426160337}
+raster_count         seed 406  ok    48.5 s  {"true": 239, "count": 241, "relative_error": 0.008368200836820083}
+raster_count         seed 407  ok    49.7 s  {"true": 246, "count": 249, "relative_error": 0.012195121951219513}
+raster_count         seed 408  ok    53.3 s  {"true": 241, "count": 252, "relative_error": 0.04564315352697095}
+raster_count         seed 409  ok    54.1 s  {"true": 214, "count": 214, "relative_error": 0.0}
+raster_count         seed 410  ok    53.2 s  {"true": 238, "count": 240, "relative_error": 0.008403361344537815}
+raster_count         seed 411  ok    58.0 s  {"true": 256, "count": 225, "relative_error": 0.12109375}
+raster_count         seed 412  ok    56.0 s  {"true": 258, "count": 266, "relative_error": 0.031007751937984496}
+raster_count         pass 0.92  mean 55 s  score 0.775
+score 0.155
+EXIT 0
+done

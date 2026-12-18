@@ -1,0 +1,4 @@
+change of sharpness / scan-to-scan spread, mean of 8 scans (smallest to largest fall); alarm limit of degrade.py: -4.7
+whole tip  5 nm, cut to a flat end of radius 2 nm: -7.0 (-5.3 to -8.1)   5 nm: -30.6 (-28.6 to -32.8)   10 nm: -35.7 (-33.5 to -37.6)
+whole tip 10 nm, cut to a flat end of radius 2 nm: -5.2 (-4.2 to -5.9)   5 nm: -29.0 (-27.3 to -31.3)   10 nm: -35.2 (-32.7 to -36.9)
+whole tip 20 nm, cut to a flat end of radius 2 nm: -3.5 (-2.9 to -4.0)   5 nm: -26.0 (-23.9 to -28.4)   10 nm: -33.7 (-31.9 to -35.8)

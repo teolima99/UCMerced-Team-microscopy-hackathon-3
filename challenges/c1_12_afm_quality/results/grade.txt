@@ -1,0 +1,55 @@
+
+1. mean of each run                          score score_aligned   sharpness    noise_nm    delay_nm   detail_nm correlation   one_image    along_nm   across_nm
+Albert                                      62.866      71.608      -2.300       0.062       5.976       7.090       0.857      -2.106      12.419       6.680
+Bob 1                                       65.438      77.872      -2.101       0.041       5.016       5.691       0.911      -2.034      11.002       6.520
+Bob 2                                       65.589      78.107      -2.051       0.041       4.841       5.332       0.911      -1.992      10.627       6.227
+Diana                                       80.429      82.316      -2.213       0.053       2.582       4.923       0.940      -2.129       7.910       6.350
+Clara                                       74.175      75.632      -2.548       0.065       3.057       6.484       0.886      -2.375       9.367       7.096
+scan-to-scan spread                         0.9185      0.9035      0.0906      0.0030      0.0461      0.2004      0.0083      0.0724      0.1143      0.0716
+
+2. mean of the 40 scans after a change       score score_aligned   sharpness    noise_nm    delay_nm   detail_nm correlation   one_image    along_nm   across_nm
+as recorded                                 69.699      77.107      -2.243       0.052       4.294       5.904       0.901      -2.127      10.265       6.575
+feedback slower by 1 nm                     68.141      77.503      -2.243       0.050       6.303       5.824       0.905      -2.127      10.877       6.610
+feedback slower by 2 nm                     63.597      77.217      -2.244       0.047       8.087       5.892       0.904      -2.127      12.112       6.657
+feedback slower by 4 nm                     43.884      75.028      -2.249       0.042      10.969       6.088       0.891      -2.128      14.828       6.718
+feedback slower by 8 nm                     31.882      69.851      -2.261       0.036      15.415       6.370       0.854      -2.129      20.099       6.772
+feedback slower by 16 nm                    30.349      62.142      -2.276       0.030      22.356       6.936       0.790      -2.126      29.541       6.806
+backward image shifted by 11 nm             69.560      76.675      -2.242       0.052       6.666       5.920       0.901      -2.127      10.269       6.575
+smoothed along the line, sigma 2 nm         73.307      78.884      -2.245       0.045       4.628       5.641       0.918      -2.128      12.542       6.678
+smoothed along the line, sigma 4 nm         63.270      78.918      -2.251       0.039       4.929       5.794       0.922      -2.129      17.004       6.762
+smoothed both ways, sigma 2 nm              77.096      85.641      -3.913       0.024       4.650       6.080       0.961      -3.820      12.697       9.960
+smoothed both ways, sigma 4 nm              67.874      88.488      -7.985       0.015       4.952       6.367       0.973      -7.900      17.273      15.609
+heights halved                              69.699      77.107      -2.243       0.026       4.294       5.904       0.901      -2.127      10.265       6.575
+   scans (of 40) whose number gets better:
+   feedback slower by 1 nm                {'score': 0, 'score_aligned': 40, 'correlation': 40, 'noise_nm': 40, 'detail_nm': 24}
+   feedback slower by 2 nm                {'score': 0, 'score_aligned': 28, 'correlation': 40, 'noise_nm': 40, 'detail_nm': 23}
+   feedback slower by 4 nm                {'score': 0, 'score_aligned': 0, 'correlation': 0, 'noise_nm': 40, 'detail_nm': 19}
+   feedback slower by 8 nm                {'score': 0, 'score_aligned': 0, 'correlation': 0, 'noise_nm': 40, 'detail_nm': 11}
+   feedback slower by 16 nm               {'score': 0, 'score_aligned': 0, 'correlation': 0, 'noise_nm': 40, 'detail_nm': 1}
+   backward image shifted by 11 nm        {'score': 5, 'score_aligned': 0, 'correlation': 2, 'noise_nm': 4, 'detail_nm': 9}
+   smoothed along the line, sigma 2 nm    {'score': 26, 'score_aligned': 40, 'correlation': 40, 'noise_nm': 40, 'detail_nm': 31}
+   smoothed along the line, sigma 4 nm    {'score': 7, 'score_aligned': 31, 'correlation': 40, 'noise_nm': 40, 'detail_nm': 24}
+   smoothed both ways, sigma 2 nm         {'score': 29, 'score_aligned': 40, 'correlation': 40, 'noise_nm': 40, 'detail_nm': 0}
+   smoothed both ways, sigma 4 nm         {'score': 9, 'score_aligned': 40, 'correlation': 40, 'noise_nm': 40, 'detail_nm': 5}
+   heights halved                         {'score': 0, 'score_aligned': 0, 'correlation': 0, 'noise_nm': 40, 'detail_nm': 0}
+
+3. tip alarm from one image; change / spread, alarms in 15 scans
+   limit 0.294, spread 0.0724, false alarms 0
+   rounder +10 nm     -2.8   2 / 15
+   rounder +20 nm     -8.0  15 / 15
+   flat 2 nm         -10.4  15 / 15
+   flat 5 nm         -31.3  15 / 15
+   noise x 1.5         1.6   0 / 15
+   noise x 3           7.1   0 / 15
+
+4. sharpness, limit from two runs, tried on the 15 scans of the other three: false alarms, then alarms
+   Albert + Bob 1   limit 0.428  none 0 blunt 10: 0 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Albert + Bob 2   limit 0.438  none 0 blunt 10: 0 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Albert + Diana   limit 0.423  none 0 blunt 10: 0 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Albert + Clara   limit 0.417  none 0 blunt 10: 0 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Bob 1 + Bob 2    limit 0.276  none 0 blunt 10: 1 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Bob 1 + Diana    limit 0.252  none 0 blunt 10: 5 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Bob 1 + Clara    limit 0.241  none 0 blunt 10: 5 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Bob 2 + Diana    limit 0.268  none 0 blunt 10: 2 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Bob 2 + Clara    limit 0.258  none 0 blunt 10: 3 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15
+   Diana + Clara    limit 0.232  none 0 blunt 10: 6 blunt 20: 15 flat tip 2: 15 flat tip 5: 15 flat tip 10: 15

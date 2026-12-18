@@ -1,0 +1,30 @@
+64 places; 82 % of the images show a place that is also in another batch
+ranking, batches left out: best first 0.66, overlap of the choice 0.9632, poor choices 12 of 169
+   against agreement         overlap +0.0172 (0.0018 to 0.0378), without the three places that help most +0.0030; its poor choices 26, fewer by 14 (3 to 28)
+   against majority vote     overlap +0.0123 (0.0028 to 0.0237), without the three places that help most +0.0047; its poor choices 22, fewer by 10 (1 to 21)
+   against the same program  overlap +0.0196 (0.0044 to 0.0403), without the three places that help most +0.0055; its poor choices 30, fewer by 18 (6 to 33)
+ranking, places left out, split 0: best first 0.68, overlap of the choice 0.9608, poor choices 13 of 169
+   against agreement         overlap +0.0148 (-0.0005 to 0.0354), without the three places that help most +0.0009; its poor choices 26, fewer by 13 (2 to 27)
+   against majority vote     overlap +0.0100 (0.0011 to 0.0206), without the three places that help most +0.0026; its poor choices 22, fewer by 9 (0 to 20)
+   against the same program  overlap +0.0172 (0.0024 to 0.0377), without the three places that help most +0.0033; its poor choices 30, fewer by 17 (5 to 32)
+ranking, places left out, split 1: best first 0.69, overlap of the choice 0.9644, poor choices 11 of 169
+   against agreement         overlap +0.0184 (0.0033 to 0.0388), without the three places that help most +0.0042; its poor choices 26, fewer by 15 (4 to 28)
+   against majority vote     overlap +0.0135 (0.0042 to 0.0248), without the three places that help most +0.0059; its poor choices 22, fewer by 11 (2 to 22)
+   against the same program  overlap +0.0208 (0.0056 to 0.0418), without the three places that help most +0.0066; its poor choices 30, fewer by 19 (7 to 34)
+ranking, places left out, split 2: best first 0.66, overlap of the choice 0.9639, poor choices 11 of 169
+   against agreement         overlap +0.0178 (0.0028 to 0.0382), without the three places that help most +0.0037; its poor choices 26, fewer by 15 (4 to 28)
+   against majority vote     overlap +0.0130 (0.0036 to 0.0243), without the three places that help most +0.0054; its poor choices 22, fewer by 11 (2 to 22)
+   against the same program  overlap +0.0203 (0.0050 to 0.0412), without the three places that help most +0.0061; its poor choices 30, fewer by 19 (7 to 34)
+ranking, places left out, split 3: best first 0.65, overlap of the choice 0.9630, poor choices 12 of 169
+   against agreement         overlap +0.0170 (0.0016 to 0.0376), without the three places that help most +0.0028; its poor choices 26, fewer by 14 (3 to 28)
+   against majority vote     overlap +0.0121 (0.0027 to 0.0235), without the three places that help most +0.0045; its poor choices 22, fewer by 10 (1 to 21)
+   against the same program  overlap +0.0194 (0.0043 to 0.0403), without the three places that help most +0.0052; its poor choices 30, fewer by 18 (6 to 33)
+ranking, places left out, split 4: best first 0.68, overlap of the choice 0.9643, poor choices 11 of 169
+   against agreement         overlap +0.0183 (0.0032 to 0.0389), without the three places that help most +0.0041; its poor choices 26, fewer by 15 (4 to 28)
+   against majority vote     overlap +0.0134 (0.0041 to 0.0248), without the three places that help most +0.0058; its poor choices 22, fewer by 11 (2 to 22)
+   against the same program  overlap +0.0207 (0.0055 to 0.0416), without the three places that help most +0.0065; its poor choices 30, fewer by 19 (7 to 34)
+map, batches left out: wrong area found, all and the 17 bad ones: 2 % in one list 97 97, 2 % of each 77 36, level set on the other parts only 97 97 (opens 2.00 %)
+   one list opens: median 24576 of 1572864 pixels; bad ones mean 119063, from 50048 to 200640; really wrong among the opened: all 26 %, bad ones 66 %; bad ones of which at least 89 % is found: 15
+map, places left out: wrong area found, all and the 17 bad ones: 2 % in one list 96 97, 2 % of each 75 36, level set on the other parts only 96 97 (opens 1.99 %)
+   one list opens: median 22848 of 1572864 pixels; bad ones mean 117180, from 52544 to 197696; really wrong among the opened: all 26 %, bad ones 67 %; bad ones of which at least 89 % is found: 15
+SECOND CHECK DONE

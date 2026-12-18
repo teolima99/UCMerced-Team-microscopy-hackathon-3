@@ -1,0 +1,663 @@
+{
+ "table": [
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "DIC 41",
+   "median": 0.05086863413453102,
+   "p95": 0.13882073760032654,
+   "lost": 0.0014367816091954023,
+   "strain": 438.1741214911801,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "DIC 61",
+   "median": 0.03487546741962433,
+   "p95": 0.0913480743765831,
+   "lost": 0.00020525451559934318,
+   "strain": 312.38123084588517,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "Pyvale 41",
+   "median": 0.051397476345300674,
+   "p95": 0.14004752039909363,
+   "lost": 0.0014367816091954023,
+   "strain": 442.81830557370665,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "Pyvale 61",
+   "median": 0.035748615860939026,
+   "p95": 0.09356502443552017,
+   "lost": 0.000256568144499179,
+   "strain": 318.8082271394499,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "DIS flow",
+   "median": 0.19436395168304443,
+   "p95": 0.5961930155754089,
+   "lost": 0.0107502052545156,
+   "strain": 1070.061508842117,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "DIC 61 GPU",
+   "median": 0.03487665206193924,
+   "p95": 0.09134755283594131,
+   "lost": 0.00020525451559934318,
+   "strain": 312.33763115280846,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "small (1 px, noise 4)",
+   "method": "network",
+   "median": 0.02768276445567608,
+   "p95": 0.06666454672813416,
+   "lost": 0.0,
+   "strain": 255.37083166892447,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIC 41",
+   "median": 0.2071823626756668,
+   "p95": 0.5560630559921265,
+   "lost": 0.0040024630541871924,
+   "strain": 1884.5090608076257,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIC 61",
+   "median": 0.1330922544002533,
+   "p95": 0.3324144184589386,
+   "lost": 0.0,
+   "strain": 1315.5942437832994,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "Pyvale 41",
+   "median": 0.1936206966638565,
+   "p95": 0.5005091428756714,
+   "lost": 0.0019499178981937603,
+   "strain": 1794.9454821434845,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "Pyvale 61",
+   "median": 0.12797707319259644,
+   "p95": 0.3086813688278198,
+   "lost": 0.0,
+   "strain": 1264.834638547435,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIS flow",
+   "median": 0.6016179919242859,
+   "p95": 1.6559141874313354,
+   "lost": 0.22016112479474548,
+   "strain": 3553.365889406456,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIC 61 GPU",
+   "median": 0.13308674097061157,
+   "p95": 0.33241522312164307,
+   "lost": 0.0,
+   "strain": 1315.6485502341675,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "medium (5 px, noise 15)",
+   "method": "network",
+   "median": 0.11280504614114761,
+   "p95": 0.2678196430206299,
+   "lost": 0.0,
+   "strain": 1124.27331494243,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "DIC 41",
+   "median": 0.22764870524406433,
+   "p95": 0.6064172387123108,
+   "lost": 0.0077227011494252875,
+   "strain": 2075.300089739279,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "DIC 61",
+   "median": 0.14403364062309265,
+   "p95": 0.35130399465560913,
+   "lost": 0.0051313628899835794,
+   "strain": 1434.9523931236133,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "Pyvale 41",
+   "median": 0.2072877585887909,
+   "p95": 0.5318570137023926,
+   "lost": 0.00305316091954023,
+   "strain": 1901.611161457355,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "Pyvale 61",
+   "median": 0.13464520871639252,
+   "p95": 0.32507237792015076,
+   "lost": 0.0004361658456486043,
+   "strain": 1341.8207881291978,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "DIS flow",
+   "median": 0.6281713843345642,
+   "p95": 1.7162163257598877,
+   "lost": 0.23873665845648603,
+   "strain": 3725.805237061638,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "DIC 61 GPU",
+   "median": 0.14423121511936188,
+   "p95": 0.3560529053211212,
+   "lost": 0.0041564039408867,
+   "strain": 1442.3450937956245,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "large (15 px, noise 15)",
+   "method": "network",
+   "median": 0.10169005393981934,
+   "p95": 0.27500003576278687,
+   "lost": 0.013315886699507389,
+   "strain": 910.5676440213977,
+   "near": NaN
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIC 41",
+   "median": 0.1536467969417572,
+   "p95": 0.37692368030548096,
+   "lost": 0.00023926625016615713,
+   "strain": 1403.9188002547246,
+   "near": 0.29529869556427
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIC 61",
+   "median": 0.09532389044761658,
+   "p95": 0.2174948900938034,
+   "lost": 0.0,
+   "strain": 923.0849367584833,
+   "near": 0.3295554518699646
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "Pyvale 41",
+   "median": 0.14628343284130096,
+   "p95": 0.350319504737854,
+   "lost": 0.00010634055562940317,
+   "strain": 1351.760018729922,
+   "near": 0.2672592103481293
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "Pyvale 61",
+   "median": 0.09203101694583893,
+   "p95": 0.21027059853076935,
+   "lost": 0.0,
+   "strain": 892.9417407164512,
+   "near": 0.3238443434238434
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIS flow",
+   "median": 0.4812185764312744,
+   "p95": 1.3144831657409668,
+   "lost": 0.12027116841685498,
+   "strain": 2828.5169120255596,
+   "near": 0.4965760111808777
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIC 61 GPU",
+   "median": 0.09532488882541656,
+   "p95": 0.2174978405237198,
+   "lost": 0.0,
+   "strain": 923.1022248677959,
+   "near": 0.32955923676490784
+  },
+  {
+   "texture": "SEM 2500x",
+   "case": "crack (5 px, noise 15)",
+   "method": "network",
+   "median": 0.07070581614971161,
+   "p95": 0.15393805503845215,
+   "lost": 0.0,
+   "strain": 654.3155449134108,
+   "near": 0.11341209709644318
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "DIC 41",
+   "median": 0.01003691554069519,
+   "p95": 0.029278362169861794,
+   "lost": 0.0,
+   "strain": 86.30908025088256,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "DIC 61",
+   "median": 0.007514031603932381,
+   "p95": 0.024349689483642578,
+   "lost": 0.0,
+   "strain": 72.72508961145921,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "Pyvale 41",
+   "median": 0.01023099198937416,
+   "p95": 0.029163610190153122,
+   "lost": 0.0,
+   "strain": 88.07922540990975,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "Pyvale 61",
+   "median": 0.007686330005526543,
+   "p95": 0.024768657982349396,
+   "lost": 0.0,
+   "strain": 74.26278941609179,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "DIS flow",
+   "median": 0.04361256957054138,
+   "p95": 0.19011887907981873,
+   "lost": 0.004105090311986864,
+   "strain": 250.36104920282702,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "DIC 61 GPU",
+   "median": 0.0075142476707696915,
+   "p95": 0.02435079962015152,
+   "lost": 0.0,
+   "strain": 72.72038815736363,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "small (1 px, noise 4)",
+   "method": "network",
+   "median": 0.009957143105566502,
+   "p95": 0.021259155124425888,
+   "lost": 0.0,
+   "strain": 83.50314286680837,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIC 41",
+   "median": 0.033875107765197754,
+   "p95": 0.1006009578704834,
+   "lost": 0.00028222495894909686,
+   "strain": 307.7678313408513,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIC 61",
+   "median": 0.02587725594639778,
+   "p95": 0.06410171836614609,
+   "lost": 0.0,
+   "strain": 244.01687304908106,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "Pyvale 41",
+   "median": 0.034619979560375214,
+   "p95": 0.09940261393785477,
+   "lost": 0.00017959770114942528,
+   "strain": 314.9387673055744,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "Pyvale 61",
+   "median": 0.026385009288787842,
+   "p95": 0.06447289884090424,
+   "lost": 0.0,
+   "strain": 248.17782551775358,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIS flow",
+   "median": 0.09916160255670547,
+   "p95": 0.7830780744552612,
+   "lost": 0.03438013136288998,
+   "strain": 690.9462881993618,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "DIC 61 GPU",
+   "median": 0.025879602879285812,
+   "p95": 0.06409706920385361,
+   "lost": 0.0,
+   "strain": 244.0064041704263,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "medium (5 px, noise 15)",
+   "method": "network",
+   "median": 0.027694690972566605,
+   "p95": 0.0668262392282486,
+   "lost": 0.0,
+   "strain": 271.53068542382965,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "DIC 41",
+   "median": 0.040220923721790314,
+   "p95": 0.09558647125959396,
+   "lost": 0.0003848522167487685,
+   "strain": 374.3979665920341,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "DIC 61",
+   "median": 0.04691186547279358,
+   "p95": 0.15935057401657104,
+   "lost": 0.0018986042692939245,
+   "strain": 443.43714362751405,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "Pyvale 41",
+   "median": 0.041014403104782104,
+   "p95": 0.09710436314344406,
+   "lost": 0.0,
+   "strain": 380.6224575768984,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "Pyvale 61",
+   "median": 0.04734814912080765,
+   "p95": 0.15994611382484436,
+   "lost": 0.0,
+   "strain": 447.77724476470513,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "DIS flow",
+   "median": 0.11412183195352554,
+   "p95": 0.40321990847587585,
+   "lost": 0.0077227011494252875,
+   "strain": 699.2263374468376,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "DIC 61 GPU",
+   "median": 0.04699423909187317,
+   "p95": 0.16020306944847107,
+   "lost": 0.00048747947454844007,
+   "strain": 444.3538685825136,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "large (15 px, noise 15)",
+   "method": "network",
+   "median": 0.03585721552371979,
+   "p95": 0.08133061230182648,
+   "lost": 0.0013084975369458127,
+   "strain": 349.38015871602886,
+   "near": NaN
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIC 41",
+   "median": 0.03415202721953392,
+   "p95": 0.07411006838083267,
+   "lost": 0.0,
+   "strain": 308.3750709068257,
+   "near": 0.08599469810724258
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIC 61",
+   "median": 0.02688566781580448,
+   "p95": 0.060908474028110504,
+   "lost": 0.0,
+   "strain": 270.98262475613285,
+   "near": 0.3031542897224426
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "Pyvale 41",
+   "median": 0.034957658499479294,
+   "p95": 0.07509052008390427,
+   "lost": 0.0,
+   "strain": 314.35340642766164,
+   "near": 0.07254286110401154
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "Pyvale 61",
+   "median": 0.027403980493545532,
+   "p95": 0.06146574392914772,
+   "lost": 0.0,
+   "strain": 274.6263587914152,
+   "near": 0.22565877437591553
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIS flow",
+   "median": 0.10316973179578781,
+   "p95": 0.3797122836112976,
+   "lost": 0.005787815974372089,
+   "strain": 669.3551799769307,
+   "near": 0.1351833939552307
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "DIC 61 GPU",
+   "median": 0.0268858689814806,
+   "p95": 0.06090917810797691,
+   "lost": 0.0,
+   "strain": 270.97155926387535,
+   "near": 0.30315321683883667
+  },
+  {
+   "texture": "disk speckle",
+   "case": "crack (5 px, noise 15)",
+   "method": "network",
+   "median": 0.02909095026552677,
+   "p95": 0.06376182287931442,
+   "lost": 0.0,
+   "strain": 281.57404934340633,
+   "near": 0.053326964378356934
+  }
+ ],
+ "calibration": [
+  0.01242261752486229,
+  0.028413839638233185,
+  0.03533930703997612,
+  0.06861605495214462,
+  0.11928197741508484
+ ],
+ "real": {
+  "1000x": {
+   "pyvale_lost": 0.004360584420914389,
+   "pyvale_minus_dic": 0.00514077115803957,
+   "pyvale_minus_net": 0.03870629891753197,
+   "dic_lost": 0.006043256997455448,
+   "median_diff": 0.038853105157613754,
+   "p95_diff": 0.16915714740753174,
+   "mean_diff": [
+    0.008749961853027344,
+    0.000133514404296875
+   ],
+   "strain_diff": 287.3229759515447,
+   "corr_before": 0.1248597800731659,
+   "corr_net": 0.9941728711128235,
+   "corr_dic": 0.9938610792160034,
+   "median_strain": [
+    0.001169460459982102,
+    0.0008330968794971814,
+    0.0002651178726312636
+   ]
+  },
+  "2500x": {
+   "pyvale_lost": 0.0023907103825136613,
+   "pyvale_minus_dic": 0.05596509948372841,
+   "pyvale_minus_net": 0.12407701462507248,
+   "dic_lost": 0.0,
+   "median_diff": 0.12761303782463074,
+   "p95_diff": 0.37550970911979675,
+   "mean_diff": [
+    0.005157947540283203,
+    -0.006246328353881836
+   ],
+   "strain_diff": 1035.9181022251973,
+   "corr_before": -0.03374501317739487,
+   "corr_net": 0.9401587843894958,
+   "corr_dic": 0.93984454870224,
+   "median_strain": [
+    -0.0015391804553703346,
+    -0.007455568070767606,
+    0.00033448388179421225
+   ]
+  }
+ },
+ "timing": {
+  "DIC 41, CPU 4 threads": {
+   "wall": 10730.732557998635,
+   "fastest": 10484.834196999145,
+   "cpu4": 9383.278425499999
+  },
+  "Pyvale 41, CPU 4 threads": {
+   "wall": 10140.426923000632,
+   "fastest": 9301.298099999258,
+   "cpu4": 9935.7868325
+  },
+  "DIC 61, CPU 4 threads": {
+   "wall": 21510.228437000478,
+   "fastest": 21311.948061000294,
+   "cpu4": 18177.188198000003
+  },
+  "Pyvale 61, CPU 4 threads": {
+   "wall": 16295.155355999668,
+   "fastest": 15986.371360999328,
+   "cpu4": 15897.533985249993
+  },
+  "Pyvale 41 coarse, CPU 4 threads": {
+   "wall": 3727.904232000583,
+   "fastest": 3235.2002219995484,
+   "cpu4": 3667.5868890000006
+  },
+  "DIS flow, CPU 4 threads": {
+   "wall": 542.697495999164,
+   "fastest": 520.9513560002961,
+   "cpu4": 451.11973550000073
+  },
+  "load": 22.1318359375,
+  "DIC 61, GPU": {
+   "wall": 8346.371141000418,
+   "fastest": 7779.548547001468,
+   "cpu4": 1177.1456859999994
+  },
+  "network, GPU": {
+   "wall": 75.85436449971894,
+   "fastest": 64.84905800061824,
+   "cpu4": 7.780925375000081
+  },
+  "network, CPU 4 threads": {
+   "wall": 6110.323120999965,
+   "fastest": 5945.466679000674,
+   "cpu4": 4053.21726375
+  }
+ }
+}

@@ -1,0 +1,22 @@
+series,seed,score,on_a_cube,angle_mrad,focus_error_nm,off_centre,seconds,overexposed,above_damage_limit,cube_nm,cube_id,first_pattern_match,error
+fresh twin,2026,0.674,True,0.34,16.3,0.14,358.4,0,0,14.351,7628144,,
+fresh twin,301,0.0,False,,-3.5,,953.4,0,0,,,0.328,
+fresh twin,302,0.728,True,0.76,2.1,0.061,439.2,0,0,13.903,132140249,0.999,
+fresh twin,303,0.691,True,0.15,-7.9,0.151,562.9,0,0,13.929,600266358,0.999,
+fresh twin,401,0.647,True,0.39,12.0,0.077,549.0,0,0,15.178,878476410,0.999,
+fresh twin,402,0.0,False,,4.0,,585.0,0,0,,,0.304,
+fresh twin,403,0.732,True,0.37,7.0,0.123,402.0,0,0,16.527,767424275,0.985,
+fresh twin,404,0.702,True,0.46,5.5,0.136,510.0,0,0,11.451,1008383582,0.998,
+fresh twin,405,0.788,True,0.28,0.3,0.1,413.3,0,0,16.094,1023095192,0.998,
+fresh twin,406,0.747,True,0.47,8.9,0.089,291.4,0,0,6.433,985968580,0.999,
+"fresh twin, CS_SHIFT=1",2026,0.0,False,,45.9,,120.7,0,0,,,,RuntimeError('the chosen particle was not found at 94 kx')
+"fresh twin, CS_SHIFT=1",301,0.0,False,,20.5,,866.0,0,0,,,,
+"fresh twin, CS_SHIFT=1",302,0.664,True,0.06,17.1,0.143,432.9,0,0,17.008,781879967,0.999,
+"fresh twin, CS_SHIFT=1",303,0.516,True,0.68,30.8,0.11,450.5,0,0,13.929,600266358,0.999,
+"fresh twin, dynamical patterns asked for (twin fell back to two-beam)",2026,0.704,True,0.45,7.6,0.115,459.4,0,0,16.527,767424275,0.996,
+"fresh twin, dynamical patterns asked for (twin fell back to two-beam)",302,0.511,True,0.51,28.1,0.142,601.4,0,0,17.008,781879967,0.999,
+"fresh twin, dynamical patterns asked for (twin fell back to two-beam)",303,0.736,True,0.22,4.7,0.064,480.3,0,0,11.451,1008383582,0.996,
+"one twin, four seeds in a row",2026,0.0,False,,21.0,,107.2,0,0,,,,RuntimeError('the chosen particle was not found at 94 kx')
+"one twin, four seeds in a row",301,0.7,True,0.65,7.0,0.091,436.3,0,0,,,,
+"one twin, four seeds in a row",302,0.64,True,0.27,14.0,0.093,554.4,0,0,,,,
+"one twin, four seeds in a row",303,0.698,True,0.58,7.0,0.156,460.1,0,0,,,,

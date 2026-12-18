@@ -1,0 +1,426 @@
+== Final test, all eight tasks, organisers' evaluate.py --fresh-twin (kit 2286959, EDMORE aaf8d5f), option A
+program: new, rival, or old (the version before). _r, _r2: repeats because an earlier run saw a load above 20 of 24 cores; _review: repeats in a later check. Table of the README: the last run with a highest load of at most 20, or the last run if there is none. Exception: S2-b 402 stays at _r2 (0.560); its three _review runs were made to find the cause of the spread and are not used.
+shift: how far the scorer lowered the model to fit it, nm.
+
+new        S2-a 401 score 0.696 height error 39 nm, in focus 1.000 clock 18.2 s, real 113 s, load highest 16.1
+new        S2-a 402 score 0.558 height error 65 nm, in focus 0.951 clock 20.7 s, real 101 s, load highest 22.2
+new_r      S2-a 402 score 0.559 height error 65 nm, in focus 0.951 clock 20.2 s, real 114 s, load highest 18.4
+new        S2-a 403 score 0.713 height error 35 nm, in focus 1.000 clock 21.6 s, real 103 s, load highest 19.6
+new        S2-b 401 score 0.728 height error 27 nm, in focus 1.000 clock 48.5 s, real 479 s, load highest 21.8
+new_r      S2-b 401 score 0.733 height error 27 nm, in focus 1.000 clock 44.0 s, real 284 s, load highest 16.1
+new        S2-b 402 score 0.644 height error 44 nm, in focus 1.000 clock 44.6 s, real 396 s, load highest 22.5
+new_r      S2-b 402 score 0.656 height error 42 nm, in focus 1.000 clock 44.5 s, real 359 s, load highest 21.0
+new_r2     S2-b 402 score 0.560 height error 67 nm, in focus 1.000 clock 42.9 s, real 250 s, load highest 20.1
+new_review S2-b 402 score 0.638 height error 46 nm, in focus 1.000 clock 43.2 s, real 294 s, load highest 17.6
+new_review S2-b 402 score 0.658 height error 42 nm, in focus 1.000 clock 42.4 s, real 252 s, load highest 18.0
+new_review S2-b 402 score 0.657 height error 42 nm, in focus 1.000 clock 44.0 s, real 278 s, load highest 19.9
+new        S2-b 403 score 0.734 height error 26 nm, in focus 1.000 clock 46.6 s, real 330 s, load highest 19.6
+new        S2-c 401 score 0.013 height error 7189 nm, in focus 0.984 clock 47.3 s, real 166 s, load highest 13.5
+new        S2-c 402 score 0.013 height error 7199 nm, in focus 0.989 clock 45.0 s, real 100 s, load highest 3.7
+new        S2-c 403 score 0.013 height error 6952 nm, in focus 0.990 clock 44.6 s, real 93 s, load highest 3.7
+new        S2-d 401 score 0.013 height error 6569 nm, in focus 0.949 clock 72.1 s, real 183 s, load highest 10.5
+new        S2-d 402 score 0.015 height error 5530 nm, in focus 0.941 clock 71.8 s, real 159 s, load highest 3.9
+new        S2-d 403 score 0.022 height error 3891 nm, in focus 0.976 clock 71.2 s, real 158 s, load highest 1.9
+new        S3-a 401 score 0.948 F 0.970 precision 0.964 recall 0.976 shift -0 clock 41.6 s, real 124 s, load highest 21.3
+new_r      S3-a 401 score 0.949 F 0.970 precision 0.964 recall 0.976 shift -0 clock 39.0 s, real 88 s, load highest 19.0
+new        S3-a 402 score 0.919 F 0.938 precision 0.933 recall 0.944 shift +1 clock 38.3 s, real 109 s, load highest 17.7
+new        S3-a 403 score 0.936 F 0.957 precision 0.949 recall 0.964 shift +0 clock 39.3 s, real 84 s, load highest 19.6
+new        S3-b 401 score 0.703 F 0.760 precision 0.772 recall 0.749 shift +12 clock 146.1 s, real 335 s, load highest 22.5
+new_r      S3-b 401 score 0.704 F 0.760 precision 0.772 recall 0.749 shift +12 clock 144.3 s, real 216 s, load highest 21.6
+new_r2     S3-b 401 score 0.703 F 0.760 precision 0.772 recall 0.748 shift +7 clock 144.4 s, real 240 s, load highest 20.1
+new_review S3-b 401 score 0.703 F 0.760 precision 0.772 recall 0.748 shift +7 clock 144.2 s, real 198 s, load highest 17.9
+new        S3-b 402 score 0.665 F 0.718 precision 0.766 recall 0.676 shift +32 clock 144.4 s, real 299 s, load highest 19.7
+new        S3-b 403 score 0.697 F 0.753 precision 0.771 recall 0.736 shift +11 clock 144.1 s, real 160 s, load highest 11.2
+new        S3-c 401 score 0.805 F 0.872 precision 0.862 recall 0.882 shift +29 clock 149.1 s, real 970 s, load highest 22.2
+new_r      S3-c 401 score 0.805 F 0.872 precision 0.862 recall 0.882 shift +29 clock 149.2 s, real 781 s, load highest 21.0
+new_review S3-c 401 score 0.804 F 0.872 precision 0.862 recall 0.882 shift +29 clock 150.7 s, real 645 s, load highest 22.1
+new        S3-c 402 score 0.850 F 0.921 precision 0.878 recall 0.968 shift +17 clock 150.4 s, real 800 s, load highest 21.0
+new_review S3-c 402 score 0.848 F 0.918 precision 0.873 recall 0.969 shift +19 clock 149.0 s, real 701 s, load highest 18.0
+new        S3-c 403 score 0.843 F 0.913 precision 0.886 recall 0.942 shift +20 clock 148.9 s, real 655 s, load highest 21.6
+new_r      S3-c 403 score 0.842 F 0.913 precision 0.886 recall 0.942 shift +20 clock 150.5 s, real 738 s, load highest 23.1
+new_review S3-c 403 score 0.843 F 0.913 precision 0.886 recall 0.942 shift +20 clock 148.9 s, real 673 s, load highest 21.7
+new        S3-d 401 score 0.804 F 0.824 precision 0.874 recall 0.780 shift -5 clock 44.0 s, real 138 s, load highest 22.2
+new_r      S3-d 401 score 0.807 F 0.824 precision 0.874 recall 0.780 shift -5 clock 37.8 s, real 96 s, load highest 18.7
+new        S3-d 402 score 0.870 F 0.890 precision 0.875 recall 0.906 shift -11 clock 41.5 s, real 125 s, load highest 22.5
+new_r      S3-d 402 score 0.871 F 0.890 precision 0.875 recall 0.906 shift -11 clock 38.6 s, real 95 s, load highest 15.5
+new        S3-d 403 score 0.865 F 0.884 precision 0.891 recall 0.876 shift -3 clock 38.6 s, real 99 s, load highest 17.8
+old        S2-a 401 score 0.678 height error 39 nm, in focus 1.000 clock 34.7 s, real 55 s, load highest 1.7
+old        S2-a 402 score 0.531 height error 65 nm, in focus 0.951 clock 52.2 s, real 104 s, load highest 15.7
+old        S2-b 401 score 0.722 height error 27 nm, in focus 1.000 clock 54.2 s, real 129 s, load highest 1.9
+old        S3-a 401 score 0.923 F 0.970 precision 0.964 recall 0.976 shift -0 clock 90.8 s, real 147 s, load highest 21.4
+old        S3-c 401 score 0.805 F 0.872 precision 0.862 recall 0.882 shift +29 clock 149.7 s, real 398 s, load highest 2.3
+old        S3-d 401 score 0.769 F 0.824 precision 0.874 recall 0.780 shift -5 clock 129.1 s, real 186 s, load highest 19.0
+rival      S2-a 401 score 0.120 height error 670 nm, in focus 0.992 clock 46.9 s, real 107 s, load highest 16.9
+rival      S2-a 402 score 0.063 height error 1326 nm, in focus 0.963 clock 46.4 s, real 119 s, load highest 21.0
+rival_r    S2-a 402 score 0.063 height error 1326 nm, in focus 0.963 clock 46.4 s, real 91 s, load highest 20.9
+rival      S2-a 403 score 0.149 height error 523 nm, in focus 0.998 clock 46.2 s, real 98 s, load highest 12.3
+rival      S2-b 401 score 0.155 height error 459 nm, in focus 0.991 clock 86.5 s, real 186 s, load highest 18.7
+rival      S2-b 402 score 0.010 height error 1337 nm, in focus 0.165 clock 86.9 s, real 209 s, load highest 19.7
+rival      S2-b 403 score 0.013 height error 897 nm, in focus 0.143 clock 85.9 s, real 167 s, load highest 21.6
+rival_r    S2-b 403 score 0.013 height error 897 nm, in focus 0.143 clock 87.9 s, real 172 s, load highest 23.1
+rival      S3-a 401 score 0.870 F 0.874 precision 0.898 recall 0.851 shift +0 clock 8.2 s, real 20 s, load highest 14.3
+rival      S3-a 402 score 0.573 F 0.575 precision 0.676 recall 0.500 shift +0 clock 7.0 s, real 13 s, load highest 15.4
+rival      S3-a 403 score 0.696 F 0.699 precision 0.755 recall 0.650 shift +0 clock 7.5 s, real 15 s, load highest 13.2
+rival      S3-b 401 score 0.413 F 0.423 precision 0.585 recall 0.332 shift +190 clock 43.1 s, real 48 s, load highest 3.4
+rival      S3-b 402 score 0.455 F 0.466 precision 0.609 recall 0.377 shift +145 clock 43.1 s, real 46 s, load highest 2.7
+rival      S3-b 403 score 0.412 F 0.422 precision 0.579 recall 0.332 shift +194 clock 43.4 s, real 45 s, load highest 1.8
+rival      S3-c 401 score 0.576 F 0.592 precision 0.818 recall 0.464 shift +28 clock 47.9 s, real 125 s, load highest 3.9
+rival      S3-c 402 score 0.704 F 0.722 precision 0.827 recall 0.641 shift +24 clock 47.9 s, real 126 s, load highest 3.9
+rival      S3-c 403 score 0.586 F 0.602 precision 0.833 recall 0.471 shift +29 clock 47.9 s, real 122 s, load highest 1.9
+rival      S3-d 401 score 0.385 F 0.386 precision 0.526 recall 0.305 shift +4 clock 5.8 s, real 18 s, load highest 19.0
+rival      S3-d 402 score 0.376 F 0.377 precision 0.539 recall 0.290 shift +24 clock 5.9 s, real 19 s, load highest 13.2
+rival      S3-d 403 score 0.114 F 0.114 precision 0.146 recall 0.093 shift -210 clock 5.8 s, real 16 s, load highest 13.0
+
+
+== EARLIER VERSIONS AND SAMPLES, kept for reference
+
+S3 models. A: the organisers' full simulator, B: their fast one. F, precision, recall and score from the kit's score_s3; f0: F without the shift that the scorer looks for first.
+
+== S3-b and S3-c, option A, final version, through the organisers' evaluate.py (kit 0a7f657, EDMORE 2a342b2)
+Samples new for the program, which was frozen before. Time: the organisers' clock, computing included; wall: real time, most of it the simulator drawing. The graphics card was shared with other work.
+
+S3-c A sample 301 F 0.930 precision 0.893 recall 0.970 time 153 s score 0.856 (wall 594 s, load at start 19.38 of 24)
+S3-c A sample 302 F 0.885 precision 0.882 recall 0.887 time 151 s score 0.814 (wall 561 s, load at start 14.39 of 24)
+S3-c A sample 303 F 0.901 precision 0.879 recall 0.924 time 150 s score 0.830 (wall 869 s, load at start 20.30 of 24)
+S3-c A sample 304 F 0.903 precision 0.870 recall 0.939 time 150 s score 0.832 (wall 804 s, load at start 17.42 of 24)
+S3-c A sample 305 F 0.890 precision 0.870 recall 0.910 time 150 s score 0.812 (wall 793 s, load at start 15.58 of 24)
+S3-c A sample 306 F 0.939 precision 0.898 recall 0.984 time 153 s score 0.865 (wall 676 s, load at start 15.08 of 24)
+S3-b A sample 301 F 0.716 precision 0.785 recall 0.657 time 145 s score 0.650 (wall 230 s, load at start 10.06 of 24)
+S3-b A sample 302 F 0.778 precision 0.801 recall 0.757 time 146 s score 0.714 (wall 430 s, load at start 21.22 of 24)
+S3-b A sample 303 F 0.707 precision 0.741 recall 0.675 time 146 s score 0.648 (wall 271 s, load at start 29.72 of 24)
+
+Four more new samples, run in an independent check after the numbers above were known (same code, one run each):
+S3-c A sample 320 F 0.872 precision 0.884 recall 0.860 time 153 s score 0.795 (wall 465 s, load at start 13.13 of 24)
+S3-c A sample 321 F 0.855 precision 0.878 recall 0.833 time 153 s score 0.777 (wall 490 s, load at start 14.27 of 24)
+S3-b A sample 320 F 0.742 precision 0.834 recall 0.668 time 148 s score 0.675 (wall 182 s, load at start 14.33 of 24)
+S3-b A sample 321 F 0.760 precision 0.809 recall 0.717 time 150 s score 0.695 (wall 167 s, load at start 13.41 of 24)
+Matching of S3-c 301 alone: 3.4 to 3.9 s per direction, fusion 0.2 s, 0.9 GB of graphics memory.
+
+Practice samples, same version and script:
+S3-c A sample 2 F 0.916 precision 0.901 recall 0.932 time 153 s score 0.828 (wall 594 s, load at start 26.96 of 24)
+S3-c A sample 5 F 0.913 precision 0.884 recall 0.944 time 153 s score 0.827 (wall 587 s, load at start 19.60 of 24)
+S3-b A sample 14 F 0.773 precision 0.801 recall 0.746 time 148 s score 0.709 (wall 288 s, load at start 20.54 of 24)
+
+== The same samples with the earlier version (commit 0bbbcec) and the two simple models
+Score: with the time of the recording only; score_c: with our matching time added.
+
+S3-c A sample 301 flat          F 0.109 precision 0.152 recall 0.085 score 0.109 time 4 s f0 0.098
+S3-c A sample 301 one_direction F 0.631 precision 0.794 recall 0.524 score 0.625 time 18 s f0 0.634
+S3-c A sample 301 model         F 0.851 precision 0.796 recall 0.915 score 0.803 time 107 s f0 0.856, matching 551 s (load 18.37 of 24), score_c 0.623
+S3-c A sample 302 flat          F 0.081 precision 0.125 recall 0.060 score 0.081 time 4 s f0 0.062
+S3-c A sample 302 one_direction F 0.577 precision 0.773 recall 0.460 score 0.571 time 18 s f0 0.576
+S3-c A sample 302 model         F 0.792 precision 0.767 recall 0.818 score 0.748 time 107 s f0 0.792, matching 541 s (load 10.61 of 24), score_c 0.582
+S3-c A sample 303 flat          F 0.038 precision 0.057 recall 0.029 score 0.038 time 4 s f0 0.046
+S3-c A sample 303 one_direction F 0.687 precision 0.794 recall 0.605 score 0.680 time 18 s f0 0.687
+S3-c A sample 303 model         F 0.819 precision 0.776 recall 0.867 score 0.773 time 107 s f0 0.818, matching 542 s (load 17.64 of 24), score_c 0.602
+S3-c A sample 304 flat          F 0.108 precision 0.167 recall 0.080 score 0.107 time 4 s f0 0.102
+S3-c A sample 304 one_direction F 0.593 precision 0.777 recall 0.479 score 0.587 time 18 s f0 0.585
+S3-c A sample 304 model         F 0.836 precision 0.779 recall 0.902 score 0.789 time 107 s f0 0.831, matching 563 s (load 20.62 of 24), score_c 0.609
+S3-c A sample 305 flat          F 0.048 precision 0.071 recall 0.036 score 0.048 time 4 s f0 0.019
+S3-c A sample 305 one_direction F 0.373 precision 0.731 recall 0.250 score 0.369 time 18 s f0 0.373
+S3-c A sample 305 model         F 0.726 precision 0.740 recall 0.712 score 0.685 time 107 s f0 0.731, matching 895 s (load 20.77 of 24), score_c 0.466
+S3-c A sample 306 flat          F 0.130 precision 0.165 recall 0.107 score 0.129 time 4 s f0 0.128
+S3-c A sample 306 one_direction F 0.647 precision 0.780 recall 0.553 score 0.641 time 18 s f0 0.645
+S3-c A sample 306 model         F 0.851 precision 0.793 recall 0.918 score 0.804 time 107 s f0 0.853, matching 945 s (load 17.87 of 24), score_c 0.537
+S3-b A sample 301 flat          F 0.062 precision 0.129 recall 0.041 score 0.062 time 3 s f0 0.297
+S3-b A sample 301 one_direction F 0.368 precision 0.575 recall 0.270 score 0.364 time 17 s f0 0.411
+S3-b A sample 301 model         F 0.560 precision 0.543 recall 0.578 score 0.529 time 103 s f0 0.636, matching 720 s (load 21.35 of 24), score_c 0.384
+S3-b A sample 302 flat          F 0.067 precision 0.128 recall 0.045 score 0.067 time 3 s f0 0.299
+S3-b A sample 302 one_direction F 0.205 precision 0.350 recall 0.145 score 0.203 time 17 s f0 0.386
+S3-b A sample 302 model         F 0.391 precision 0.384 recall 0.399 score 0.370 time 102 s f0 0.644, matching 714 s (load 22.55 of 24), score_c 0.269
+S3-b A sample 303 flat          F 0.119 precision 0.244 recall 0.078 score 0.118 time 3 s f0 0.329
+S3-b A sample 303 one_direction F 0.436 precision 0.583 recall 0.348 score 0.432 time 17 s f0 0.492
+S3-b A sample 303 model         F 0.607 precision 0.563 recall 0.658 score 0.574 time 103 s f0 0.668, matching 377 s (load 12.05 of 24), score_c 0.479
+
+== Final version, our own runs (acquire3d.py, stereo.py, score3d.py). Option A: no time, the quick frames were matched without a graphics card
+
+S3-b B sample 101 flat          F 0.107 precision 0.217 recall 0.071 score 0.105 time 34 s f0 0.224
+S3-b B sample 101 model         F 0.714 precision 0.763 recall 0.671 score 0.612 time 301 s f0 0.728
+S3-b B sample 101 one_direction F 0.455 precision 0.673 recall 0.343 score 0.441 time 56 s f0 0.464
+S3-b B sample 102 flat          F 0.062 precision 0.125 recall 0.041 score 0.061 time 34 s f0 0.285
+S3-b B sample 102 model         F 0.761 precision 0.790 recall 0.735 score 0.652 time 300 s f0 0.772
+S3-b B sample 102 one_direction F 0.412 precision 0.623 recall 0.308 score 0.400 time 55 s f0 0.430
+S3-b B sample 105 flat          F 0.065 precision 0.132 recall 0.043 score 0.064 time 34 s f0 0.322
+S3-b B sample 105 model         F 0.757 precision 0.840 recall 0.689 score 0.649 time 300 s f0 0.766
+S3-b B sample 105 one_direction F 0.376 precision 0.570 recall 0.281 score 0.365 time 56 s f0 0.433
+S3-b A sample 301 flat          F 0.062 precision 0.129 recall 0.041 f0 0.297
+S3-b A sample 301 model         F 0.713 precision 0.788 recall 0.652 f0 0.724
+S3-b A sample 301 one_direction F 0.353 precision 0.544 recall 0.261 f0 0.435
+S3-c A sample 202 flat          F 0.022 precision 0.034 recall 0.016 f0 0.011  (practice sample)
+S3-c A sample 202 model         F 0.900 precision 0.893 recall 0.908 f0 0.904  (practice sample)
+S3-c A sample 202 one_direction F 0.618 precision 0.850 recall 0.486 f0 0.616  (practice sample)
+S3-c A sample 206 flat          F 0.013 precision 0.022 recall 0.009 f0 0.054  (practice sample)
+S3-c A sample 206 model         F 0.905 precision 0.893 recall 0.919 f0 0.908  (practice sample)
+S3-c A sample 206 one_direction F 0.522 precision 0.810 recall 0.385 f0 0.529  (practice sample)
+S3-c A sample 301 flat          F 0.109 precision 0.152 recall 0.085 f0 0.098
+S3-c A sample 301 model         F 0.925 precision 0.888 recall 0.965 f0 0.925
+S3-c A sample 301 one_direction F 0.657 precision 0.852 recall 0.534 f0 0.662
+
+== S3-a and S3-d; time of the recording only
+
+S3-a A sample 201 flat          F 0.275 precision 0.438 recall 0.200 score 0.274 time 6 s
+S3-a A sample 201 one_view      F 0.670 precision 0.745 recall 0.609 score 0.668 time 6 s
+S3-a A sample 201 model         F 0.937 precision 0.934 recall 0.939 score 0.920 time 32 s
+S3-a A sample 202 flat          F 0.331 precision 0.462 recall 0.258 score 0.330 time 6 s
+S3-a A sample 202 one_view      F 0.907 precision 0.912 recall 0.903 score 0.904 time 6 s
+S3-a A sample 202 model         F 0.962 precision 0.962 recall 0.961 score 0.945 time 32 s
+S3-a A sample 203 flat          F 0.166 precision 0.262 recall 0.121 score 0.165 time 6 s
+S3-a A sample 203 one_view      F 0.574 precision 0.659 recall 0.509 score 0.572 time 6 s
+S3-a A sample 203 model         F 0.935 precision 0.929 recall 0.942 score 0.919 time 33 s
+S3-a B sample 201 flat          F 0.275 precision 0.438 recall 0.200 score 0.273 time 13 s
+S3-a B sample 201 one_view      F 0.729 precision 0.787 recall 0.679 score 0.723 time 13 s
+S3-a B sample 201 model         F 0.966 precision 0.958 recall 0.975 score 0.891 time 151 s
+S3-a B sample 202 flat          F 0.331 precision 0.462 recall 0.258 score 0.329 time 13 s
+S3-a B sample 202 one_view      F 0.949 precision 0.944 recall 0.955 score 0.943 time 13 s
+S3-a B sample 202 model         F 0.963 precision 0.956 recall 0.970 score 0.888 time 151 s
+S3-a B sample 203 flat          F 0.166 precision 0.262 recall 0.121 score 0.165 time 13 s
+S3-a B sample 203 one_view      F 0.662 precision 0.709 recall 0.622 score 0.658 time 13 s
+S3-a B sample 203 model         F 0.961 precision 0.953 recall 0.970 score 0.887 time 151 s
+S3-d A sample 201 flat          F 0.079 precision 0.148 recall 0.054 score 0.079 time 5 s
+S3-d A sample 201 one_view      F 0.522 precision 0.639 recall 0.442 score 0.521 time 5 s
+S3-d A sample 201 smooth        F 0.838 precision 0.914 recall 0.773 score 0.826 time 26 s
+S3-d A sample 201 model         F 0.806 precision 0.843 recall 0.771 score 0.794 time 26 s
+S3-d A sample 202 flat          F 0.503 precision 0.822 recall 0.362 score 0.501 time 5 s
+S3-d A sample 202 one_view      F 0.585 precision 0.679 recall 0.514 score 0.583 time 5 s
+S3-d A sample 202 smooth        F 0.844 precision 0.914 recall 0.783 score 0.832 time 26 s
+S3-d A sample 202 model         F 0.881 precision 0.892 recall 0.870 score 0.869 time 26 s
+S3-d A sample 203 flat          F 0.083 precision 0.179 recall 0.054 score 0.083 time 6 s
+S3-d A sample 203 one_view      F 0.321 precision 0.452 recall 0.249 score 0.320 time 6 s
+S3-d A sample 203 smooth        F 0.693 precision 0.824 recall 0.598 score 0.683 time 27 s
+S3-d A sample 203 model         F 0.833 precision 0.869 recall 0.800 score 0.821 time 27 s
+S3-d B sample 201 flat          F 0.079 precision 0.148 recall 0.054 score 0.079 time 12 s
+S3-d B sample 201 one_view      F 0.592 precision 0.720 recall 0.503 score 0.588 time 12 s
+S3-d B sample 201 smooth        F 0.869 precision 0.919 recall 0.825 score 0.804 time 145 s
+S3-d B sample 201 model         F 0.915 precision 0.918 recall 0.911 score 0.846 time 145 s
+S3-d B sample 202 flat          F 0.503 precision 0.822 recall 0.362 score 0.499 time 12 s
+S3-d B sample 202 one_view      F 0.629 precision 0.726 recall 0.555 score 0.625 time 12 s
+S3-d B sample 202 smooth        F 0.855 precision 0.894 recall 0.819 score 0.791 time 145 s
+S3-d B sample 202 model         F 0.900 precision 0.897 recall 0.903 score 0.833 time 145 s
+S3-d B sample 203 flat          F 0.083 precision 0.179 recall 0.054 score 0.082 time 12 s
+S3-d B sample 203 one_view      F 0.144 precision 0.203 recall 0.111 score 0.143 time 12 s
+S3-d B sample 203 smooth        F 0.743 precision 0.848 recall 0.661 score 0.688 time 145 s
+S3-d B sample 203 model         F 0.812 precision 0.833 recall 0.791 score 0.751 time 145 s
+
+== Earlier version of S3-b and S3-c (first lines of 202, and 201 and 203: assumed heights of -5 to 5 um; 206 to 210 and second lines of 202: -13 to 6 um)
+
+S3-b A sample 201 flat          F 0.060 precision 0.118 recall 0.040 score 0.060 time 3 s f0 0.263
+S3-b A sample 201 one_direction F 0.275 precision 0.438 recall 0.200 score 0.272 time 17 s f0 0.419
+S3-b A sample 201 model         F 0.457 precision 0.435 recall 0.480 score 0.432 time 103 s f0 0.668
+S3-b A sample 202 flat          F 0.130 precision 0.251 recall 0.088 score 0.130 time 3 s f0 0.293
+S3-b A sample 202 one_direction F 0.415 precision 0.576 recall 0.325 score 0.411 time 17 s f0 0.483
+S3-b A sample 202 model         F 0.602 precision 0.567 recall 0.642 score 0.570 time 102 s f0 0.666
+S3-c A sample 201 flat          F 0.143 precision 0.198 recall 0.111 score 0.142 time 4 s f0 0.142
+S3-c A sample 201 one_direction F 0.713 precision 0.804 recall 0.641 score 0.706 time 18 s f0 0.709
+S3-c A sample 201 model         F 0.866 precision 0.805 recall 0.938 score 0.818 time 107 s f0 0.864
+S3-c A sample 202 flat          F 0.022 precision 0.034 recall 0.016 score 0.022 time 4 s f0 0.011
+S3-c A sample 202 one_direction F 0.070 precision 0.083 recall 0.060 score 0.069 time 18 s f0 0.481
+S3-c A sample 202 one_direction F 0.533 precision 0.716 recall 0.424 score 0.527 time 18 s f0 0.583
+S3-c A sample 202 model         F 0.093 precision 0.083 recall 0.105 score 0.088 time 107 s f0 0.583
+S3-c A sample 202 model         F 0.759 precision 0.757 recall 0.761 score 0.717 time 107 s f0 0.765
+S3-c A sample 203 flat          F 0.078 precision 0.133 recall 0.055 score 0.077 time 4 s f0 0.078
+S3-c A sample 203 one_direction F 0.655 precision 0.817 recall 0.547 score 0.649 time 18 s f0 0.650
+S3-c A sample 203 model         F 0.841 precision 0.802 recall 0.884 score 0.794 time 107 s f0 0.841
+S3-c A sample 206 flat          F 0.013 precision 0.022 recall 0.009 score 0.013 time 4 s f0 0.054
+S3-c A sample 206 one_direction F 0.073 precision 0.102 recall 0.057 score 0.073 time 18 s f0 0.509
+S3-c A sample 206 model         F 0.109 precision 0.094 recall 0.129 score 0.103 time 107 s f0 0.774
+S3-c A sample 207 flat          F 0.101 precision 0.150 recall 0.076 score 0.101 time 4 s f0 0.058
+S3-c A sample 207 one_direction F 0.649 precision 0.805 recall 0.543 score 0.642 time 18 s f0 0.652
+S3-c A sample 207 model         F 0.856 precision 0.817 recall 0.897 score 0.808 time 107 s f0 0.858
+S3-c A sample 208 flat          F 0.124 precision 0.191 recall 0.091 score 0.123 time 4 s f0 0.121
+S3-c A sample 208 one_direction F 0.638 precision 0.792 recall 0.534 score 0.632 time 18 s f0 0.633
+S3-c A sample 208 model         F 0.853 precision 0.798 recall 0.916 score 0.805 time 107 s f0 0.848
+S3-c A sample 209 flat          F 0.068 precision 0.128 recall 0.046 score 0.068 time 4 s f0 0.053
+S3-c A sample 209 one_direction F 0.692 precision 0.825 recall 0.596 score 0.685 time 18 s f0 0.692
+S3-c A sample 209 model         F 0.810 precision 0.799 recall 0.820 score 0.764 time 107 s f0 0.812
+S3-c A sample 210 flat          F 0.108 precision 0.156 recall 0.082 score 0.108 time 4 s f0 nan
+S3-c A sample 210 one_direction F 0.049 precision 0.094 recall 0.033 score 0.048 time 18 s f0 0.103
+S3-c A sample 210 model         F 0.144 precision 0.169 recall 0.125 score 0.136 time 107 s f0 0.223
+S3-b B sample 101 flat          F 0.107 precision 0.217 recall 0.071 score 0.107 time 6 s
+S3-b B sample 101 model         F 0.650 precision 0.669 recall 0.633 score 0.587 time 195 s
+S3-b B sample 101 one_direction F 0.450 precision 0.660 recall 0.342 score 0.442 time 32 s
+S3-b B sample 102 flat          F 0.062 precision 0.125 recall 0.041 score 0.062 time 6 s
+S3-b B sample 102 model         F 0.571 precision 0.549 recall 0.594 score 0.515 time 194 s
+S3-b B sample 102 one_direction F 0.402 precision 0.597 recall 0.303 score 0.395 time 32 s
+S3-b B sample 105 flat          F 0.065 precision 0.132 recall 0.043 score 0.065 time 6 s
+S3-b B sample 105 model         F 0.583 precision 0.561 recall 0.607 score 0.526 time 194 s
+S3-b B sample 105 one_direction F 0.397 precision 0.606 recall 0.295 score 0.390 time 32 s
+
+== S2 height maps, option A (samples 204, 205)
+
+S2-a A sample 204 flat        height error 372 nm, in focus 1.000, time 8 s, score 0.209
+S2-a A sample 204 example     height error 1263 nm, in focus 0.987, time 44 s, score 0.067
+S2-a A sample 204 focus_only  height error 716 nm, in focus 0.998, time 44 s, score 0.114
+S2-a A sample 204 ours        height error 38 nm, in focus 1.000, time 8 s, score 0.716
+S2-a A sample 205 flat        height error 468 nm, in focus 0.998, time 9 s, score 0.173
+S2-a A sample 205 example     height error 991 nm, in focus 0.987, time 44 s, score 0.084
+S2-a A sample 205 focus_only  height error 577 nm, in focus 0.996, time 44 s, score 0.137
+S2-a A sample 205 ours        height error 50 nm, in focus 1.000, time 9 s, score 0.656
+S2-b A sample 204 flat        height error 418 nm, in focus 0.997, time 36 s, score 0.182
+S2-b A sample 204 example     height error 2502 nm, in focus 0.708, time 82 s, score 0.024
+S2-b A sample 204 focus_only  height error 1599 nm, in focus 0.203, time 82 s, score 0.011
+S2-b A sample 204 ours        height error 32 nm, in focus 1.000, time 36 s, score 0.713
+S2-b A sample 205 flat        height error 543 nm, in focus 0.000, time 38 s, score 0.000
+S2-b A sample 205 example     height error 1243 nm, in focus 0.929, time 82 s, score 0.061
+S2-b A sample 205 focus_only  height error 940 nm, in focus 0.963, time 82 s, score 0.081
+S2-b A sample 205 ours        height error 31 nm, in focus 1.000, time 38 s, score 0.720
+S2-c A sample 204 flat        height error 22418 nm, in focus 0.385, time 41 s, score 0.002
+S2-c A sample 204 example     height error 23615 nm, in focus 0.778, time 28 s, score 0.003
+S2-c A sample 204 focus_only  height error 18811 nm, in focus 0.838, time 41 s, score 0.004
+S2-c A sample 204 ours        height error 6639 nm, in focus 0.988, time 41 s, score 0.014
+S2-c A sample 205 flat        height error 18850 nm, in focus 0.881, time 41 s, score 0.004
+S2-c A sample 205 example     height error 19730 nm, in focus 0.853, time 28 s, score 0.004
+S2-c A sample 205 focus_only  height error 15864 nm, in focus 0.899, time 41 s, score 0.005
+S2-c A sample 205 ours        height error 6173 nm, in focus 0.994, time 41 s, score 0.015
+S2-d A sample 204 flat        height error 22650 nm, in focus 0.004, time 66 s, score 0.000
+S2-d A sample 204 example     height error 29392 nm, in focus 0.223, time 72 s, score 0.001
+S2-d A sample 204 focus_only  height error 29405 nm, in focus 0.301, time 66 s, score 0.001
+S2-d A sample 204 ours        height error 5519 nm, in focus 0.673, time 66 s, score 0.011
+S2-d A sample 205 flat        height error 18681 nm, in focus 0.435, time 66 s, score 0.002
+S2-d A sample 205 example     height error 25880 nm, in focus 0.270, time 72 s, score 0.001
+S2-d A sample 205 focus_only  height error 24150 nm, in focus 0.419, time 66 s, score 0.002
+S2-d A sample 205 ours        height error 4478 nm, in focus 0.969, time 66 s, score 0.019
+
+== S2 height maps, option B (samples 101 to 104; the table of the README uses 101 and 102, where every method was run)
+
+S2-a B sample 101 flat        height error 1810 nm, in focus 0.892, time 8 s, score 0.046
+S2-a B sample 101 example     height error 1240 nm, in focus 0.968, time 44 s, score 0.067
+S2-a B sample 101 focus_only  height error 748 nm, in focus 0.982, time 44 s, score 0.108
+S2-a B sample 101 ours        height error 83 nm, in focus 1.000, time 8 s, score 0.539
+S2-a B sample 102 flat        height error 808 nm, in focus 0.980, time 8 s, score 0.106
+S2-a B sample 102 example     height error 701 nm, in focus 0.987, time 44 s, score 0.115
+S2-a B sample 102 focus_only  height error 459 nm, in focus 0.994, time 44 s, score 0.166
+S2-a B sample 102 ours        height error 49 nm, in focus 1.000, time 8 s, score 0.664
+S2-a B sample 103 flat        height error 325 nm, in focus 1.000, time 8 s, score 0.232
+S2-a B sample 103 ours        height error 44 nm, in focus 1.000, time 8 s, score 0.687
+S2-a B sample 104 flat        height error 602 nm, in focus 0.983, time 8 s, score 0.138
+S2-a B sample 104 ours        height error 65 nm, in focus 1.000, time 8 s, score 0.598
+S2-b B sample 101 flat        height error 2297 nm, in focus 0.797, time 10 s, score 0.033
+S2-b B sample 101 example     height error 1471 nm, in focus 0.907, time 82 s, score 0.051
+S2-b B sample 101 focus_only  height error 1157 nm, in focus 0.947, time 82 s, score 0.066
+S2-b B sample 101 ours        height error 57 nm, in focus 1.000, time 10 s, score 0.628
+S2-b B sample 102 flat        height error 490 nm, in focus 0.942, time 10 s, score 0.157
+S2-b B sample 102 example     height error 981 nm, in focus 0.956, time 82 s, score 0.078
+S2-b B sample 102 focus_only  height error 518 nm, in focus 0.984, time 82 s, score 0.140
+S2-b B sample 102 ours        height error 39 nm, in focus 1.000, time 10 s, score 0.708
+S2-b B sample 103 flat        height error 260 nm, in focus 0.995, time 10 s, score 0.272
+S2-b B sample 103 ours        height error 34 nm, in focus 1.000, time 10 s, score 0.733
+S2-b B sample 104 flat        height error 567 nm, in focus 0.957, time 10 s, score 0.141
+S2-b B sample 104 ours        height error 37 nm, in focus 1.000, time 10 s, score 0.717
+S2-c B sample 101 flat        height error 21763 nm, in focus 0.544, time 40 s, score 0.002
+S2-c B sample 101 example     height error 19764 nm, in focus 0.792, time 27 s, score 0.004
+S2-c B sample 101 focus_only  height error 18190 nm, in focus 0.799, time 40 s, score 0.004
+S2-c B sample 101 ours        height error 6225 nm, in focus 0.982, time 40 s, score 0.015
+S2-c B sample 102 flat        height error 18816 nm, in focus 0.788, time 40 s, score 0.004
+S2-c B sample 102 example     height error 16460 nm, in focus 0.841, time 27 s, score 0.005
+S2-c B sample 102 focus_only  height error 15521 nm, in focus 0.843, time 40 s, score 0.005
+S2-c B sample 102 ours        height error 6910 nm, in focus 0.980, time 40 s, score 0.013
+S2-d B sample 101 flat        height error 17313 nm, in focus 0.170, time 66 s, score 0.001
+S2-d B sample 101 example     height error 19554 nm, in focus 0.492, time 71 s, score 0.002
+S2-d B sample 101 focus_only  height error 21221 nm, in focus 0.487, time 66 s, score 0.002
+S2-d B sample 101 ours        height error 4693 nm, in focus 0.920, time 66 s, score 0.017
+S2-d B sample 102 flat        height error 21285 nm, in focus 0.194, time 66 s, score 0.001
+S2-d B sample 102 example     height error 22334 nm, in focus 0.506, time 71 s, score 0.002
+S2-d B sample 102 focus_only  height error 24627 nm, in focus 0.455, time 66 s, score 0.002
+S2-d B sample 102 ours        height error 3849 nm, in focus 0.956, time 66 s, score 0.022
+S2-d B sample 103 ours        height error 3311 nm, in focus 0.933, time 66 s, score 0.025
+
+== The scorer's search for the best shift (check_scorer.py). First with the final version's models, then with the earlier ones
+
+S3-c_206_A, our model, search from middle heights: F 0.91, stops at height shift -0.01 um
+S3-c_206_A, our model, search from zero: F 0.91, stops at height shift -0.00 um
+S3-c_206_A, truth without its deepest 30 %, search from middle heights: F 0.09, stops at height shift -1.48 um
+S3-c_206_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+S3-c_202_A, our model, search from middle heights: F 0.90, stops at height shift -0.01 um
+S3-c_202_A, our model, search from zero: F 0.90, stops at height shift -0.00 um
+S3-c_202_A, truth without its deepest 30 %, search from middle heights: F 0.65, stops at height shift -0.07 um
+S3-c_202_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+S3-c_301_A, our model, search from middle heights: F 0.92, stops at height shift 0.02 um
+S3-c_301_A, our model, search from zero: F 0.93, stops at height shift 0.01 um
+S3-c_301_A, truth without its deepest 30 %, search from middle heights: F 0.83, stops at height shift 0.00 um
+S3-c_301_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+S3-b_301_A, our model, search from middle heights: F 0.71, stops at height shift 0.02 um
+S3-b_301_A, our model, search from zero: F 0.71, stops at height shift 0.02 um
+S3-b_301_A, truth without its deepest 30 %, search from middle heights: F 0.83, stops at height shift 0.00 um
+S3-b_301_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+
+S3-c_206_A, our model, search from middle heights: F 0.11, stops at height shift -1.52 um
+S3-c_206_A, our model, search from zero: F 0.77, stops at height shift -0.00 um
+S3-c_206_A, truth without its deepest 30 %, search from middle heights: F 0.09, stops at height shift -1.48 um
+S3-c_206_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+S3-c_202_A, our model, search from middle heights: F 0.76, stops at height shift -0.03 um
+S3-c_202_A, our model, search from zero: F 0.77, stops at height shift -0.01 um
+S3-c_202_A, truth without its deepest 30 %, search from middle heights: F 0.65, stops at height shift -0.07 um
+S3-c_202_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+S3-c_201_A, our model, search from middle heights: F 0.87, stops at height shift -0.02 um
+S3-c_201_A, our model, search from zero: F 0.86, stops at height shift -0.00 um
+S3-c_201_A, truth without its deepest 30 %, search from middle heights: F 0.84, stops at height shift 0.00 um
+S3-c_201_A, truth without its deepest 30 %, search from zero: F 0.84, stops at height shift 0.00 um
+S3-b_201_A, our model, search from middle heights: F 0.46, stops at height shift -0.36 um
+S3-b_201_A, our model, search from zero: F 0.66, stops at height shift -0.01 um
+S3-b_201_A, truth without its deepest 30 %, search from middle heights: F 0.83, stops at height shift -0.06 um
+S3-b_201_A, truth without its deepest 30 %, search from zero: F 0.83, stops at height shift 0.00 um
+S3-b_202_A, our model, search from middle heights: F 0.60, stops at height shift -0.22 um
+S3-b_202_A, our model, search from zero: F 0.66, stops at height shift -0.01 um
+S3-b_202_A, truth without its deepest 30 %, search from middle heights: F 0.84, stops at height shift 0.00 um
+S3-b_202_A, truth without its deepest 30 %, search from zero: F 0.84, stops at height shift 0.00 um
+
+== Errors added to the stage position of every view (check_stage.py on sample 3 of S3-a, check_stage_stereo.py on practice samples 13)
+
+S3-a_3_A, stage error  0 nm, draw 0: 218 spheres, F 0.95
+S3-a_3_A, stage error  5 nm, draw 0: 205 spheres, F 0.93
+S3-a_3_A, stage error  5 nm, draw 1: 210 spheres, F 0.94
+S3-a_3_A, stage error  5 nm, draw 2: 205 spheres, F 0.93
+S3-a_3_A, stage error 10 nm, draw 0: 109 spheres, F 0.73
+S3-a_3_A, stage error 10 nm, draw 1: 174 spheres, F 0.88
+S3-a_3_A, stage error 10 nm, draw 2: 155 spheres, F 0.85
+S3-a_3_A, stage error 20 nm, draw 0: 3 spheres, F 0.26
+S3-a_3_A, stage error 20 nm, draw 1: 45 spheres, F 0.20
+S3-a_3_A, stage error 20 nm, draw 2: 76 spheres, F 0.64
+S3-c_13_A, stage error   0 nm, draw 0: F 0.91
+S3-c_13_A, stage error  10 nm, draw 0: F 0.88
+S3-c_13_A, stage error  10 nm, draw 1: F 0.86
+S3-c_13_A, stage error  20 nm, draw 0: F 0.79
+S3-c_13_A, stage error  20 nm, draw 1: F 0.76
+S3-c_13_A, stage error  50 nm, draw 0: F 0.44
+S3-c_13_A, stage error  50 nm, draw 1: F 0.50
+S3-c_13_A, stage error 100 nm, draw 0: F 0.24
+S3-c_13_A, stage error 100 nm, draw 1: F 0.28
+S3-b_13_A, stage error   0 nm, draw 0: F 0.78
+S3-b_13_A, stage error  10 nm, draw 0: F 0.77
+S3-b_13_A, stage error  10 nm, draw 1: F 0.77
+S3-b_13_A, stage error  20 nm, draw 0: F 0.74
+S3-b_13_A, stage error  20 nm, draw 1: F 0.73
+S3-b_13_A, stage error  50 nm, draw 0: F 0.58
+S3-b_13_A, stage error  50 nm, draw 1: F 0.60
+S3-b_13_A, stage error 100 nm, draw 0: F 0.37
+S3-b_13_A, stage error 100 nm, draw 1: F 0.41
+
+== solution.py through the organisers' evaluate.py (kit 0a7f657, EDMORE 2a342b2), option A; time: their clock, computing included
+
+S2-a 204 height error 37 nm, in focus 1.000, time 55 s, score 0.667
+S2-a 205 height error 49 nm, in focus 1.000, time 57 s, score 0.615   (repeated after other tasks: 50 nm, 60 s, 0.607)
+S2-b 204 height error 32 nm, in focus 1.000, time 91 s, score 0.656
+S2-b 205 height error 32 nm, in focus 1.000, time 66 s, score 0.683   (before the stigmators were set at the start: in focus 0.737, 0.515)
+S2-c 204 height error 7695 nm, in focus 0.984, time 50 s, score 0.012
+S2-c 205 height error 6232 nm, in focus 0.994, time 49 s, score 0.015
+S2-d 204 height error 5561 nm, in focus 0.665, time 74 s, score 0.010
+S2-d 205 height error 4081 nm, in focus 0.966, time 74 s, score 0.021
+S3-a 201 F 0.949, time 69 s, score 0.914   (first run F 0.937, score 0.906)
+S3-a 202 F 0.964, time 68 s, score 0.929
+S3-a 203 F 0.940, time 49 s, score 0.915   (recorded after S2-b; failed, 0, before stigmators and current were set at the start)
+S3-d 201 F 0.814, time 140 s, score 0.756   (first run F 0.807, score 0.761)
+S3-d 202 F 0.900, time 77 s, score 0.863
+S3-d 203 F 0.832, time 139 s, score 0.772   (repeated after other tasks: F 0.839, 190 s, 0.758)
+S3-c 207 earlier version F 0.856, time 2266 s (graphics card shared with other work), score 0.379
+S3-b 201 earlier version F 0.453, time 1355 s (graphics card shared with other work), score 0.259
+
+== Final check from a clean copy: new environment from requirements.txt, new clones of both kits
+
+S2-a 204 height error 37 nm, in focus 1.000, time 61 s, score 0.663
+S2-b 205 height error 34 nm, in focus 1.000, time 83 s, score 0.658
+S2-c 205 height error 6305 nm, in focus 0.994, time 51 s, score 0.014
+S2-d 205 height error 4752 nm, in focus 0.964, time 78 s, score 0.018
+S3-a 201 F 0.953, time 84 s, score 0.907
+S3-b 201 F 0.759, time 147 s, score 0.700
+S3-c 207 F 0.920, time 152 s, score 0.847
+S3-d 202 F 0.925, time 126 s, score 0.863

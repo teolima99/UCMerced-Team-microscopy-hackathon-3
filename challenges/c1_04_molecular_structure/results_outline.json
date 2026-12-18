@@ -1,0 +1,146 @@
+[
+ {
+  "core": "anthracene",
+  "group": "H",
+  "score": 0.9763200687354517,
+  "outline": 0.9415441008095317
+ },
+ {
+  "core": "anthracene",
+  "group": "OH",
+  "score": 0.9655376242082778,
+  "outline": 0.9461193750308121
+ },
+ {
+  "core": "anthracene",
+  "group": "Br",
+  "score": 0.9309830422727944,
+  "outline": 0.9101521233042306
+ },
+ {
+  "core": "tetracene",
+  "group": "H",
+  "score": 0.9795718983883184,
+  "outline": 0.9497200099551396
+ },
+ {
+  "core": "tetracene",
+  "group": "OH",
+  "score": 0.9324441915406666,
+  "outline": 0.9295652537024548
+ },
+ {
+  "core": "tetracene",
+  "group": "Br",
+  "score": 0.9434617943521314,
+  "outline": 0.9300692240017732
+ },
+ {
+  "core": "perylene",
+  "group": "H",
+  "score": 0.9652184040540058,
+  "outline": 0.9358018895302301
+ },
+ {
+  "core": "perylene",
+  "group": "OH",
+  "score": 0.977017161666473,
+  "outline": 0.9567491000615425
+ },
+ {
+  "core": "perylene",
+  "group": "Br",
+  "score": 0.8518233718019664,
+  "outline": 0.8496972140543995
+ },
+ {
+  "core": "coronene",
+  "group": "H",
+  "score": 0.9590186397880908,
+  "outline": 0.9495283990352633
+ },
+ {
+  "core": "coronene",
+  "group": "OH",
+  "score": 0.9735460753372257,
+  "outline": 0.9461722905152291
+ },
+ {
+  "core": "coronene",
+  "group": "Br",
+  "score": 0.9146880682939593,
+  "outline": 0.9080625244346822
+ },
+ {
+  "core": "fluorene",
+  "group": "H",
+  "score": 0.9690329792765544,
+  "outline": 0.9412603349792859
+ },
+ {
+  "core": "fluorene",
+  "group": "OH",
+  "score": 0.9564864122315635,
+  "outline": 0.9423977242458155
+ },
+ {
+  "core": "fluorene",
+  "group": "Br",
+  "score": 0.9218408808199342,
+  "outline": 0.8905246646860379
+ },
+ {
+  "core": "dibenzofuran",
+  "group": "H",
+  "score": 0.9804544718882635,
+  "outline": 0.9384959688464437
+ },
+ {
+  "core": "dibenzofuran",
+  "group": "OH",
+  "score": 0.9545485025596748,
+  "outline": 0.9471286435934475
+ },
+ {
+  "core": "dibenzofuran",
+  "group": "Br",
+  "score": 0.8921206604507406,
+  "outline": 0.9018118688985847
+ },
+ {
+  "core": "acridine",
+  "group": "H",
+  "score": 0.9655281318182731,
+  "outline": 0.9238292503550166
+ },
+ {
+  "core": "acridine",
+  "group": "OH",
+  "score": 0.9360540024789642,
+  "outline": 0.9240533601207117
+ },
+ {
+  "core": "acridine",
+  "group": "Br",
+  "score": 0.8430900689245034,
+  "outline": 0.8331964270201228
+ },
+ {
+  "core": "quinoline",
+  "group": "H",
+  "score": 0.9803198050564084,
+  "outline": 0.9341801292580555
+ },
+ {
+  "core": "quinoline",
+  "group": "OH",
+  "score": 0.9559187402942855,
+  "outline": 0.9371230455083089
+ },
+ {
+  "core": "quinoline",
+  "group": "Br",
+  "score": 0.882585614002672,
+  "outline": 0.8823841032984509
+ }
+]

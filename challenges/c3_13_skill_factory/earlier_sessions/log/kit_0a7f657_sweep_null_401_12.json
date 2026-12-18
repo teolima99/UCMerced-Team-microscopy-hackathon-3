@@ -1,0 +1,108 @@
+{
+ "score": 0.0,
+ "tasks": {
+  "center_c2_aperture": {
+   "score": 0.0,
+   "success_rate": 0.0,
+   "mean_seconds": 28.683333333333334,
+   "runs": [
+    {
+     "seed": 401,
+     "ok": false,
+     "seconds": 25.7,
+     "error": null,
+     "start": 0.321658673977945,
+     "end": 0.013671488958492557
+    },
+    {
+     "seed": 402,
+     "ok": false,
+     "seconds": 24.7,
+     "error": null,
+     "start": 0.30265929844696077,
+     "end": 0.01335442098644008
+    },
+    {
+     "seed": 403,
+     "ok": false,
+     "seconds": 26.8,
+     "error": null,
+     "start": 0.2835809186799452,
+     "end": 0.013686234107185315
+    },
+    {
+     "seed": 404,
+     "ok": false,
+     "seconds": 24.7,
+     "error": null,
+     "start": 0.2537019965588115,
+     "end": 0.013170835819725552
+    },
+    {
+     "seed": 405,
+     "ok": false,
+     "seconds": 30.8,
+     "error": null,
+     "start": 0.4060015874402597,
+     "end": 0.013104651515496162
+    },
+    {
+     "seed": 406,
+     "ok": false,
+     "seconds": 30.0,
+     "error": null,
+     "start": 0.35093024437082926,
+     "end": 0.013487534532436085
+    },
+    {
+     "seed": 407,
+     "ok": false,
+     "seconds": 29.2,
+     "error": null,
+     "start": 0.2458447663206607,
+     "end": 0.013257943206810419
+    },
+    {
+     "seed": 408,
+     "ok": false,
+     "seconds": 27.4,
+     "error": null,
+     "start": 0.2311287094955333,
+     "end": 0.013496961945897671
+    },
+    {
+     "seed": 409,
+     "ok": false,
+     "seconds": 34.1,
+     "error": null,
+     "start": 0.3625814612954855,
+     "end": 0.01337861810560346
+    },
+    {
+     "seed": 410,
+     "ok": false,
+     "seconds": 30.2,
+     "error": null,
+     "start": 0.24084820950636646,
+     "end": 0.01370646424822628
+    },
+    {
+     "seed": 411,
+     "ok": false,
+     "seconds": 27.9,
+     "error": null,
+     "start": 0.2504526979313233,
+     "end": 0.013294386910853846
+    },
+    {
+     "seed": 412,
+     "ok": false,
+     "seconds": 32.7,
+     "error": null,
+     "start": 0.4011715636216105,
+     "end": 0.013740294411775987
+    }
+   ]
+  }
+ }
+}

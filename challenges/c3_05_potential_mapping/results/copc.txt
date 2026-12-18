@@ -1,0 +1,31 @@
+
+CoPc, frequency error in Hz: mean over 8 orientations (min-max); closest plane; coverage of the 95 % interval
+  T 8.2   centres 6  random          n=  92  all 1.122 (0.854-1.759)  z0.15 2.660  z0.45 1.531  z1.4 0.415  z3.8 0.071  cover 0.987
+  T 8.2   centres 6  spacefill       n= 100  all 0.800 (0.693-0.932)  z0.15 1.857  z0.45 1.132  z1.4 0.377  z3.8 0.059  cover 1.000 better than spacefill in 0/8
+  T 8.2   centres 6  adaptive        n= 122  all 1.242 (0.888-1.401)  z0.15 2.993  z0.45 1.681  z1.4 0.327  z3.8 0.084  cover 0.977 better than spacefill in 0/8
+  T 8.2   centres 6  ordered         n= 130  all 0.803 (0.572-1.185)  z0.15 1.869  z0.45 1.131  z1.4 0.342  z3.8 0.062  cover 0.970 better than spacefill in 4/8
+  T 8.2   centres 6  planned         n= 130  all 1.002 (0.751-1.184)  z0.15 2.379  z0.45 1.423  z1.4 0.258  z3.8 0.051  cover 0.982 better than spacefill in 2/8
+  T 8.2   centres 6  focused chosen  n= 127  all 0.502 (0.479-0.525)  z0.15 0.737  z0.45 0.603  z1.4 0.682  z3.8 0.196  cover 0.767 better than spacefill in 8/8
+  T 8.2   centres 6  focused first_version   n= 127  all 0.562 (0.521-0.615)  z0.15 1.149  z0.45 0.725  z1.4 0.567  z3.8 0.086  cover 0.840 better than spacefill in 8/8
+  T 8.2   centres 9  random          n=  92  all 1.628 (0.859-2.112)  z0.15 3.913  z0.45 2.131  z1.4 0.592  z3.8 0.078  cover 1.000
+  T 8.2   centres 9  spacefill       n= 100  all 1.305 (0.927-1.532)  z0.15 3.128  z0.45 1.689  z1.4 0.613  z3.8 0.072  cover 1.000 better than spacefill in 0/8
+  T 8.2   centres 9  adaptive        n= 124  all 1.514 (1.368-1.776)  z0.15 3.680  z0.45 2.077  z1.4 0.209  z3.8 0.113  cover 0.998 better than spacefill in 3/8
+  T 8.2   centres 9  ordered         n= 130  all 1.151 (0.711-1.432)  z0.15 2.735  z0.45 1.559  z1.4 0.481  z3.8 0.073  cover 1.000 better than spacefill in 7/8
+  T 8.2   centres 9  planned         n= 130  all 1.690 (1.455-1.822)  z0.15 4.118  z0.45 2.306  z1.4 0.239  z3.8 0.103  cover 1.000 better than spacefill in 0/8
+  T 8.2   centres 9  focused chosen  n= 127  all 0.496 (0.447-0.616)  z0.15 0.999  z0.45 0.632  z1.4 0.488  z3.8 0.139  cover 0.994 better than spacefill in 8/8
+  T 8.2   centres 9  focused first_version   n= 127  all 0.580 (0.491-0.700)  z0.15 1.228  z0.45 0.766  z1.4 0.517  z3.8 0.076  cover 0.994 better than spacefill in 8/8
+  T 16.5  centres 6  random          n= 186  all 0.781 (0.663-0.980)  z0.15 1.852  z0.45 1.012  z1.4 0.377  z3.8 0.075  cover 0.897
+  T 16.5  centres 6  spacefill       n= 206  all 0.499 (0.437-0.648)  z0.15 1.096  z0.45 0.736  z1.4 0.302  z3.8 0.070  cover 0.874 better than spacefill in 0/8
+  T 16.5  centres 6  adaptive        n= 252  all 0.775 (0.544-0.966)  z0.15 1.812  z0.45 1.076  z1.4 0.346  z3.8 0.085  cover 0.883 better than spacefill in 0/8
+  T 16.5  centres 6  ordered         n= 263  all 0.444 (0.410-0.488)  z0.15 0.933  z0.45 0.668  z1.4 0.330  z3.8 0.082  cover 0.798 better than spacefill in 6/8
+  T 16.5  centres 6  planned         n= 264  all 0.761 (0.562-0.991)  z0.15 1.782  z0.45 1.088  z1.4 0.258  z3.8 0.076  cover 0.905 better than spacefill in 0/8
+  T 16.5  centres 6  focused chosen  n= 260  all 0.398 (0.389-0.407)  z0.15 0.650  z0.45 0.473  z1.4 0.454  z3.8 0.303  cover 0.596 better than spacefill in 8/8
+  T 16.5  centres 6  focused first_version   n= 261  all 0.384 (0.377-0.390)  z0.15 0.714  z0.45 0.561  z1.4 0.388  z3.8 0.176  cover 0.675 better than spacefill in 8/8
+  T 16.5  centres 9  random          n= 186  all 1.040 (0.775-1.357)  z0.15 2.477  z0.45 1.381  z1.4 0.392  z3.8 0.070  cover 0.997
+  T 16.5  centres 9  spacefill       n= 206  all 0.711 (0.593-0.794)  z0.15 1.628  z0.45 1.021  z1.4 0.326  z3.8 0.065  cover 0.999 better than spacefill in 0/8
+  T 16.5  centres 9  adaptive        n= 254  all 0.821 (0.644-1.048)  z0.15 1.907  z0.45 1.215  z1.4 0.210  z3.8 0.075  cover 0.986 better than spacefill in 1/8
+  T 16.5  centres 9  ordered         n= 263  all 0.606 (0.483-0.811)  z0.15 1.381  z0.45 0.861  z1.4 0.292  z3.8 0.060  cover 0.991 better than spacefill in 7/8
+  T 16.5  centres 9  planned         n= 264  all 0.958 (0.761-1.105)  z0.15 2.246  z0.45 1.429  z1.4 0.177  z3.8 0.058  cover 0.993 better than spacefill in 1/8
+  T 16.5  centres 9  focused chosen  n= 260  all 0.346 (0.324-0.379)  z0.15 0.354  z0.45 0.347  z1.4 0.576  z3.8 0.167  cover 0.866 better than spacefill in 8/8
+  T 16.5  centres 9  focused first_version   n= 260  all 0.442 (0.397-0.480)  z0.15 0.793  z0.45 0.579  z1.4 0.517  z3.8 0.113  cover 0.896 better than spacefill in 8/8
+  flat map at every height: 0.715144976006673 Hz; invalid targets 0

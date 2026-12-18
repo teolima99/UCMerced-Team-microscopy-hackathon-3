@@ -1,0 +1,12 @@
+wrong area: 0.55 % of the pixels; of it, all three models wrong in the same way (agreement cannot see it): 16 %
+how many of the other two disagree     area looked at 1, 2, 5, 10 %: wrong area found 0.79 0.84 0.84 0.85  AUC 0.916
+the same, then nearest to a border     area looked at 1, 2, 5, 10 %: wrong area found 0.84 0.94 0.98 0.99  AUC 0.992
+nearest to a border                    area looked at 1, 2, 5, 10 %: wrong area found 0.38 0.51 0.70 0.85  AUC 0.937
+learned map                            area looked at 1, 2, 5, 10 %: wrong area found 0.89 0.96 0.99 1.00  AUC 0.997
+by batch, at 5 %: learned 0.98 1.00 0.99 0.99 0.99 1.00 0.99 | disagreement 0.84 0.84 0.82 0.89 0.80 0.89 0.77
+only where all three agree, 5 % of that area: learned 0.95, nearest to a border 0.88 of the shared errors
+is the number right? predicted chance -> share really wrong: 0.00->0.00 0.05->0.05 0.18->0.18 0.43->0.42 0.87->0.87
+model_1 wrong 0.33 %, found at 5 %: 0.98
+model_2 wrong 0.44 %, found at 5 %: 0.99
+model_3 wrong 0.87 %, found at 5 %: 0.99
+MAPS DONE

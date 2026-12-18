@@ -1,0 +1,2 @@
+set 1, nothing written: threshold method reports a defect in 0.00 of the scans; tracker reports 0 defects, strongest evidence 5.4
+set 2, nothing written: threshold method reports a defect in 0.04 of the scans; tracker reports 0 defects, strongest evidence 6.8

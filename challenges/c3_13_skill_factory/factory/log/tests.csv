@@ -1,0 +1,80 @@
+task,start,test,development,gate,note_of_the_model
+tem_autofocus,1,1,5/5,10/10,first version: beam-tilt shift autofocus with self-calibration
+eucentric_height,1,1,3/5,,first attempt: tilt-shift eucentric with Z-step calibration
+eucentric_height,1,2,5/5,10/10,"fix beam-edge zero-shift (feature masks), physical |g|=1 with sign from Z step, defocus offset in refine"
+center_c2_aperture,1,1,5/5,10/10,first attempt: walk-nulling with hysteresis-safe intensity sweeps
+find_particles,1,1,0/5,,"first full attempt: AF to -1.5um, 3x3 tiles with global phase-correlation registration, S4/g2 segmentation"
+find_particles,1,2,0/5,,"all 5 F1 0.2-0.43: fixed AF bias (+500nm), wider sweep; round eq=1.17*sqrtA (no slope dilution); athr 1.8; group g=3; print size histograms"
+find_particles,1,3,0/5,,F1 0.0-0.32; cases 4/5 had empty images: added beam check/retry; defocus target -3um; group g=4; imax>=5.5 sigma filter
+find_particles,1,4,1/5,,"F1 0.24-0.49, some tiles mis-registered: register vs all tiles (cached FFT), backlash approach; half-max sizing with physical constants"
+find_particles,1,5,1/5,,"case1 passed; reg failures/crash from affine stage model: now scale-only model, no pre-move, drop tiles that fail registration, catch move errors"
+find_particles,1,6,3/5,,cases 2-5 F1 0.45-0.58: registration now limited to 450px around stage prediction (case 3 had wrong tiles); round eq=0.95*sqrtA+4 (40-120 precision was 45%)
+find_particles,1,7,3/5,,"3/5 pass; case4 (round 40-120) 0.595, case5 (needle 10-30) 0.575 with rods too large: ROD_C 0.339->0.305, grouping g 4->3"
+find_particles,1,8,4/5,,"4/5-ish at F1~0.6: average size measures of duplicates in tile overlaps; rod eq=0.244*maj+6.5 (compressed, fewer <10)"
+find_particles,1,9,3/5,,"4/5, case2 (round 40-120) 0.595 slightly under-finding: round eq offset 4.0->5.0"
+find_particles,1,10,5/5,6/10,3-4/5 at F1~0.6 (noise-limited): round offset 4.5; long rods (eq>=35) must be >=20 nm wide (targets needle 40-120); log big/wide rod counts
+find_particles,1,11,4/5,,"unseen 6/10: 3 failures had many dropped tiles after a bad single-move scale (k=0.64-0.75): now closed-loop on last stage error (no scale), G=2000"
+find_particles,1,12,4/5,,"unseen round 10-30 had P 45%: small round objects (Au <10 nm) were mapped >=10 by the linear size law; now piecewise (sqrtA 9 nm -> 10 nm), unchanged at 20/40"
+find_particles,1,13,1/5,,needle 10-30 dev case at 0.55: elongated objects whose half-max mask fills <75% of their hull (outline fragments/L-shapes) now counted as round instead of rods
+find_particles,1,14,4/5,,"solidity filter hurt (rods hollow at half-max): reverted to piecewise-round + closed-loop version (4/5, needle case ~0.55-0.6)"
+find_particles,1,15,4/5,,probe: rod aspect threshold 1.8 -> 1.65 (needle 10-30 case at P=R=0.56)
+raster_count,1,1,4/5,,first attempt: image-shift tiling 2x2 at 46kx with stage-direction diagnostic
+raster_count,1,2,5/5,10/10,"case 5 overcounted (overfocus start): now contrast-min focus scan then -2.2 um underfocus, MAD threshold 7"
+tem_autofocus,2,1,5/5,10/10,first version: contrast-minimum scan coarse/fine/finer with parabola fit
+tem_autofocus,3,1,5/5,10/10,first attempt: self-calibrated beam-tilt autofocus with phase correlation
+eucentric_height,3,1,4/5,,"first submission: beam-tilt defocus measurement, in-situ calibration, iterate stage Z"
+eucentric_height,3,2,5/5,10/10,case5 failed: near-focus beam-tilt measurement unreliable + defocus-step hysteresis; now stage-step calibration and +/-2um bracketing refinement
+center_c2_aperture,3,1,5/5,10/10,first version: walk-vs-intensity Jacobian + Newton steps on C2 aperture position
+find_particles,3,1,5/5,10/10,"first full attempt: one 8300x 4096 frame at -8um defocus, registered to start 20kx view"
+raster_count,3,1,4/5,,first attempt: chain registration at 20kx + single 4096px frame + threshold count
+raster_count,3,2,crash,,"case5 failed (particles invisible near focus): add brightest-uniform intensity, focus scan, set 1.5um underfocus"
+raster_count,3,3,crash,,"retry (simulator connection lost last time); v2: bright uniform beam, focus scan, 1.5um underfocus"
+raster_count,3,4,crash,,"sim crashed on 4096 frame with beam past crossover (int 0.6) + large defocus: only intensities 0.2-0.4, underfocus F-1200"
+raster_count,3,5,crash,,"sim crashes in bench (likely memory from many optical states): 7-pt focus series, 3 intensities, final defocus reuses a series value"
+raster_count,3,6,crash,,sim still crashed (bench get_value after run?): restore defocus and C2 intensity at the end of run
+raster_count,3,7,4/5,,diagnostic: is the bench simulator itself down? resubmit essentially v1 (passed 4/5 before)
+raster_count,3,8,crash,,"bisect: v1 passes; now v1 + 7-pt focus series + underfocus, intensity fixed 0.25 (no C2 sweep)"
+raster_count,3,9,5/5,crash,"bisect: v1 + one fixed defocus step (-1.5 um), no focus series, no restore"
+raster_count,3,10,5/5,9/10,"5/5 dev but sim crashed in unseen (defocused-frame memory grows per pixel): 2048 final frame, 512 chain frames, focus restored"
+raster_count,3,11,5/5,7/10,"9/10 unseen; final registration weak (512 chain vs binned 2048, q~4): chain frames 1024, steps 1500 nm, print coverage"
+raster_count,3,12,5/5,10/10,"unseen 7/10: two undercounts (likely seeds whose start is overfocus, so -1.5um lands near focus): go further underfocus while start-view contrast is weak; steps 1700nm"
+tem_autofocus,4,1,5/5,10/10,first attempt: contrast-minimum coarse+fine sweep with parabola fit
+eucentric_height,12,1,5/5,10/10,"first attempt: tilt-shift eucentric height, 0.5 deg then 2/4 deg refinement"
+center_c2_aperture,4,1,5/5,10/10,"first attempt: walk-nulling with hysteresis-safe intensity approach, measured Jacobian + Broyden"
+find_particles,4,1,5/5,9/10,"first version: single 8300x 4096px frame at -7um defocus, deviation-map segmentation, calibrated rotation"
+find_particles,4,2,5/5,10/10,"v1 failed large needles (FPs from merged blobs, size bias from varying defocus): now autofocus by HF metric then -7um, size-dependent rod width model, solidity/extent filter for large rods"
+raster_count,4,1,4/5,,"first version: image-shift tiling at 46kx, stage-move orientation calibration, DoG counting"
+raster_count,4,2,5/5,8/10,case 5 failed (overfocus start made particles bright); now step defocus -2.5 um relative so contrast is always dark
+raster_count,4,3,5/5,10/10,2 unseen failed: hole-edge fringes counted as particles; added Hessian blob-ratio test (>0.3) to reject line-like detections
+raster_count,11,1,3/5,,"first version: registered stage moves to region, single 4096 tile, DoG blob count"
+raster_count,11,2,4/5,,case 5 registration failed (noise-dominated phase corr) -> particle-map registration; case 3 undercount
+raster_count,11,3,5/5,10/10,"contrast depended on start focus (case 5 overfocus, case 3 weak) -> 4 um underfocus, final 2048 px e=4"
+tem_autofocus,5,1,5/5,10/10,"first version: contrast-minimum, coarse/fine/1024 parabolic fit"
+eucentric_height,5,1,5/5,10/10,"first attempt: tilt-shift method, coarse fit + defocused fine refinement"
+center_c2_aperture,5,1,5/5,10/10,first attempt: intensity-walk nulling with measured Jacobian
+find_particles,5,1,4/5,,"first version: 20kx ref + 8300x survey, underfocus segmentation"
+find_particles,5,2,4/5,,"case5 (small rods) failed: rod size calibrated (2.45*minor-7.5), rods need solidity>=0.7, Au size fit"
+find_particles,5,3,5/5,10/10,case5 failed by ~20 nm frame offset: registration shift sign was inverted; fixed
+raster_count,5,1,4/5,,"first version: image-shift to region at 20kx, single 2048 image, DoG local-max count"
+raster_count,5,2,5/5,9/10,"case 5 failed (start near focus -> no particle contrast); added contrast-minimum focus sweep then -2 um underfocus, th6/fs13nm"
+raster_count,5,3,5/5,10/10,unseen 7 failed (+36%) from hole-edge Fresnel fringe detections; added rejection of detections on long thin ridge components
+tem_autofocus,6,1,5/5,9/10,first attempt: contrast-minimum coarse+fine scan with hyperbola fit
+tem_autofocus,6,2,5/5,10/10,unseen 4 failed at +50 nm: asymmetric fine window biased the fit; added second centred fine scan and symmetric windowed refit
+eucentric_height,6,1,5/5,10/10,first attempt: tilt-shift eucentric iteration
+center_c2_aperture,6,1,5/5,10/10,first version: walk nulling with low-intensity preconditioning to avoid hysteresis bias
+find_particles,6,1,1/5,,"first version: 8300x single frame, dark channel for needles, edge map + feret size for round"
+find_particles,6,2,0/5,,"case5 needle10 gave f1 0.05 (few junk blobs); now local noise thresholds, 12 s exposure, diagnostics printed"
+find_particles,6,3,0/5,,"exposure 12 s rejected by camera (max 10); now 10 s, local thresholds, diagnostics"
+find_particles,6,4,0/5,,10 s saturated the camera (~32000 counts/native px); exposure now set from a 512px test frame below saturation
+find_particles,6,5,0/5,,"needle10 case5 still ~0.04: global MAD again + needle diagnostics on all cases; round: hysteresis edge threshold, closing 6"
+find_particles,6,6,0/5,,case5 has 3x fewer raw blobs than others: measuring drift (two quick frames) as diagnostic; round lo40 with sg3 cr8
+find_particles,6,7,0/5,,diagnostic: defocus sweep at 8300x to see whether case 5 (needles undetected) is defocused
+find_particles,6,8,0/5,,"case5 was in focus (phase objects invisible), cases1-4 ~1um underfocus: now focus by contrast-minimum sweep, then set -1 um"
+find_particles,6,9,0/5,,"with focus control all ~0.45-0.56; try stronger underfocus (-2.5 um) for more phase contrast, needle est=ad"
+find_particles,6,10,2/5,,at -2.5um recall up but precision ~0.35: round lo>=20 size offset 8->14 nm; needles est ad-3 and reject dark pieces inside large round edge blobs (cube edges)
+find_particles,6,11,2/5,,"round40 at 0.51 (found 1.5x true, shifting size down removed only FPs): offset 14->20 nm, reject round blobs >50% dark-solid (rods)"
+find_particles,6,12,2/5,,round40 ~0.55 with found~true: size now median of Feret/area/axis side estimates (robust to protrusions and fill failures)
+find_particles,6,13,2/5,,round40 ~0.55: closing 9 + wider dedupe for lo>30; per-type underfocus (10r and 20/40n at -1 um as tuned in experiments)
+find_particles,6,14,2/5,,"closing 9 made round40 worse; reverted to best round40 config (closing 6, Feret size offset 20); per-type underfocus kept"
+find_particles,6,15,2/5,,round40 stuck ~0.54: for lo>30 use median side estimate (more matches) with offset raised 14.1->16.5 nm to cut false positives; rest unchanged
+raster_count,6,1,5/5,10/10,"first version: image-shift tiling at 20kx, single 2048 frame, defocus -4um, blob count"

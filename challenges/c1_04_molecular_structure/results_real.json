@@ -1,0 +1,354 @@
+{
+ "temperature": 0.005024086284416628,
+ "score_floor_simulation": 0.9322190046310425,
+ "PTCDA": [
+  {
+   "name": "PTCDA (anhydride)",
+   "smiles": "O=C1OC(=O)c2ccc3c4ccc5C(=O)OC(=O)c6ccc(c7ccc1c2c37)c4c56",
+   "score": 0.823132336139679,
+   "pose": {
+    "heights": [
+     12,
+     12,
+     12,
+     12,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     13,
+     14,
+     14,
+     13,
+     12
+    ],
+    "angle": 78.0,
+    "mirror": false
+   },
+   "confidence": 0.5013076147009105
+  },
+  {
+   "name": "PTCDI (imide N-H)",
+   "smiles": "O=C1NC(=O)c2ccc3c4ccc5C(=O)NC(=O)c6ccc(c7ccc1c2c37)c4c56",
+   "score": 0.823106050491333,
+   "pose": {
+    "heights": [
+     11,
+     11,
+     12,
+     12,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     12,
+     12
+    ],
+    "angle": 84.0,
+    "mirror": false
+   },
+   "confidence": 0.49869165949830574
+  },
+  {
+   "name": "N,N'-dimethyl imide",
+   "smiles": "O=C1N(C)C(=O)c2ccc3c4ccc5C(=O)N(C)C(=O)c6ccc(c7ccc1c2c37)c4c56",
+   "score": 0.7555810213088989,
+   "pose": {
+    "heights": [
+     10,
+     10,
+     10,
+     10,
+     11,
+     11,
+     11,
+     11,
+     12,
+     12,
+     12,
+     12,
+     14,
+     11,
+     11
+    ],
+    "angle": 256.0,
+    "mirror": true
+   },
+   "confidence": 7.257734381988664e-07
+  },
+  {
+   "name": "tetra-acid",
+   "smiles": "OC(=O)c1ccc2c3ccc(C(=O)O)c4c(C(=O)O)ccc(c5ccc(C(=O)O)c1c25)c34",
+   "score": 0.7028585076332092,
+   "pose": {
+    "heights": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "angle": 98.0,
+    "mirror": true
+   },
+   "confidence": 2.0106486963712766e-11
+  },
+  {
+   "name": "perylene (no groups)",
+   "smiles": "c1cc2cccc3c4cccc5cccc(c(c1)c23)c54",
+   "score": 0.6951003670692444,
+   "pose": {
+    "heights": [
+     12,
+     12,
+     12,
+     12,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     12,
+     12
+    ],
+    "angle": 258.0,
+    "mirror": true
+   },
+   "confidence": 4.292430581102509e-12
+  },
+  {
+   "name": "tetra-aldehyde",
+   "smiles": "O=Cc1ccc2c3ccc(C=O)c4c(C=O)ccc(c5ccc(C=O)c1c25)c34",
+   "score": 0.6921736598014832,
+   "pose": {
+    "heights": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "angle": 256.0,
+    "mirror": false
+   },
+   "confidence": 2.3972396026041974e-12
+  },
+  {
+   "name": "tetra-methyl",
+   "smiles": "Cc1ccc2c3ccc(C)c4c(C)ccc(c5ccc(C)c1c25)c34",
+   "score": 0.6847716569900513,
+   "pose": {
+    "heights": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "angle": 90.0,
+    "mirror": true
+   },
+   "confidence": 5.493687582875613e-13
+  },
+  {
+   "name": "NTCDA (naphthalene core)",
+   "smiles": "O=C1OC(=O)c2ccc3C(=O)OC(=O)c4ccc1c2c34",
+   "score": 0.63499915599823,
+   "pose": {
+    "heights": [
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     13,
+     14,
+     14,
+     14,
+     14,
+     14,
+     15,
+     13,
+     13
+    ],
+    "angle": 258.0,
+    "mirror": false
+   },
+   "confidence": 2.7378238316636886e-17
+  }
+ ],
+ "TOAT-Cl-2Br": [
+  {
+   "name": "Br Br Cl",
+   "smiles": "N12c3c4cc(Br)cc3Oc3cc(Br)cc(c31)Oc1cc(Cl)cc(c12)O4",
+   "score": 0.7150512337684631,
+   "pose": {
+    "closest": 20,
+    "angle": 24.0,
+    "mirror": false
+   },
+   "confidence": 0.37186744194860477
+  },
+  {
+   "name": "Br Br Br",
+   "smiles": "N12c3c4cc(Br)cc3Oc3cc(Br)cc(c31)Oc1cc(Br)cc(c12)O4",
+   "score": 0.7145264744758606,
+   "pose": {
+    "closest": 20,
+    "angle": 288.0,
+    "mirror": true
+   },
+   "confidence": 0.3349860032574339
+  },
+  {
+   "name": "Cl Cl Cl",
+   "smiles": "N12c3c4cc(Cl)cc3Oc3cc(Cl)cc(c31)Oc1cc(Cl)cc(c12)O4",
+   "score": 0.7104208469390869,
+   "pose": {
+    "closest": 20,
+    "angle": 10.0,
+    "mirror": false
+   },
+   "confidence": 0.1479537686713021
+  },
+  {
+   "name": "Br Cl Cl",
+   "smiles": "N12c3c4cc(Br)cc3Oc3cc(Cl)cc(c31)Oc1cc(Cl)cc(c12)O4",
+   "score": 0.7092020511627197,
+   "pose": {
+    "closest": 20,
+    "angle": 296.0,
+    "mirror": true
+   },
+   "confidence": 0.11608344857847062
+  },
+  {
+   "name": "Br Br H",
+   "smiles": "N12c3c4cc(Br)cc3Oc3cc(Br)cc(c31)Oc1cc([H])cc(c12)O4",
+   "score": 0.6982381939888,
+   "pose": {
+    "closest": 20,
+    "angle": 326.0,
+    "mirror": true
+   },
+   "confidence": 0.013092641880015205
+  },
+  {
+   "name": "Br Cl H",
+   "smiles": "N12c3c4cc(Br)cc3Oc3cc(Cl)cc(c31)Oc1cc([H])cc(c12)O4",
+   "score": 0.6973719000816345,
+   "pose": {
+    "closest": 20,
+    "angle": 326.0,
+    "mirror": true
+   },
+   "confidence": 0.011019012976090141
+  },
+  {
+   "name": "Cl Cl H",
+   "smiles": "N12c3c4cc(Cl)cc3Oc3cc(Cl)cc(c31)Oc1cc([H])cc(c12)O4",
+   "score": 0.6933579444885254,
+   "pose": {
+    "closest": 20,
+    "angle": 326.0,
+    "mirror": false
+   },
+   "confidence": 0.004956400765995937
+  },
+  {
+   "name": "Br H H",
+   "smiles": "N12c3c4cc(Br)cc3Oc3cc([H])cc(c31)Oc1cc([H])cc(c12)O4",
+   "score": 0.6675395369529724,
+   "pose": {
+    "closest": 20,
+    "angle": -4.0,
+    "mirror": false
+   },
+   "confidence": 2.906425660173685e-05
+  },
+  {
+   "name": "Cl H H",
+   "smiles": "N12c3c4cc(Cl)cc3Oc3cc([H])cc(c31)Oc1cc([H])cc(c12)O4",
+   "score": 0.6631758809089661,
+   "pose": {
+    "closest": 20,
+    "angle": 176.0,
+    "mirror": true
+   },
+   "confidence": 1.2194218303728109e-05
+  },
+  {
+   "name": "H H H",
+   "smiles": "N12c3c4cc([H])cc3Oc3cc([H])cc(c31)Oc1cc([H])cc(c12)O4",
+   "score": 0.6317554116249084,
+   "pose": {
+    "closest": 20,
+    "angle": 240.0,
+    "mirror": true
+   },
+   "confidence": 2.3447182000248233e-08
+  }
+ ],
+ "TOAT-Cl-2Br dz": [
+  0.0,
+  0.0,
+  0.09999999999999964,
+  0.25,
+  0.3000000000000007,
+  0.40000000000000036,
+  0.40000000000000036,
+  0.40000000000000036,
+  0.5,
+  0.5999999999999996,
+  0.7000000000000011,
+  0.8000000000000007,
+  0.9000000000000004,
+  1.0,
+  1.0999999999999996,
+  1.200000000000001,
+  1.3000000000000007,
+  1.4000000000000004
+ ]
+}

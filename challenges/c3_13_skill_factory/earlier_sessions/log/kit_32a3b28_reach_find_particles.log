@@ -1,0 +1,10 @@
+seed 1 size [10.0, 30.0] aspect [3.0, 50.0]  offset (-125, 202) nm  particles 211  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 2 size [20.0, 60.0] aspect [1.0, 1.6]  offset (-213, -261) nm  particles 430  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 3 size [10.0, 30.0] aspect [3.0, 50.0]  offset (-477, -387) nm  particles 222  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 4 size [40.0, 120.0] aspect [1.0, 1.6]  offset (430, -197) nm  particles 157  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 5 size [20.0, 60.0] aspect [1.0, 1.6]  offset (444, 59) nm  particles 442  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 6 size [40.0, 120.0] aspect [1.0, 1.6]  offset (173, -106) nm  particles 159  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 7 size [20.0, 60.0] aspect [1.0, 1.6]  offset (192, 69) nm  particles 442  F1 exact stage 1.00  F1 read-back 1.00  ok
+seed 8 size [10.0, 30.0] aspect [3.0, 50.0]  offset (-138, 59) nm  particles 203  F1 exact stage 1.00  F1 read-back 1.00  ok
+perfect detector with the stage read-back: 8/8 pass
+EXIT 0

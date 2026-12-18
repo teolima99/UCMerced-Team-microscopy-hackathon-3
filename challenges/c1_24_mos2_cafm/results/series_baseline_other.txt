@@ -1,0 +1,12 @@
+other  strength 0.2  threshold per scan         n=30  correct within 2 nm: all 0.02  visible 0.03  hidden 0.02
+other  strength 0.2  series, line median        n=30  correct within 2 nm: all 0.00  visible 0.00  hidden 0.00
+other  strength 0.2  series, same-line filter   n=30  correct within 2 nm: all 0.57  visible 0.73  hidden 0.56
+other  strength 0.2  tracker                    n=30  correct within 2 nm: all 0.38  visible 0.52  hidden 0.37
+other  strength 0.4  threshold per scan         n=30  correct within 2 nm: all 0.23  visible 0.33  hidden 0.14
+other  strength 0.4  series, line median        n=30  correct within 2 nm: all 0.37  visible 0.48  hidden 0.27
+other  strength 0.4  series, same-line filter   n=30  correct within 2 nm: all 0.69  visible 0.88  hidden 0.53
+other  strength 0.4  tracker                    n=30  correct within 2 nm: all 0.67  visible 0.89  hidden 0.47
+other  strength 1.0  threshold per scan         n=30  correct within 2 nm: all 0.55  visible 0.85  hidden 0.12
+other  strength 1.0  series, line median        n=30  correct within 2 nm: all 0.70  visible 0.91  hidden 0.42
+other  strength 1.0  series, same-line filter   n=30  correct within 2 nm: all 0.73  visible 0.84  hidden 0.57
+other  strength 1.0  tracker                    n=30  correct within 2 nm: all 0.69  visible 0.85  hidden 0.47

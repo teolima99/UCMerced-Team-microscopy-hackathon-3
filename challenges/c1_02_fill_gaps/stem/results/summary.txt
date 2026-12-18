@@ -1,0 +1,875 @@
+Images with a repeatable column finder: 22 from 16 sessions; left out: [53, 62, 84, 102, 103, 110, 180, 188]
+Error floor of one full scan, pm: 6.3
+
+## Structure, lattice and particle images
+scan       share method                  n         found      invented            f1    err_median       err_rms    spot_error  worst_repeat   repeat_lost
+regular    0.500 straight interpolation 22         0.970         0.033         0.969         6.211         9.588         0.143         0.063         0.000
+regular    0.500 cubic                  22         0.973         0.037         0.968         6.234         9.637         0.145         0.067         0.000
+regular    0.500 biharmonic             22         0.973         0.036         0.968         6.236         9.630         0.144         0.063         0.000
+regular    0.500 dictionary             22         0.919         0.020         0.947         9.007        12.482         0.385         0.100         0.000
+regular    0.500 SICM network           22         0.962         0.027         0.968         6.266         9.596         0.149         0.066         0.000
+regular    0.500 Gaussian process       22         0.969         0.028         0.971         5.872         9.148         0.137         0.075         0.000
+regular    0.333 straight interpolation 22         0.953         0.049         0.952         8.592        12.581         0.202         0.094         0.000
+regular    0.333 cubic                  22         0.959         0.057         0.950         8.708        12.717         0.205         0.093         0.000
+regular    0.333 biharmonic             22         0.957         0.055         0.951         8.668        12.676         0.203         0.099         0.000
+regular    0.333 dictionary             22         0.894         0.032         0.928        10.200        14.441         0.494         0.104         0.050
+regular    0.333 SICM network           22         0.941         0.040         0.950         8.728        12.558         0.209         0.093         0.000
+regular    0.333 Gaussian process       22         0.957         0.045         0.956         7.974        11.778         0.191         0.115         0.000
+regular    0.250 straight interpolation 22         0.932         0.061         0.935        10.765        15.396         0.256         0.064         0.050
+regular    0.250 cubic                  22         0.939         0.070         0.934        10.821        15.482         0.260         0.064         0.050
+regular    0.250 biharmonic             22         0.937         0.065         0.935        10.783        15.408         0.256         0.062         0.050
+regular    0.250 dictionary             22         0.858         0.045         0.902        14.948        19.391         0.567         0.203         0.050
+regular    0.250 SICM network           22         0.925         0.052         0.935        10.849        15.410         0.261         0.077         0.050
+regular    0.250 Gaussian process       22         0.943         0.056         0.944         9.834        14.144         0.238         0.063         0.050
+regular    0.167 straight interpolation 22         0.863         0.100         0.878        16.180        21.091         0.378         0.784         0.050
+regular    0.167 cubic                  22         0.864         0.114         0.872        16.197        21.209         0.391         0.479         0.100
+regular    0.167 biharmonic             22         0.868         0.099         0.881        15.915        20.940         0.374         0.723         0.050
+regular    0.167 dictionary             22         0.792         0.079         0.846        19.039        23.841         0.618         1.140         0.000
+regular    0.167 SICM network           22         0.857         0.087         0.881        16.354        21.211         0.378         0.746         0.050
+regular    0.167 Gaussian process       22         0.880         0.090         0.894        14.944        19.752         0.358         0.662         0.050
+regular    0.125 straight interpolation 22         0.777         0.133         0.807        20.544        25.567         0.509         1.334         0.150
+regular    0.125 cubic                  22         0.781         0.156         0.800        19.517        24.662         0.516         1.367         0.100
+regular    0.125 biharmonic             22         0.780         0.131         0.810        19.657        24.716         0.501         0.953         0.250
+regular    0.125 dictionary             22         0.733         0.114         0.790        22.410        26.868         0.652         1.059         0.250
+regular    0.125 SICM network           22         0.775         0.121         0.812        21.680        26.536         0.506         1.646         0.200
+regular    0.125 Gaussian process       22         0.798         0.153         0.813        18.195        23.309         0.486         0.764         0.250
+regular    0.100 straight interpolation 22         0.675         0.194         0.717        24.947        29.692         0.620         0.877         0.150
+regular    0.100 cubic                  22         0.681         0.217         0.714        24.987        29.534         0.640         0.889         0.150
+regular    0.100 biharmonic             22         0.691         0.190         0.732        24.636        29.487         0.619         0.866         0.250
+regular    0.100 dictionary             22         0.635         0.197         0.694        25.662        30.197         0.702         1.626         0.300
+regular    0.100 SICM network           22         0.673         0.218         0.708        25.598        30.411         0.623         1.052         0.250
+regular    0.100 Gaussian process       22         0.708         0.273         0.709        23.248        27.930         0.632         0.783         0.300
+regular    0.062 straight interpolation 22         0.404         0.380         0.470        30.049        34.035         0.870         2.590         0.600
+regular    0.062 cubic                  22         0.370         0.457         0.423        31.087        34.310         0.950         1.193         0.650
+regular    0.062 biharmonic             22         0.446         0.382         0.505        29.354        33.385         0.836         2.075         0.650
+regular    0.062 dictionary             22         0.451         0.426         0.493        30.773        34.699         0.927         1.731         0.800
+regular    0.062 SICM network           22         0.472         0.364         0.527        28.567        33.189         0.851         1.843         0.750
+regular    0.062 Gaussian process       22         0.536         0.383         0.562        28.532        32.649         0.816         1.604         0.450
+jittered   0.500 straight interpolation 22         0.965         0.037         0.964         6.536         9.891         0.152         0.050         0.000
+jittered   0.500 cubic                  22         0.968         0.046         0.961         7.035        10.580         0.164         0.082         0.000
+jittered   0.500 biharmonic             22         0.968         0.042         0.963         6.797        10.212         0.158         0.069         0.000
+jittered   0.500 dictionary             22         0.953         0.023         0.964         6.456         9.605         0.169         0.083         0.000
+jittered   0.500 SICM network           22         0.956         0.029         0.963         6.562         9.883         0.157         0.052         0.000
+jittered   0.500 Gaussian process       22         0.966         0.030         0.968         6.101         9.397         0.147         0.036         0.000
+jittered   0.333 straight interpolation 22         0.936         0.055         0.940         9.547        13.997         0.231         0.062         0.050
+jittered   0.333 cubic                  22         0.942         0.077         0.931        10.001        14.905         0.252         0.077         0.050
+jittered   0.333 biharmonic             22         0.941         0.065         0.938         9.744        14.485         0.239         0.070         0.050
+jittered   0.333 dictionary             22         0.914         0.036         0.937         9.714        14.188         0.308         0.084         0.050
+jittered   0.333 SICM network           22         0.926         0.045         0.940         9.669        14.114         0.238         0.066         0.050
+jittered   0.333 Gaussian process       22         0.944         0.055         0.945         8.870        13.194         0.225         0.061         0.050
+jittered   0.250 straight interpolation 22         0.901         0.077         0.911        11.984        17.202         0.308         0.153         0.000
+jittered   0.250 cubic                  22         0.907         0.106         0.899        12.662        17.917         0.339         0.100         0.000
+jittered   0.250 biharmonic             22         0.905         0.090         0.906        12.196        17.439         0.319         0.114         0.000
+jittered   0.250 dictionary             22         0.867         0.055         0.902        13.062        18.132         0.424         0.113         0.000
+jittered   0.250 SICM network           22         0.891         0.069         0.908        12.354        17.388         0.315         0.186         0.000
+jittered   0.250 Gaussian process       22         0.933         0.074         0.929        10.473        15.166         0.271         0.159         0.000
+jittered   0.167 straight interpolation 22         0.828         0.113         0.852        17.108        22.888         0.451         0.207         0.050
+jittered   0.167 cubic                  22         0.831         0.156         0.832        17.645        23.386         0.510         0.275         0.050
+jittered   0.167 biharmonic             22         0.837         0.122         0.852        17.000        22.578         0.455         0.240         0.050
+jittered   0.167 dictionary             22         0.779         0.090         0.834        18.531        24.472         0.572         0.258         0.050
+jittered   0.167 SICM network           22         0.826         0.102         0.855        17.428        23.282         0.450         0.185         0.050
+jittered   0.167 Gaussian process       22         0.921         0.094         0.913        12.718        17.860         0.321         0.083         0.050
+jittered   0.125 straight interpolation 22         0.719         0.171         0.760        22.035        27.499         0.587         0.610         0.050
+jittered   0.125 cubic                  22         0.726         0.222         0.742        22.411        27.570         0.652         0.770         0.050
+jittered   0.125 biharmonic             22         0.735         0.171         0.769        21.265        27.011         0.597         0.870         0.000
+jittered   0.125 dictionary             22         0.656         0.170         0.723        22.506        28.263         0.689         1.000         0.100
+jittered   0.125 SICM network           22         0.717         0.171         0.759        22.514        27.883         0.587         0.688         0.050
+jittered   0.125 Gaussian process       22         0.904         0.110         0.896        14.590        19.484         0.365         0.341         0.000
+jittered   0.100 straight interpolation 22         0.630         0.217         0.685        24.193        29.482         0.700         1.195         0.100
+jittered   0.100 cubic                  22         0.621         0.295         0.650        26.204        30.775         0.807         0.906         0.200
+jittered   0.100 biharmonic             22         0.649         0.214         0.699        24.111        29.254         0.700         0.943         0.150
+jittered   0.100 dictionary             22         0.561         0.262         0.625        24.900        30.472         0.856         1.084         0.300
+jittered   0.100 SICM network           22         0.634         0.217         0.687        25.229        30.059         0.694         1.078         0.150
+jittered   0.100 Gaussian process       22         0.894         0.126         0.883        15.712        20.725         0.401         0.267         0.000
+jittered   0.062 straight interpolation 22         0.400         0.354         0.478        28.778        32.963         0.921         1.327         0.450
+jittered   0.062 cubic                  22         0.329         0.527         0.374        30.998        34.881         1.124         1.169         0.600
+jittered   0.062 biharmonic             22         0.438         0.344         0.512        27.948        32.329         0.875         1.313         0.350
+jittered   0.062 dictionary             22         0.398         0.437         0.452        28.753        33.601         1.273         2.126         0.550
+jittered   0.062 SICM network           22         0.434         0.361         0.502        27.682        32.363         0.876         0.986         0.300
+jittered   0.062 Gaussian process       22         0.835         0.177         0.825        19.579        24.926         0.505         0.478         0.000
+
+## Other scans
+scan       share method                  n         found      invented            f1    err_median       err_rms    spot_error  worst_repeat   repeat_lost
+random     0.250 biharmonic             22         0.824         0.135         0.840        14.483        21.429         0.520         0.265         0.000
+random     0.250 Gaussian process       22         0.924         0.094         0.914        11.638        17.015         0.323         0.083         0.000
+random     0.125 biharmonic             22         0.598         0.234         0.661        21.485        28.491         0.802         0.674         0.100
+random     0.125 Gaussian process       22         0.888         0.143         0.871        16.047        21.411         0.425         0.214         0.050
+random     0.062 biharmonic             22         0.365         0.333         0.461        26.084        31.674         0.929         1.243         0.300
+random     0.062 Gaussian process       22         0.848         0.186         0.826        20.459        25.820         0.533         0.519         0.000
+linehop    0.250 biharmonic             22         0.956         0.065         0.945         7.935        12.262         0.184         0.045         0.050
+linehop    0.250 Gaussian process       22         0.958         0.040         0.959         6.712        10.434         0.156         0.187         0.000
+linehop    0.125 biharmonic             22         0.914         0.119         0.893        12.261        17.418         0.300         0.120         0.050
+linehop    0.125 Gaussian process       22         0.939         0.074         0.932         9.494        14.035         0.229         0.101         0.050
+linehop    0.062 biharmonic             22         0.839         0.167         0.828        17.459        23.041         0.463         0.143         0.050
+linehop    0.062 Gaussian process       22         0.917         0.109         0.901        12.956        17.880         0.316         0.119         0.050
+pixels     0.250 biharmonic             22         0.950         0.076         0.935         8.405        12.985         0.205         0.035         0.050
+pixels     0.250 Gaussian process       22         0.958         0.041         0.958         6.575        10.275         0.160         0.281         0.000
+pixels     0.125 biharmonic             22         0.903         0.124         0.884        12.906        18.377         0.327         0.163         0.000
+pixels     0.125 Gaussian process       22         0.939         0.074         0.931         9.606        14.234         0.234         0.187         0.000
+pixels     0.062 biharmonic             22         0.819         0.184         0.809        17.846        23.894         0.493         0.257         0.000
+pixels     0.062 Gaussian process       22         0.915         0.116         0.896        12.587        17.607         0.320         0.247         0.000
+
+## Pixel scores, all images
+scan       share method                  n          rmse          psnr          ssim          corr
+regular    0.500 straight interpolation 36         0.123        19.299         0.728         0.776
+regular    0.500 cubic                  36         0.132        18.659         0.700         0.757
+regular    0.500 biharmonic             36         0.121        19.437         0.736         0.784
+regular    0.500 dictionary             36         0.138        17.897         0.678         0.710
+regular    0.500 SICM network           36         0.111        20.121         0.770         0.817
+regular    0.500 Gaussian process       36         0.108        20.352         0.777         0.824
+regular    0.333 straight interpolation 36         0.127        19.021         0.609         0.765
+regular    0.333 cubic                  36         0.135        18.458         0.584         0.749
+regular    0.333 biharmonic             36         0.121        19.419         0.635         0.784
+regular    0.333 dictionary             36         0.138        17.960         0.549         0.717
+regular    0.333 SICM network           36         0.113        19.890         0.661         0.809
+regular    0.333 Gaussian process       36         0.111        20.090         0.671         0.815
+regular    0.250 straight interpolation 36         0.130        18.758         0.539         0.755
+regular    0.250 cubic                  36         0.138        18.273         0.521         0.742
+regular    0.250 biharmonic             36         0.121        19.341         0.578         0.782
+regular    0.250 dictionary             36         0.140        17.822         0.466         0.702
+regular    0.250 SICM network           36         0.117        19.570         0.593         0.799
+regular    0.250 Gaussian process       36         0.112        19.949         0.612         0.810
+regular    0.167 straight interpolation 36         0.137        18.201         0.445         0.728
+regular    0.167 cubic                  36         0.146        17.731         0.431         0.717
+regular    0.167 biharmonic             36         0.126        18.956         0.495         0.766
+regular    0.167 dictionary             36         0.139        17.848         0.386         0.705
+regular    0.167 SICM network           36         0.124        19.017         0.496         0.775
+regular    0.167 Gaussian process       36         0.121        19.249         0.512         0.781
+regular    0.125 straight interpolation 36         0.146        17.626         0.378         0.698
+regular    0.125 cubic                  36         0.153        17.225         0.372         0.690
+regular    0.125 biharmonic             36         0.133        18.434         0.430         0.739
+regular    0.125 dictionary             36         0.140        17.821         0.344         0.700
+regular    0.125 SICM network           36         0.132        18.432         0.424         0.745
+regular    0.125 Gaussian process       36         0.129        18.726         0.447         0.747
+regular    0.100 straight interpolation 36         0.153        17.128         0.329         0.668
+regular    0.100 cubic                  36         0.162        16.692         0.323         0.659
+regular    0.100 biharmonic             36         0.141        17.877         0.374         0.707
+regular    0.100 dictionary             36         0.143        17.628         0.309         0.681
+regular    0.100 SICM network           36         0.141        17.808         0.369         0.712
+regular    0.100 Gaussian process       36         0.139        17.911         0.376         0.710
+regular    0.062 straight interpolation 36         0.172        16.091         0.236         0.591
+regular    0.062 cubic                  36         0.184        15.469         0.220         0.573
+regular    0.062 biharmonic             36         0.157        16.892         0.273         0.632
+regular    0.062 dictionary             36         0.202        14.062         0.208         0.585
+regular    0.062 SICM network           36         0.165        16.395         0.273         0.633
+regular    0.062 Gaussian process       36         0.151        17.197         0.296         0.653
+jittered   0.500 straight interpolation 36         0.125        19.170         0.722         0.771
+jittered   0.500 cubic                  36         0.147        17.737         0.661         0.726
+jittered   0.500 biharmonic             36         0.124        19.209         0.729         0.777
+jittered   0.500 dictionary             36         0.109        20.257         0.771         0.821
+jittered   0.500 SICM network           36         0.111        20.059         0.768         0.815
+jittered   0.500 Gaussian process       36         0.109        20.211         0.773         0.820
+jittered   0.333 straight interpolation 36         0.129        18.827         0.600         0.758
+jittered   0.333 cubic                  36         0.153        17.394         0.539         0.714
+jittered   0.333 biharmonic             36         0.124        19.113         0.623         0.774
+jittered   0.333 dictionary             36         0.118        19.440         0.633         0.798
+jittered   0.333 SICM network           36         0.116        19.685         0.652         0.802
+jittered   0.333 Gaussian process       36         0.114        19.776         0.659         0.807
+jittered   0.250 straight interpolation 36         0.134        18.476         0.525         0.742
+jittered   0.250 cubic                  36         0.157        17.126         0.474         0.703
+jittered   0.250 biharmonic             36         0.126        18.939         0.561         0.767
+jittered   0.250 dictionary             36         0.125        18.832         0.537         0.771
+jittered   0.250 SICM network           36         0.120        19.297         0.578         0.788
+jittered   0.250 Gaussian process       36         0.115        19.699         0.602         0.802
+jittered   0.167 straight interpolation 36         0.142        17.848         0.431         0.712
+jittered   0.167 cubic                  36         0.167        16.554         0.394         0.673
+jittered   0.167 biharmonic             36         0.132        18.502         0.478         0.747
+jittered   0.167 dictionary             36         0.135        18.163         0.419         0.728
+jittered   0.167 SICM network           36         0.129        18.655         0.481         0.758
+jittered   0.167 Gaussian process       36         0.116        19.601         0.538         0.795
+jittered   0.125 straight interpolation 36         0.151        17.243         0.363         0.677
+jittered   0.125 cubic                  36         0.182        15.799         0.335         0.632
+jittered   0.125 biharmonic             36         0.142        17.843         0.410         0.710
+jittered   0.125 dictionary             36         0.144        17.457         0.346         0.686
+jittered   0.125 SICM network           36         0.139        17.928         0.407         0.721
+jittered   0.125 Gaussian process       36         0.119        19.413         0.497         0.785
+jittered   0.100 straight interpolation 36         0.159        16.766         0.313         0.644
+jittered   0.100 cubic                  36         0.194        15.165         0.287         0.598
+jittered   0.100 biharmonic             36         0.149        17.364         0.356         0.678
+jittered   0.100 dictionary             36         0.167        15.903         0.291         0.612
+jittered   0.100 SICM network           36         0.149        17.339         0.354         0.687
+jittered   0.100 Gaussian process       36         0.121        19.212         0.467         0.775
+jittered   0.062 straight interpolation 36         0.176        15.901         0.229         0.574
+jittered   0.062 cubic                  36         0.210        14.349         0.203         0.524
+jittered   0.062 biharmonic             36         0.163        16.603         0.267         0.611
+jittered   0.062 dictionary             36         0.251        12.107         0.192         0.441
+jittered   0.062 SICM network           36         0.168        16.181         0.268         0.619
+jittered   0.062 Gaussian process       36         0.130        18.539         0.398         0.743
+
+## Half vacancies planted, other scans
+scan       share method                  n     vac_found     vac_false       vac_auc         vac_n
+random     0.250 biharmonic             22         0.781         0.163         0.845        42.450
+random     0.250 Gaussian process       22         0.618         0.061         0.871        42.850
+random     0.125 biharmonic             22         0.682         0.312         0.703        39.200
+random     0.125 Gaussian process       22         0.428         0.075         0.790        43.200
+random     0.062 biharmonic             22         0.615         0.442         0.599        33.000
+random     0.062 Gaussian process       22         0.255         0.089         0.668        42.650
+linehop    0.250 biharmonic             22         0.813         0.046         0.940        42.900
+linehop    0.250 Gaussian process       22         0.729         0.038         0.934        42.800
+linehop    0.125 biharmonic             22         0.788         0.081         0.911        42.600
+linehop    0.125 Gaussian process       22         0.674         0.047         0.906        42.800
+linehop    0.062 biharmonic             22         0.750         0.145         0.859        42.250
+linehop    0.062 Gaussian process       22         0.559         0.063         0.862        43.000
+pixels     0.250 biharmonic             22         0.818         0.053         0.942        42.600
+pixels     0.250 Gaussian process       22         0.748         0.036         0.938        42.800
+pixels     0.125 biharmonic             22         0.770         0.091         0.904        42.500
+pixels     0.125 Gaussian process       22         0.623         0.045         0.897        42.700
+pixels     0.062 biharmonic             22         0.741         0.159         0.846        42.300
+pixels     0.062 Gaussian process       22         0.534         0.063         0.863        42.850
+
+## Half vacancies planted
+scan       share method                  n     vac_found     vac_false       vac_auc         vac_n
+regular    0.500 straight interpolation 22         0.843         0.041         0.947        42.900
+regular    0.500 cubic                  22         0.837         0.039         0.946        42.950
+regular    0.500 biharmonic             22         0.837         0.039         0.946        42.950
+regular    0.500 dictionary             22         0.858         0.065         0.942        42.800
+regular    0.500 SICM network           22         0.846         0.044         0.947        42.900
+regular    0.500 Gaussian process       22         0.781         0.037         0.943        42.900
+regular    0.333 straight interpolation 22         0.822         0.052         0.936        42.650
+regular    0.333 cubic                  22         0.814         0.049         0.935        42.700
+regular    0.333 biharmonic             22         0.817         0.049         0.935        42.700
+regular    0.333 dictionary             22         0.839         0.087         0.927        42.550
+regular    0.333 SICM network           22         0.835         0.055         0.937        42.550
+regular    0.333 Gaussian process       22         0.781         0.045         0.927        42.850
+regular    0.250 straight interpolation 22         0.833         0.068         0.931        42.700
+regular    0.250 cubic                  22         0.822         0.066         0.929        42.850
+regular    0.250 biharmonic             22         0.823         0.066         0.928        42.850
+regular    0.250 dictionary             22         0.840         0.116         0.912        42.800
+regular    0.250 SICM network           22         0.834         0.072         0.929        42.700
+regular    0.250 Gaussian process       22         0.761         0.056         0.921        43.050
+regular    0.167 straight interpolation 22         0.768         0.128         0.886        42.550
+regular    0.167 cubic                  22         0.758         0.126         0.884        42.350
+regular    0.167 biharmonic             22         0.761         0.126         0.884        42.450
+regular    0.167 dictionary             22         0.786         0.168         0.876        42.050
+regular    0.167 SICM network           22         0.772         0.134         0.883        42.350
+regular    0.167 Gaussian process       22         0.681         0.110         0.870        42.550
+regular    0.125 straight interpolation 22         0.752         0.175         0.852        41.100
+regular    0.125 cubic                  22         0.739         0.165         0.856        40.950
+regular    0.125 biharmonic             22         0.744         0.171         0.853        40.550
+regular    0.125 dictionary             22         0.752         0.214         0.839        40.350
+regular    0.125 SICM network           22         0.742         0.181         0.851        40.600
+regular    0.125 Gaussian process       22         0.594         0.141         0.830        41.350
+regular    0.100 straight interpolation 22         0.708         0.263         0.779        39.800
+regular    0.100 cubic                  22         0.701         0.236         0.787        40.450
+regular    0.100 biharmonic             22         0.707         0.263         0.778        38.800
+regular    0.100 dictionary             22         0.729         0.311         0.775        36.050
+regular    0.100 SICM network           22         0.715         0.287         0.767        38.500
+regular    0.100 Gaussian process       22         0.566         0.222         0.751        39.200
+regular    0.062 straight interpolation 22         0.664         0.386         0.671        35.000
+regular    0.062 cubic                  22         0.680         0.395         0.665        34.100
+regular    0.062 biharmonic             22         0.653         0.392         0.662        33.750
+regular    0.062 dictionary             22         0.619         0.415         0.637        23.650
+regular    0.062 SICM network           22         0.675         0.382         0.686        35.250
+regular    0.062 Gaussian process       22         0.515         0.310         0.648        36.700
+jittered   0.500 straight interpolation 22         0.835         0.043         0.947        42.800
+jittered   0.500 cubic                  22         0.831         0.042         0.945        42.850
+jittered   0.500 biharmonic             22         0.838         0.042         0.946        42.850
+jittered   0.500 dictionary             22         0.845         0.047         0.946        42.700
+jittered   0.500 SICM network           22         0.851         0.046         0.947        42.750
+jittered   0.500 Gaussian process       22         0.796         0.039         0.941        42.900
+jittered   0.333 straight interpolation 22         0.808         0.066         0.930        42.850
+jittered   0.333 cubic                  22         0.795         0.061         0.930        42.800
+jittered   0.333 biharmonic             22         0.796         0.062         0.929        42.850
+jittered   0.333 dictionary             22         0.809         0.078         0.927        42.750
+jittered   0.333 SICM network           22         0.815         0.072         0.929        42.700
+jittered   0.333 Gaussian process       22         0.746         0.052         0.925        42.900
+jittered   0.250 straight interpolation 22         0.800         0.096         0.907        42.650
+jittered   0.250 cubic                  22         0.798         0.088         0.906        42.700
+jittered   0.250 biharmonic             22         0.800         0.091         0.906        42.650
+jittered   0.250 dictionary             22         0.795         0.120         0.900        42.750
+jittered   0.250 SICM network           22         0.808         0.103         0.906        42.650
+jittered   0.250 Gaussian process       22         0.689         0.058         0.902        43.100
+jittered   0.167 straight interpolation 22         0.777         0.159         0.865        42.300
+jittered   0.167 cubic                  22         0.766         0.142         0.870        42.150
+jittered   0.167 biharmonic             22         0.766         0.149         0.870        41.850
+jittered   0.167 dictionary             22         0.774         0.200         0.852        41.800
+jittered   0.167 SICM network           22         0.786         0.167         0.863        41.950
+jittered   0.167 Gaussian process       22         0.579         0.059         0.883        43.000
+jittered   0.125 straight interpolation 22         0.736         0.228         0.800        41.000
+jittered   0.125 cubic                  22         0.709         0.202         0.799        41.050
+jittered   0.125 biharmonic             22         0.701         0.223         0.789        40.800
+jittered   0.125 dictionary             22         0.714         0.280         0.769        39.850
+jittered   0.125 SICM network           22         0.716         0.241         0.787        40.800
+jittered   0.125 Gaussian process       22         0.498         0.063         0.832        42.850
+jittered   0.100 straight interpolation 22         0.682         0.271         0.753        38.450
+jittered   0.100 cubic                  22         0.671         0.248         0.756        39.350
+jittered   0.100 biharmonic             22         0.683         0.271         0.745        37.850
+jittered   0.100 dictionary             22         0.698         0.332         0.712        34.650
+jittered   0.100 SICM network           22         0.700         0.281         0.750        37.750
+jittered   0.100 Gaussian process       22         0.401         0.069         0.780        42.850
+jittered   0.062 straight interpolation 22         0.690         0.397         0.666        34.200
+jittered   0.062 cubic                  22         0.691         0.386         0.665        33.150
+jittered   0.062 biharmonic             22         0.694         0.406         0.657        32.650
+jittered   0.062 dictionary             22         0.649         0.461         0.614        26.100
+jittered   0.062 SICM network           22         0.670         0.385         0.671        35.700
+jittered   0.062 Gaussian process       22         0.322         0.092         0.715        42.650
+full       1.000 as measured            22         0.866         0.031         0.953        43.000
+full       1.000 Gaussian process       22         0.822         0.031         0.948        43.100
+full       0.500 as measured            22         0.856         0.033         0.952        42.900
+full       0.500 Gaussian process       22         0.797         0.032         0.947        42.950
+full       0.333 as measured            22         0.845         0.038         0.951        42.800
+full       0.333 Gaussian process       22         0.763         0.033         0.944        42.850
+full       0.250 as measured            22         0.837         0.041         0.948        42.800
+full       0.250 Gaussian process       22         0.742         0.035         0.941        42.800
+full       0.167 as measured            22         0.832         0.048         0.944        42.700
+full       0.167 Gaussian process       22         0.725         0.038         0.934        42.800
+full       0.125 as measured            22         0.813         0.055         0.938        42.700
+full       0.125 Gaussian process       22         0.698         0.040         0.927        42.800
+full       0.100 as measured            22         0.799         0.062         0.932        42.700
+full       0.100 Gaussian process       22         0.670         0.042         0.919        42.900
+full       0.062 as measured            22         0.782         0.083         0.915        42.850
+full       0.062 Gaussian process       22         0.633         0.050         0.900        42.950
+
+## Isolated atoms, all images
+scan       share method                  n         found      invented            f1    err_median             n
+regular    0.500 straight interpolation  6         0.737         0.277         0.729         7.471        12.333
+regular    0.500 cubic                   6         0.772         0.374         0.682         7.495        12.333
+regular    0.500 biharmonic              6         0.761         0.377         0.676         7.876        12.333
+regular    0.500 dictionary              6         0.189         0.500         0.222         9.531        12.333
+regular    0.500 SICM network            6         0.695         0.248         0.721         6.678        12.333
+regular    0.500 Gaussian process        6         0.428         0.333         0.509         6.982        12.333
+regular    0.333 straight interpolation  6         0.716         0.390         0.635        12.472        12.333
+regular    0.333 cubic                   6         0.761         0.460         0.606        12.175        12.333
+regular    0.333 biharmonic              6         0.754         0.447         0.611        12.095        12.333
+regular    0.333 dictionary              6         0.107         0.833         0.130         5.623        12.333
+regular    0.333 SICM network            6         0.704         0.401         0.624        11.628        12.333
+regular    0.333 Gaussian process        6         0.571         0.221         0.641        13.554        12.333
+regular    0.250 straight interpolation  6         0.671         0.446         0.585        12.335        12.333
+regular    0.250 cubic                   6         0.731         0.488         0.577        12.856        12.333
+regular    0.250 biharmonic              6         0.731         0.466         0.591        12.713        12.333
+regular    0.250 dictionary              6         0.107         0.833         0.130        10.780        12.333
+regular    0.250 SICM network            6         0.680         0.406         0.623        13.186        12.333
+regular    0.250 Gaussian process        6         0.603         0.313         0.611        11.642        12.333
+regular    0.167 straight interpolation  6         0.383         0.555         0.406        17.773        12.333
+regular    0.167 cubic                   6         0.666         0.570         0.494        19.580        12.333
+regular    0.167 biharmonic              6         0.475         0.588         0.439        16.060        12.333
+regular    0.167 dictionary              6         0.131         0.833         0.147        11.640        12.333
+regular    0.167 SICM network            6         0.433         0.529         0.446        15.923        12.333
+regular    0.167 Gaussian process        6         0.271         0.408         0.350        17.215        12.333
+regular    0.125 straight interpolation  6         0.326         0.588         0.356        20.598        12.333
+regular    0.125 cubic                   6         0.393         0.647         0.364        23.570        12.333
+regular    0.125 biharmonic              6         0.364         0.615         0.371        20.488        12.333
+regular    0.125 dictionary              6         0.107         0.833         0.130        10.960        12.333
+regular    0.125 SICM network            6         0.326         0.586         0.359        19.223        12.333
+regular    0.125 Gaussian process        6         0.243         0.417         0.315        16.118        12.333
+regular    0.100 straight interpolation  6         0.465         0.503         0.427        24.634        12.333
+regular    0.100 cubic                   6         0.490         0.620         0.378        28.132        12.333
+regular    0.100 biharmonic              6         0.472         0.564         0.402        23.792        12.333
+regular    0.100 dictionary              6         0.107         0.833         0.130        12.250        12.333
+regular    0.100 SICM network            6         0.465         0.497         0.430        22.296        12.333
+regular    0.100 Gaussian process        6         0.402         0.237         0.477        21.963        12.333
+regular    0.062 straight interpolation  6         0.217         0.629         0.257        32.235        12.333
+regular    0.062 cubic                   6         0.246         0.680         0.265        27.855        12.333
+regular    0.062 biharmonic              6         0.235         0.617         0.269        31.078        12.333
+regular    0.062 dictionary              6         0.132         0.667         0.164        21.075        12.333
+regular    0.062 SICM network            6         0.218         0.594         0.251        30.293        12.333
+regular    0.062 Gaussian process        6         0.180         0.617         0.217        21.153        12.333
+jittered   0.500 straight interpolation  6         0.727         0.352         0.671         8.318        12.333
+jittered   0.500 cubic                   6         0.744         0.429         0.637         7.995        12.333
+jittered   0.500 biharmonic              6         0.744         0.415         0.646         8.216        12.333
+jittered   0.500 dictionary              6         0.365         0.346         0.446         7.284        12.333
+jittered   0.500 SICM network            6         0.733         0.317         0.692         9.986        12.333
+jittered   0.500 Gaussian process        6         0.413         0.360         0.487         6.630        12.333
+jittered   0.333 straight interpolation  6         0.510         0.440         0.531        10.521        12.333
+jittered   0.333 cubic                   6         0.593         0.541         0.513        10.491        12.333
+jittered   0.333 biharmonic              6         0.580         0.517         0.525        10.280        12.333
+jittered   0.333 dictionary              6         0.240         0.333         0.313        14.400        12.333
+jittered   0.333 SICM network            6         0.505         0.426         0.534         9.705        12.333
+jittered   0.333 Gaussian process        6         0.345         0.392         0.421        10.016        12.333
+jittered   0.250 straight interpolation  6         0.651         0.448         0.583        12.059        12.333
+jittered   0.250 cubic                   6         0.714         0.618         0.454        11.144        12.333
+jittered   0.250 biharmonic              6         0.694         0.554         0.517        10.995        12.333
+jittered   0.250 dictionary              6         0.206         0.367         0.276         9.797        12.333
+jittered   0.250 SICM network            6         0.635         0.451         0.574        11.043        12.333
+jittered   0.250 Gaussian process        6         0.346         0.433         0.416        11.269        12.333
+jittered   0.167 straight interpolation  6         0.422         0.542         0.436        20.415        12.333
+jittered   0.167 cubic                   6         0.485         0.682         0.371        21.613        12.333
+jittered   0.167 biharmonic              6         0.471         0.627         0.413        20.695        12.333
+jittered   0.167 dictionary              6         0.139         0.667         0.175        13.810        12.333
+jittered   0.167 SICM network            6         0.405         0.538         0.426        18.363        12.333
+jittered   0.167 Gaussian process        6         0.285         0.442         0.368        18.305        12.333
+jittered   0.125 straight interpolation  6         0.509         0.527         0.456        19.060        12.333
+jittered   0.125 cubic                   6         0.567         0.755         0.300        20.660        12.333
+jittered   0.125 biharmonic              6         0.521         0.665         0.356        17.420        12.333
+jittered   0.125 dictionary              6         0.144         0.667         0.171        25.640        12.333
+jittered   0.125 SICM network            6         0.472         0.523         0.416        19.876        12.333
+jittered   0.125 Gaussian process        6         0.383         0.448         0.423        16.204        12.333
+jittered   0.100 straight interpolation  6         0.263         0.660         0.286        19.607        12.333
+jittered   0.100 cubic                   6         0.325         0.832         0.216        25.430        12.333
+jittered   0.100 biharmonic              6         0.318         0.699         0.307        21.295        12.333
+jittered   0.100 dictionary              6         0.138         0.667         0.159         8.288        12.333
+jittered   0.100 SICM network            6         0.276         0.588         0.307        24.413        12.333
+jittered   0.100 Gaussian process        6         0.206         0.472         0.270        18.860        12.333
+jittered   0.062 straight interpolation  6         0.242         0.534         0.307        28.330        12.333
+jittered   0.062 cubic                   6         0.234         0.733         0.248        28.848        12.333
+jittered   0.062 biharmonic              6         0.254         0.527         0.311        27.023        12.333
+jittered   0.062 dictionary              6         0.100         0.721         0.133        27.373        12.333
+jittered   0.062 SICM network            6         0.214         0.572         0.270        25.592        12.333
+jittered   0.062 Gaussian process        6         0.130         0.500         0.200        34.640        12.333
+linehop    0.250 biharmonic              6         0.734         0.427         0.614         7.502        12.333
+linehop    0.250 Gaussian process        6         0.294         0.350         0.362         5.791        12.333
+linehop    0.125 biharmonic              6         0.687         0.598         0.468        15.432        12.333
+linehop    0.125 Gaussian process        6         0.238         0.367         0.291        12.230        12.333
+linehop    0.062 biharmonic              6         0.622         0.688         0.370        21.904        12.333
+linehop    0.062 Gaussian process        6         0.160         0.389         0.224        18.862        12.333
+full       1.000 as measured             6         0.833         0.167         0.833         0.000        12.333
+full       1.000 Gaussian process        6         0.453         0.344         0.525         1.506        12.333
+full       0.500 as measured             6         0.790         0.230         0.780         4.102        12.333
+full       0.500 Gaussian process        6         0.355         0.347         0.430         4.047        12.333
+full       0.333 as measured             6         0.764         0.269         0.745         5.626        12.333
+full       0.333 Gaussian process        6         0.339         0.361         0.412         5.447        12.333
+full       0.250 as measured             6         0.764         0.292         0.734         6.839        12.333
+full       0.250 Gaussian process        6         0.328         0.348         0.399         7.013        12.333
+full       0.167 as measured             6         0.753         0.448         0.605         8.747        12.333
+full       0.167 Gaussian process        6         0.278         0.354         0.352         8.557        12.333
+full       0.125 as measured             6         0.743         0.504         0.558        10.215        12.333
+full       0.125 Gaussian process        6         0.259         0.354         0.329         9.739        12.333
+full       0.100 as measured             6         0.744         0.543         0.521        11.509        12.333
+full       0.100 Gaussian process        6         0.231         0.357         0.301        10.623        12.333
+full       0.062 as measured             6         0.728         0.639         0.427        14.632        12.333
+full       0.062 Gaussian process        6         0.203         0.333         0.260        15.320        12.333
+
+## Isolated atoms, repeatable images only
+scan       share method                  n         found      invented            f1    err_median             n
+regular    0.500 straight interpolation  3         0.875         0.144         0.864         8.123        16.000
+regular    0.500 cubic                   3         0.917         0.159         0.876         8.304        16.000
+regular    0.500 biharmonic              3         0.896         0.165         0.862         8.891        16.000
+regular    0.500 dictionary              3         0.351         0.333         0.395         9.445        16.000
+regular    0.500 SICM network            3         0.817         0.103         0.852         7.035        16.000
+regular    0.500 Gaussian process        3         0.683         0.000         0.789         7.142        16.000
+regular    0.333 straight interpolation  3         0.819         0.150         0.834        13.223        16.000
+regular    0.333 cubic                   3         0.882         0.228         0.819        12.737        16.000
+regular    0.333 biharmonic              3         0.882         0.207         0.832        12.656        16.000
+regular    0.333 dictionary              3         0.214         0.667         0.261         5.623        16.000
+regular    0.333 SICM network            3         0.822         0.176         0.822        12.144        16.000
+regular    0.333 Gaussian process        3         0.623         0.086         0.715        14.320        16.000
+regular    0.250 straight interpolation  3         0.782         0.230         0.776        13.113        16.000
+regular    0.250 cubic                   3         0.861         0.275         0.782        13.313        16.000
+regular    0.250 biharmonic              3         0.861         0.238         0.806        13.407        16.000
+regular    0.250 dictionary              3         0.214         0.667         0.261        10.780        16.000
+regular    0.250 SICM network            3         0.801         0.225         0.787        13.737        16.000
+regular    0.250 Gaussian process        3         0.685         0.067         0.777        12.680        16.000
+regular    0.167 straight interpolation  3         0.606         0.276         0.649        15.900        16.000
+regular    0.167 cubic                   3         0.785         0.348         0.707        15.097        16.000
+regular    0.167 biharmonic              3         0.764         0.322         0.715        15.110        16.000
+regular    0.167 dictionary              3         0.262         0.667         0.293        11.640        16.000
+regular    0.167 SICM network            3         0.667         0.249         0.695        15.077        16.000
+regular    0.167 Gaussian process        3         0.462         0.067         0.580        16.367        16.000
+regular    0.125 straight interpolation  3         0.546         0.367         0.575        19.507        16.000
+regular    0.125 cubic                   3         0.666         0.414         0.608        23.023        16.000
+regular    0.125 biharmonic              3         0.622         0.351         0.628        19.310        16.000
+regular    0.125 dictionary              3         0.214         0.667         0.261        10.960        16.000
+regular    0.125 SICM network            3         0.546         0.349         0.585        18.120        16.000
+regular    0.125 Gaussian process        3         0.420         0.111         0.523        11.278        16.000
+regular    0.100 straight interpolation  3         0.503         0.351         0.554        25.520        16.000
+regular    0.100 cubic                   3         0.527         0.482         0.515        26.857        16.000
+regular    0.100 biharmonic              3         0.503         0.402         0.534        23.647        16.000
+regular    0.100 dictionary              3         0.214         0.667         0.261        12.250        16.000
+regular    0.100 SICM network            3         0.503         0.300         0.568        24.483        16.000
+regular    0.100 Gaussian process        3         0.378         0.067         0.483        25.860        16.000
+regular    0.062 straight interpolation  3         0.367         0.466         0.414        34.297        16.000
+regular    0.062 cubic                   3         0.411         0.542         0.420        28.143        16.000
+regular    0.062 biharmonic              3         0.391         0.485         0.416        33.763        16.000
+regular    0.062 dictionary              3         0.238         0.667         0.278        25.210        16.000
+regular    0.062 SICM network            3         0.370         0.467         0.394        34.323        16.000
+regular    0.062 Gaussian process        3         0.307         0.500         0.345        21.345        16.000
+jittered   0.500 straight interpolation  3         0.840         0.121         0.856         8.226        16.000
+jittered   0.500 cubic                   3         0.861         0.229         0.812         8.343        16.000
+jittered   0.500 biharmonic              3         0.861         0.206         0.825         8.437        16.000
+jittered   0.500 dictionary              3         0.569         0.000         0.682         6.688        16.000
+jittered   0.500 SICM network            3         0.840         0.072         0.880         7.861        16.000
+jittered   0.500 Gaussian process        3         0.625         0.033         0.729         6.207        16.000
+jittered   0.333 straight interpolation  3         0.780         0.119         0.822        10.061        16.000
+jittered   0.333 cubic                   3         0.880         0.284         0.782        10.441        16.000
+jittered   0.333 biharmonic              3         0.880         0.235         0.816        10.216        16.000
+jittered   0.333 dictionary              3         0.427         0.000         0.533        13.977        16.000
+jittered   0.333 SICM network            3         0.782         0.079         0.842         9.517        16.000
+jittered   0.333 Gaussian process        3         0.543         0.000         0.666         9.745        16.000
+jittered   0.250 straight interpolation  3         0.782         0.265         0.750        11.584        16.000
+jittered   0.250 cubic                   3         0.842         0.438         0.648        10.866        16.000
+jittered   0.250 biharmonic              3         0.842         0.369         0.706        10.967        16.000
+jittered   0.250 dictionary              3         0.359         0.000         0.463        10.658        16.000
+jittered   0.250 SICM network            3         0.763         0.248         0.748        10.780        16.000
+jittered   0.250 Gaussian process        3         0.546         0.111         0.648        10.475        16.000
+jittered   0.167 straight interpolation  3         0.685         0.244         0.712        21.587        16.000
+jittered   0.167 cubic                   3         0.742         0.509         0.565        21.617        16.000
+jittered   0.167 biharmonic              3         0.742         0.405         0.654        22.167        16.000
+jittered   0.167 dictionary              3         0.238         0.667         0.278        11.310        16.000
+jittered   0.167 SICM network            3         0.664         0.251         0.693        18.717        16.000
+jittered   0.167 Gaussian process        3         0.477         0.143         0.598        19.963        16.000
+jittered   0.125 straight interpolation  3         0.551         0.361         0.587        21.947        16.000
+jittered   0.125 cubic                   3         0.667         0.584         0.499        20.937        16.000
+jittered   0.125 biharmonic              3         0.588         0.470         0.554        19.393        16.000
+jittered   0.125 dictionary              3         0.262         0.667         0.293        20.850        16.000
+jittered   0.125 SICM network            3         0.491         0.343         0.544        23.420        16.000
+jittered   0.125 Gaussian process        3         0.365         0.467         0.408        23.500        16.000
+jittered   0.100 straight interpolation  3         0.445         0.473         0.467        18.773        16.000
+jittered   0.100 cubic                   3         0.503         0.721         0.351        27.267        16.000
+jittered   0.100 biharmonic              3         0.503         0.527         0.484        22.047        16.000
+jittered   0.100 dictionary              3         0.262         0.667         0.293        13.030        16.000
+jittered   0.100 SICM network            3         0.445         0.366         0.478        22.130        16.000
+jittered   0.100 Gaussian process        3         0.359         0.111         0.459        16.057        16.000
+jittered   0.062 straight interpolation  3         0.377         0.364         0.456        29.080        16.000
+jittered   0.062 cubic                   3         0.401         0.563         0.417        26.433        16.000
+jittered   0.062 biharmonic              3         0.401         0.320         0.469        26.907        16.000
+jittered   0.062 dictionary              3         0.134         0.775         0.155        28.815        16.000
+jittered   0.062 SICM network            3         0.335         0.435         0.398        23.560        16.000
+jittered   0.062 Gaussian process        3         0.179         0.333         0.270        35.810        16.000
+linehop    0.250 biharmonic              3         0.882         0.172         0.852         7.529        16.000
+linehop    0.250 Gaussian process        3         0.468         0.000         0.552         5.834        16.000
+linehop    0.125 biharmonic              3         0.801         0.373         0.699        10.640        16.000
+linehop    0.125 Gaussian process        3         0.370         0.000         0.430        12.117        16.000
+linehop    0.062 biharmonic              3         0.725         0.533         0.554        19.570        16.000
+linehop    0.062 Gaussian process        3         0.293         0.111         0.398        21.719        16.000
+full       1.000 as measured             3         1.000         0.000         1.000         0.000        16.000
+full       1.000 Gaussian process        3         0.720         0.000         0.816         1.422        16.000
+full       0.500 as measured             3         0.940         0.077         0.931         4.134        16.000
+full       0.500 Gaussian process        3         0.562         0.000         0.661         4.065        16.000
+full       0.333 as measured             3         0.900         0.125         0.886         5.788        16.000
+full       0.333 Gaussian process        3         0.544         0.000         0.644         5.204        16.000
+full       0.250 as measured             3         0.900         0.169         0.862         7.002        16.000
+full       0.250 Gaussian process        3         0.523         0.000         0.613         6.689        16.000
+full       0.167 as measured             3         0.880         0.200         0.836         8.921        16.000
+full       0.167 Gaussian process        3         0.462         0.000         0.562         8.049        16.000
+full       0.125 as measured             3         0.859         0.265         0.788        10.644        16.000
+full       0.125 Gaussian process        3         0.425         0.000         0.516         9.086        16.000
+full       0.100 as measured             3         0.861         0.301         0.761        12.002        16.000
+full       0.100 Gaussian process        3         0.383         0.000         0.477         9.767        16.000
+full       0.062 as measured             3         0.843         0.431         0.644        15.343        16.000
+full       0.062 Gaussian process        3         0.367         0.000         0.448        15.227        16.000
+
+## Particles: outline
+scan       share method                  n   area_change          dice
+regular    0.500 straight interpolation  7         0.098         0.997
+regular    0.500 Gaussian process        7         0.114         0.997
+regular    0.333 straight interpolation  7         0.195         0.996
+regular    0.333 Gaussian process        7         0.236         0.996
+regular    0.250 straight interpolation  7         0.046         0.995
+regular    0.250 Gaussian process        7         0.020         0.995
+regular    0.167 straight interpolation  7         0.026         0.994
+regular    0.167 Gaussian process        7        -0.163         0.994
+regular    0.125 straight interpolation  7        -0.048         0.992
+regular    0.125 Gaussian process        7        -0.578         0.992
+regular    0.100 straight interpolation  7        -0.071         0.989
+regular    0.100 Gaussian process        7        -0.800         0.989
+regular    0.062 straight interpolation  7        -0.372         0.988
+regular    0.062 Gaussian process        7        -1.501         0.986
+
+## Equal dose: every line, share of the dwell time
+scan       share method                  n         found      invented            f1    err_median       err_rms    spot_error  worst_repeat   repeat_lost
+full       1.000 as measured            22         1.000         0.000         1.000         0.000         0.000         0.000         0.000         0.000
+full       1.000 blur                   22         0.905         0.003         0.946         5.757         8.233         0.357         0.150         0.000
+full       1.000 dictionary             22         0.979         0.002         0.988         1.588         2.955         0.046         0.021         0.000
+full       1.000 Gaussian process       22         0.988         0.004         0.992         1.231         2.417         0.023         0.011         0.000
+full       0.500 as measured            22         0.980         0.027         0.976         4.058         6.851         0.095         0.023         0.050
+full       0.500 blur                   22         0.903         0.007         0.943         6.622         9.930         0.362         0.157         0.000
+full       0.500 dictionary             22         0.968         0.014         0.977         4.086         6.824         0.098         0.030         0.050
+full       0.500 Gaussian process       22         0.974         0.018         0.978         3.845         6.494         0.090         0.218         0.000
+full       0.333 as measured            22         0.972         0.044         0.963         5.710         9.243         0.134         0.230         0.000
+full       0.333 blur                   22         0.895         0.015         0.936         7.393        10.965         0.367         0.077         0.050
+full       0.333 dictionary             22         0.960         0.023         0.968         5.400         8.918         0.129         0.043         0.050
+full       0.333 Gaussian process       22         0.966         0.029         0.968         5.083         8.451         0.122         0.210         0.000
+full       0.250 as measured            22         0.966         0.058         0.953         6.924        11.000         0.164         0.278         0.000
+full       0.250 blur                   22         0.894         0.020         0.932         8.085        12.016         0.371         0.081         0.050
+full       0.250 dictionary             22         0.953         0.032         0.961         6.509        10.160         0.154         0.051         0.050
+full       0.250 Gaussian process       22         0.960         0.037         0.961         5.996         9.757         0.145         0.148         0.000
+full       0.167 as measured            22         0.955         0.084         0.933         8.757        13.290         0.211         0.266         0.000
+full       0.167 blur                   22         0.886         0.031         0.923         9.280        13.619         0.380         0.089         0.050
+full       0.167 dictionary             22         0.942         0.047         0.947         7.999        12.305         0.192         0.248         0.000
+full       0.167 Gaussian process       22         0.951         0.052         0.949         7.375        11.452         0.180         0.056         0.050
+full       0.125 as measured            22         0.945         0.108         0.915        10.152        14.993         0.250         0.059         0.050
+full       0.125 blur                   22         0.881         0.045         0.913        10.308        14.914         0.389         0.231         0.000
+full       0.125 dictionary             22         0.929         0.057         0.936         9.263        13.712         0.222         0.070         0.050
+full       0.125 Gaussian process       22         0.944         0.066         0.938         8.388        12.681         0.206         0.064         0.050
+full       0.100 as measured            22         0.936         0.127         0.899        11.329        16.345         0.284         0.067         0.050
+full       0.100 blur                   22         0.873         0.057         0.903        11.166        15.895         0.397         0.219         0.000
+full       0.100 dictionary             22         0.917         0.067         0.925        10.175        14.906         0.247         0.081         0.050
+full       0.100 Gaussian process       22         0.939         0.077         0.930         9.274        13.649         0.228         0.072         0.050
+full       0.062 as measured            22         0.918         0.168         0.867        14.281        19.487         0.366         0.086         0.050
+full       0.062 blur                   22         0.858         0.082         0.882        13.532        18.616         0.421         0.128         0.000
+full       0.062 dictionary             22         0.894         0.094         0.899        12.568        17.780         0.307         0.100         0.050
+full       0.062 Gaussian process       22         0.925         0.102         0.909        11.207        15.932         0.278         0.090         0.050
+
+## Truth from other electrons (half dose each)
+scan       share method                  n         found      invented            f1    err_median       err_rms    spot_error  worst_repeat   repeat_lost
+regular    0.500 straight interpolation 22         0.933         0.080         0.926        10.939        15.714         0.252         0.085         0.000
+regular    0.500 Gaussian process       22         0.935         0.059         0.938         9.927        14.500         0.233         0.101         0.000
+jittered   0.500 straight interpolation 22         0.928         0.082         0.922        11.414        16.009         0.258         0.111         0.000
+jittered   0.500 Gaussian process       22         0.932         0.062         0.935        10.344        14.873         0.238         0.033         0.050
+full       0.500 as measured            22         0.947         0.062         0.943         9.133        14.039         0.210         0.035         0.050
+full       0.500 Gaussian process       22         0.945         0.045         0.950         8.287        12.868         0.196         0.036         0.050
+regular    0.250 straight interpolation 22         0.898         0.114         0.891        14.773        19.774         0.346         0.091         0.050
+regular    0.250 Gaussian process       22         0.914         0.087         0.913        13.112        17.841         0.313         0.078         0.050
+jittered   0.250 straight interpolation 22         0.868         0.124         0.870        16.073        21.463         0.388         0.159         0.000
+jittered   0.250 Gaussian process       22         0.908         0.101         0.903        13.785        18.589         0.331         0.091         0.000
+full       0.250 as measured            22         0.937         0.089         0.923        10.526        15.764         0.249         0.050         0.050
+full       0.250 Gaussian process       22         0.936         0.059         0.938         9.443        14.231         0.223         0.054         0.050
+regular    0.125 straight interpolation 22         0.748         0.186         0.767        23.935        28.395         0.570         1.370         0.150
+regular    0.125 Gaussian process       22         0.776         0.185         0.786        20.480        25.473         0.528         0.787         0.250
+jittered   0.125 straight interpolation 22         0.691         0.221         0.722        24.813        29.799         0.638         0.501         0.100
+jittered   0.125 Gaussian process       22         0.884         0.140         0.869        16.885        21.945         0.412         0.136         0.050
+full       0.125 as measured            22         0.921         0.131         0.891        12.983        18.311         0.312         0.070         0.050
+full       0.125 Gaussian process       22         0.923         0.082         0.920        10.941        15.876         0.262         0.071         0.050
+
+## Does the Gaussian process know where it is wrong?
+scan       share method                  n         wrong    wrong_sure  wrong_unsure     doubt_auc        sd_auc  distance_auc  expected_err    actual_err      inside90
+regular    0.500 Gaussian process       22         0.043         0.006         0.080         0.903         0.519         0.457         7.407         9.106         0.851
+regular    0.333 Gaussian process       22         0.075         0.015         0.134         0.882         0.528         0.521         8.127        11.730         0.829
+regular    0.250 Gaussian process       22         0.103         0.029         0.176         0.864         0.517         0.499         9.690        14.095         0.841
+regular    0.167 Gaussian process       22         0.211         0.115         0.305         0.768         0.521         0.521        15.321        19.671         0.851
+regular    0.125 Gaussian process       22         0.319         0.233         0.406         0.698         0.547         0.573        21.100        23.129         0.876
+regular    0.100 Gaussian process       22         0.472         0.365         0.579         0.689         0.585         0.609        24.313        27.656         0.870
+regular    0.062 Gaussian process       22         0.649         0.560         0.738         0.676         0.623         0.637        30.316        31.239         0.903
+jittered   0.500 Gaussian process       22         0.046         0.006         0.085         0.906         0.520         0.538         7.683         9.367         0.847
+jittered   0.333 Gaussian process       22         0.095         0.023         0.167         0.872         0.558         0.565         9.191        13.129         0.827
+jittered   0.250 Gaussian process       22         0.130         0.047         0.214         0.822         0.573         0.575        11.242        15.143         0.843
+jittered   0.167 Gaussian process       22         0.176         0.081         0.271         0.790         0.540         0.552        15.169        17.722         0.873
+jittered   0.125 Gaussian process       22         0.213         0.115         0.311         0.764         0.556         0.576        18.940        19.146         0.898
+jittered   0.100 Gaussian process       22         0.244         0.138         0.350         0.752         0.553         0.561        22.008        20.342         0.916
+jittered   0.062 Gaussian process       22         0.358         0.253         0.463         0.706         0.545         0.553        28.820        23.785         0.940
+
+## Hidden half vacancies: does one of 16 possible images of the Gaussian process still show them?
+scan       share method                  n     vac_found     vac_false      hidden_n  hidden_possible  intact_possible       vac_auc  vac_auc_draws
+jittered   0.250 Gaussian process       20         0.689         0.058        16.050         0.740         0.221         0.902         0.900
+jittered   0.125 Gaussian process       20         0.498         0.063        24.750         0.848         0.502         0.832         0.831
+jittered   0.062 Gaussian process       20         0.322         0.092        31.000         0.967         0.794         0.715         0.699
+linehop    0.250 Gaussian process       20         0.729         0.038        13.800         0.743         0.148         0.934         0.928
+linehop    0.125 Gaussian process       20         0.674         0.047        16.000         0.774         0.243         0.906         0.900
+linehop    0.062 Gaussian process       20         0.559         0.063        21.500         0.828         0.394         0.862         0.867
+
+## Differences on the same images, with 95 % interval over specimen sessions
+regular    0.500 GP - straight interpolation F1 +0.002 [+0.001, +0.004]   error pm -0.34 [-0.45, -0.22]
+regular    0.500 GP - biharmonic             F1 +0.003 [+0.001, +0.005]   error pm -0.36 [-0.47, -0.24]
+regular    0.500 GP - dictionary             F1 +0.023 [+0.014, +0.036]   error pm -3.14 [-4.05, -2.25]
+regular    0.333 GP - straight interpolation F1 +0.004 [+0.002, +0.006]   error pm -0.62 [-0.77, -0.46]
+regular    0.333 GP - biharmonic             F1 +0.005 [+0.002, +0.008]   error pm -0.69 [-0.85, -0.53]
+regular    0.333 GP - dictionary             F1 +0.028 [+0.017, +0.041]   error pm -2.23 [-2.70, -1.81]
+regular    0.250 GP - straight interpolation F1 +0.009 [+0.004, +0.014]   error pm -0.93 [-1.42, -0.46]
+regular    0.250 GP - biharmonic             F1 +0.009 [+0.003, +0.014]   error pm -0.95 [-1.34, -0.56]
+regular    0.250 GP - dictionary             F1 +0.042 [+0.027, +0.058]   error pm -5.11 [-6.09, -4.07]
+regular    0.167 GP - straight interpolation F1 +0.015 [+0.005, +0.031]   error pm -1.24 [-1.85, -0.62]
+regular    0.167 GP - biharmonic             F1 +0.013 [+0.005, +0.025]   error pm -0.97 [-1.44, -0.50]
+regular    0.167 GP - dictionary             F1 +0.047 [+0.028, +0.069]   error pm -4.10 [-5.53, -2.53]
+regular    0.125 GP - straight interpolation F1 +0.006 [-0.018, +0.030]   error pm -2.35 [-4.23, -0.34]
+regular    0.125 GP - biharmonic             F1 +0.003 [-0.017, +0.024]   error pm -1.46 [-2.73, -0.09]
+regular    0.125 GP - dictionary             F1 +0.023 [-0.019, +0.066]   error pm -4.21 [-6.37, -1.98]
+regular    0.100 GP - straight interpolation F1 -0.008 [-0.078, +0.057]   error pm -1.70 [-4.27, +0.90]
+regular    0.100 GP - biharmonic             F1 -0.023 [-0.098, +0.052]   error pm -1.39 [-3.91, +1.15]
+regular    0.100 GP - dictionary             F1 +0.015 [-0.056, +0.087]   error pm -2.41 [-5.13, +0.19]
+regular    0.062 GP - straight interpolation F1 +0.092 [+0.031, +0.158]   error pm -1.52 [-2.78, -0.23]
+regular    0.062 GP - biharmonic             F1 +0.057 [+0.001, +0.120]   error pm -0.82 [-2.25, +0.65]
+regular    0.062 GP - dictionary             F1 +0.068 [+0.017, +0.121]   error pm -2.24 [-3.74, -0.58]
+jittered   0.500 GP - straight interpolation F1 +0.004 [+0.000, +0.008]   error pm -0.43 [-0.57, -0.31]
+jittered   0.500 GP - biharmonic             F1 +0.005 [+0.001, +0.010]   error pm -0.70 [-0.94, -0.47]
+jittered   0.500 GP - dictionary             F1 +0.003 [+0.001, +0.007]   error pm -0.36 [-0.56, -0.18]
+jittered   0.333 GP - straight interpolation F1 +0.005 [-0.001, +0.011]   error pm -0.68 [-1.05, -0.34]
+jittered   0.333 GP - biharmonic             F1 +0.007 [+0.003, +0.011]   error pm -0.87 [-1.13, -0.57]
+jittered   0.333 GP - dictionary             F1 +0.008 [+0.001, +0.015]   error pm -0.84 [-1.09, -0.66]
+jittered   0.250 GP - straight interpolation F1 +0.018 [+0.001, +0.039]   error pm -1.51 [-2.49, -0.64]
+jittered   0.250 GP - biharmonic             F1 +0.023 [+0.010, +0.039]   error pm -1.72 [-2.48, -1.01]
+jittered   0.250 GP - dictionary             F1 +0.027 [+0.011, +0.043]   error pm -2.59 [-3.09, -2.07]
+jittered   0.167 GP - straight interpolation F1 +0.061 [+0.022, +0.108]   error pm -4.39 [-6.16, -2.80]
+jittered   0.167 GP - biharmonic             F1 +0.061 [+0.026, +0.103]   error pm -4.28 [-6.22, -2.66]
+jittered   0.167 GP - dictionary             F1 +0.079 [+0.045, +0.118]   error pm -5.81 [-6.83, -4.64]
+jittered   0.125 GP - straight interpolation F1 +0.135 [+0.086, +0.194]   error pm -7.45 [-9.03, -5.83]
+jittered   0.125 GP - biharmonic             F1 +0.127 [+0.071, +0.190]   error pm -6.68 [-8.93, -4.65]
+jittered   0.125 GP - dictionary             F1 +0.173 [+0.126, +0.219]   error pm -7.92 [-9.12, -6.41]
+jittered   0.100 GP - straight interpolation F1 +0.198 [+0.143, +0.255]   error pm -8.48 [-10.17, -6.39]
+jittered   0.100 GP - biharmonic             F1 +0.184 [+0.123, +0.249]   error pm -8.40 [-10.55, -6.16]
+jittered   0.100 GP - dictionary             F1 +0.258 [+0.203, +0.308]   error pm -9.19 [-10.36, -7.83]
+jittered   0.062 GP - straight interpolation F1 +0.346 [+0.263, +0.409]   error pm -9.20 [-10.96, -7.23]
+jittered   0.062 GP - biharmonic             F1 +0.313 [+0.236, +0.370]   error pm -8.37 [-10.15, -6.37]
+jittered   0.062 GP - dictionary             F1 +0.372 [+0.302, +0.425]   error pm -9.17 [-11.03, -6.90]
+equal dose  0.500: lines straight interpolation - all lines as measured: F1 -0.008 [-0.015, -0.000]   error pm +2.15 [+1.62, +2.67]
+equal dose  0.500: lines Gaussian process - all lines Gaussian process: F1 -0.007 [-0.014, -0.001]   error pm +2.03 [+1.58, +2.49]
+equal dose  0.333: lines straight interpolation - all lines as measured: F1 -0.011 [-0.022, -0.001]   error pm +2.88 [+2.19, +3.58]
+equal dose  0.333: lines Gaussian process - all lines Gaussian process: F1 -0.013 [-0.022, -0.004]   error pm +2.89 [+2.37, +3.41]
+equal dose  0.250: lines straight interpolation - all lines as measured: F1 -0.018 [-0.035, -0.002]   error pm +3.84 [+2.67, +5.13]
+equal dose  0.250: lines Gaussian process - all lines Gaussian process: F1 -0.017 [-0.031, -0.006]   error pm +3.84 [+3.06, +4.62]
+equal dose  0.167: lines straight interpolation - all lines as measured: F1 -0.055 [-0.114, -0.005]   error pm +7.42 [+4.77, +10.51]
+equal dose  0.167: lines Gaussian process - all lines Gaussian process: F1 -0.056 [-0.106, -0.014]   error pm +7.57 [+4.94, +10.60]
+equal dose  0.125: lines straight interpolation - all lines as measured: F1 -0.108 [-0.201, -0.027]   error pm +10.39 [+7.74, +13.19]
+equal dose  0.125: lines Gaussian process - all lines Gaussian process: F1 -0.125 [-0.234, -0.033]   error pm +9.81 [+6.44, +13.52]
+equal dose  0.100: lines straight interpolation - all lines as measured: F1 -0.182 [-0.268, -0.105]   error pm +13.62 [+10.88, +16.41]
+equal dose  0.100: lines Gaussian process - all lines Gaussian process: F1 -0.221 [-0.307, -0.134]   error pm +13.97 [+10.89, +17.10]
+equal dose  0.062: lines straight interpolation - all lines as measured: F1 -0.398 [-0.478, -0.306]   error pm +15.77 [+13.12, +18.72]
+equal dose  0.062: lines Gaussian process - all lines Gaussian process: F1 -0.348 [-0.413, -0.280]   error pm +17.33 [+14.96, +19.59]
+
+## Our scan and fill (Gaussian process) against the others; + = ours higher. vac = half vacancies, atoms = isolated atoms
+ 0.500 jittered GP - regular  straight interpolation F1 -0.001 [-0.004, +0.002]  error pm -0.1 [-0.4, +0.2]  vac found -0.04 [-0.07, -0.02] false -0.003 [-0.005, -0.000] AUC -0.005 [-0.011, -0.001]  atoms F1 -0.24
+ 0.500 jittered GP - regular  biharmonic             F1 -0.000 [-0.003, +0.002]  error pm -0.1 [-0.4, +0.1]  vac found -0.04 [-0.06, -0.02] false -0.002 [-0.004, +0.001] AUC -0.004 [-0.010, +0.001]  atoms F1 -0.19
+ 0.500 jittered GP - full     as measured            F1 -0.009 [-0.016, -0.001]  error pm +2.0 [+1.5, +2.6]  vac found -0.06 [-0.08, -0.03] false +0.003 [-0.002, +0.008] AUC -0.011 [-0.021, +0.000]  atoms F1 -0.29
+ 0.500 jittered GP - full     Gaussian process       F1 -0.010 [-0.018, -0.004]  error pm +2.3 [+1.9, +2.7]  vac found +0.01 [-0.02, +0.03] false +0.007 [+0.002, +0.013] AUC -0.003 [-0.014, +0.009]  atoms F1 +0.06
+ 0.333 jittered GP - regular  straight interpolation F1 -0.007 [-0.014, -0.002]  error pm +0.3 [-0.1, +0.7]  vac found -0.08 [-0.12, -0.04] false -0.004 [-0.009, +0.002] AUC -0.013 [-0.023, -0.004]  atoms F1 -0.21
+ 0.333 jittered GP - regular  biharmonic             F1 -0.006 [-0.012, -0.001]  error pm +0.2 [-0.2, +0.6]  vac found -0.07 [-0.11, -0.03] false -0.001 [-0.007, +0.005] AUC -0.012 [-0.023, -0.003]  atoms F1 -0.19
+ 0.333 jittered GP - full     as measured            F1 -0.018 [-0.033, -0.006]  error pm +3.2 [+2.4, +4.0]  vac found -0.10 [-0.15, -0.05] false +0.010 [-0.001, +0.021] AUC -0.022 [-0.036, -0.009]  atoms F1 -0.32
+ 0.333 jittered GP - full     Gaussian process       F1 -0.024 [-0.038, -0.011]  error pm +3.8 [+3.1, +4.5]  vac found -0.00 [-0.04, +0.04] false +0.017 [+0.006, +0.029] AUC -0.015 [-0.027, -0.003]  atoms F1 +0.01
+ 0.250 jittered GP - regular  straight interpolation F1 -0.006 [-0.019, +0.004]  error pm -0.3 [-1.0, +0.4]  vac found -0.13 [-0.18, -0.08] false -0.011 [-0.022, -0.000] AUC -0.025 [-0.038, -0.014]  atoms F1 -0.17
+ 0.250 jittered GP - regular  biharmonic             F1 -0.006 [-0.017, +0.003]  error pm -0.3 [-0.9, +0.3]  vac found -0.12 [-0.17, -0.06] false -0.009 [-0.020, +0.002] AUC -0.022 [-0.033, -0.013]  atoms F1 -0.18
+ 0.250 jittered GP - linehop  biharmonic             F1 -0.016 [-0.030, -0.003]  error pm +2.5 [+1.8, +3.3]  vac found -0.12 [-0.15, -0.08] false +0.007 [-0.002, +0.016] AUC -0.033 [-0.051, -0.016]  atoms F1 -0.20
+ 0.250 jittered GP - full     as measured            F1 -0.024 [-0.042, -0.008]  error pm +3.5 [+2.7, +4.5]  vac found -0.14 [-0.18, -0.10] false +0.013 [+0.002, +0.025] AUC -0.041 [-0.062, -0.019]  atoms F1 -0.32
+ 0.250 jittered GP - full     Gaussian process       F1 -0.032 [-0.052, -0.016]  error pm +4.5 [+3.7, +5.3]  vac found -0.04 [-0.09, +0.02] false +0.023 [+0.012, +0.036] AUC -0.035 [-0.058, -0.013]  atoms F1 +0.02
+ 0.250 linehop  GP - regular  straight interpolation F1 +0.024 [+0.012, +0.037]  error pm -4.1 [-5.0, -3.2]  vac found -0.11 [-0.17, -0.06] false -0.031 [-0.051, -0.013] AUC +0.001 [-0.019, +0.018]  atoms F1 -0.22
+ 0.250 linehop  GP - regular  biharmonic             F1 +0.024 [+0.012, +0.036]  error pm -4.1 [-4.9, -3.2]  vac found -0.10 [-0.15, -0.05] false -0.029 [-0.048, -0.012] AUC +0.003 [-0.017, +0.021]  atoms F1 -0.23
+ 0.250 linehop  GP - linehop  biharmonic             F1 +0.014 [+0.007, +0.026]  error pm -1.2 [-1.5, -0.9]  vac found -0.09 [-0.12, -0.06] false -0.013 [-0.021, -0.005] AUC -0.007 [-0.014, -0.001]  atoms F1 -0.25
+ 0.250 linehop  GP - full     as measured            F1 +0.006 [-0.001, +0.016]  error pm -0.2 [-0.7, +0.3]  vac found -0.12 [-0.16, -0.07] false -0.007 [-0.012, -0.001] AUC -0.015 [-0.026, -0.004]  atoms F1 -0.37
+ 0.250 linehop  GP - full     Gaussian process       F1 -0.002 [-0.007, +0.002]  error pm +0.7 [+0.5, +1.0]  vac found -0.02 [-0.05, +0.03] false +0.003 [-0.000, +0.006] AUC -0.009 [-0.015, -0.003]  atoms F1 -0.04
+ 0.167 jittered GP - regular  straight interpolation F1 +0.035 [-0.005, +0.081]  error pm -3.5 [-6.2, -1.3]  vac found -0.17 [-0.22, -0.12] false -0.066 [-0.117, -0.023] AUC -0.001 [-0.022, +0.024]  atoms F1 -0.04
+ 0.167 jittered GP - regular  biharmonic             F1 +0.032 [-0.005, +0.076]  error pm -3.2 [-6.0, -0.9]  vac found -0.17 [-0.21, -0.12] false -0.064 [-0.118, -0.020] AUC +0.001 [-0.023, +0.028]  atoms F1 -0.07
+ 0.167 jittered GP - full     as measured            F1 -0.020 [-0.041, -0.003]  error pm +4.0 [+3.0, +5.0]  vac found -0.23 [-0.29, -0.17] false +0.008 [-0.002, +0.019] AUC -0.057 [-0.084, -0.030]  atoms F1 -0.24
+ 0.167 jittered GP - full     Gaussian process       F1 -0.036 [-0.060, -0.018]  error pm +5.3 [+4.6, +6.2]  vac found -0.12 [-0.18, -0.05] false +0.021 [+0.010, +0.033] AUC -0.046 [-0.072, -0.019]  atoms F1 +0.02
+ 0.125 jittered GP - regular  straight interpolation F1 +0.089 [+0.021, +0.173]  error pm -6.0 [-8.1, -3.6]  vac found -0.25 [-0.29, -0.21] false -0.106 [-0.172, -0.053] AUC -0.025 [-0.057, +0.013]  atoms F1 +0.07
+ 0.125 jittered GP - regular  biharmonic             F1 +0.086 [+0.016, +0.171]  error pm -5.1 [-7.5, -2.7]  vac found -0.24 [-0.28, -0.20] false -0.103 [-0.173, -0.047] AUC -0.026 [-0.057, +0.010]  atoms F1 +0.05
+ 0.125 jittered GP - linehop  biharmonic             F1 +0.003 [-0.011, +0.016]  error pm +2.3 [+1.2, +3.6]  vac found -0.27 [-0.31, -0.23] false -0.023 [-0.040, -0.005] AUC -0.074 [-0.094, -0.048]  atoms F1 -0.05
+ 0.125 jittered GP - full     as measured            F1 -0.019 [-0.040, -0.001]  error pm +4.4 [+3.2, +5.7]  vac found -0.29 [-0.34, -0.23] false +0.006 [-0.006, +0.022] AUC -0.098 [-0.128, -0.064]  atoms F1 -0.14
+ 0.125 jittered GP - full     Gaussian process       F1 -0.043 [-0.068, -0.022]  error pm +6.2 [+5.2, +7.3]  vac found -0.17 [-0.23, -0.11] false +0.024 [+0.009, +0.041] AUC -0.087 [-0.116, -0.056]  atoms F1 +0.09
+ 0.125 linehop  GP - regular  straight interpolation F1 +0.125 [+0.050, +0.214]  error pm -11.1 [-13.4, -8.7]  vac found -0.09 [-0.12, -0.06] false -0.122 [-0.195, -0.063] AUC +0.044 [+0.006, +0.092]  atoms F1 -0.06
+ 0.125 linehop  GP - regular  biharmonic             F1 +0.122 [+0.046, +0.214]  error pm -10.2 [-12.8, -7.7]  vac found -0.08 [-0.12, -0.05] false -0.119 [-0.196, -0.056] AUC +0.043 [+0.006, +0.089]  atoms F1 -0.08
+ 0.125 linehop  GP - linehop  biharmonic             F1 +0.039 [+0.025, +0.058]  error pm -2.8 [-3.3, -2.1]  vac found -0.12 [-0.14, -0.09] false -0.039 [-0.056, -0.023] AUC -0.005 [-0.015, +0.003]  atoms F1 -0.18
+ 0.125 linehop  GP - full     as measured            F1 +0.017 [+0.005, +0.034]  error pm -0.7 [-1.4, +0.1]  vac found -0.13 [-0.17, -0.09] false -0.010 [-0.017, -0.003] AUC -0.028 [-0.044, -0.013]  atoms F1 -0.27
+ 0.125 linehop  GP - full     Gaussian process       F1 -0.006 [-0.013, +0.001]  error pm +1.1 [+0.6, +1.6]  vac found -0.02 [-0.05, +0.01] false +0.008 [+0.002, +0.014] AUC -0.018 [-0.030, -0.006]  atoms F1 -0.04
+ 0.100 jittered GP - regular  straight interpolation F1 +0.166 [+0.103, +0.238]  error pm -9.2 [-11.4, -6.9]  vac found -0.31 [-0.36, -0.25] false -0.185 [-0.252, -0.124] AUC -0.002 [-0.043, +0.037]  atoms F1 -0.16
+ 0.100 jittered GP - regular  biharmonic             F1 +0.151 [+0.084, +0.230]  error pm -8.9 [-10.8, -6.8]  vac found -0.30 [-0.36, -0.25] false -0.186 [-0.266, -0.116] AUC +0.003 [-0.037, +0.041]  atoms F1 -0.13
+ 0.100 jittered GP - full     as measured            F1 -0.016 [-0.043, +0.010]  error pm +4.4 [+3.1, +5.8]  vac found -0.38 [-0.44, -0.31] false +0.003 [-0.013, +0.022] AUC -0.141 [-0.172, -0.108]  atoms F1 -0.25
+ 0.100 jittered GP - full     Gaussian process       F1 -0.047 [-0.075, -0.024]  error pm +6.4 [+5.5, +7.6]  vac found -0.25 [-0.31, -0.19] false +0.026 [+0.012, +0.045] AUC -0.127 [-0.156, -0.097]  atoms F1 -0.03
+ 0.062 jittered GP - regular  straight interpolation F1 +0.355 [+0.262, +0.432]  error pm -10.5 [-12.7, -8.1]  vac found -0.32 [-0.39, -0.24] false -0.280 [-0.342, -0.217] AUC +0.047 [+0.011, +0.083]  atoms F1 -0.06
+ 0.062 jittered GP - regular  biharmonic             F1 +0.320 [+0.236, +0.390]  error pm -9.8 [-11.9, -7.5]  vac found -0.31 [-0.38, -0.24] false -0.292 [-0.355, -0.230] AUC +0.055 [+0.021, +0.087]  atoms F1 -0.07
+ 0.062 jittered GP - linehop  biharmonic             F1 -0.003 [-0.035, +0.028]  error pm +2.1 [+0.8, +3.7]  vac found -0.39 [-0.47, -0.29] false -0.057 [-0.091, -0.023] AUC -0.122 [-0.163, -0.080]  atoms F1 -0.17
+ 0.062 jittered GP - full     as measured            F1 -0.042 [-0.079, -0.007]  error pm +5.3 [+3.2, +7.5]  vac found -0.41 [-0.51, -0.31] false +0.003 [-0.029, +0.040] AUC -0.175 [-0.216, -0.127]  atoms F1 -0.23
+ 0.062 jittered GP - full     Gaussian process       F1 -0.085 [-0.124, -0.051]  error pm +8.4 [+6.7, +10.1]  vac found -0.27 [-0.36, -0.19] false +0.039 [+0.006, +0.079] AUC -0.160 [-0.203, -0.114]  atoms F1 -0.06
+ 0.062 linehop  GP - regular  straight interpolation F1 +0.432 [+0.353, +0.503]  error pm -17.1 [-19.8, -14.5]  vac found -0.11 [-0.16, -0.05] false -0.305 [-0.370, -0.236] AUC +0.174 [+0.130, +0.215]  atoms F1 -0.03
+ 0.062 linehop  GP - regular  biharmonic             F1 +0.397 [+0.325, +0.458]  error pm -16.4 [-19.0, -14.1]  vac found -0.10 [-0.16, -0.04] false -0.318 [-0.382, -0.251] AUC +0.182 [+0.139, +0.222]  atoms F1 -0.05
+ 0.062 linehop  GP - linehop  biharmonic             F1 +0.074 [+0.047, +0.104]  error pm -4.5 [-5.6, -3.4]  vac found -0.18 [-0.21, -0.14] false -0.083 [-0.117, -0.052] AUC +0.005 [-0.006, +0.018]  atoms F1 -0.15
+ 0.062 linehop  GP - full     as measured            F1 +0.034 [+0.016, +0.055]  error pm -1.3 [-2.4, -0.3]  vac found -0.21 [-0.25, -0.15] false -0.022 [-0.032, -0.012] AUC -0.047 [-0.063, -0.030]  atoms F1 -0.20
+ 0.062 linehop  GP - full     Gaussian process       F1 -0.008 [-0.019, +0.006]  error pm +1.7 [+1.2, +2.3]  vac found -0.06 [-0.11, -0.01] false +0.014 [+0.006, +0.022] AUC -0.033 [-0.047, -0.017]  atoms F1 -0.04
+
+## F1 with interval
+regular 0.5 straight interpolation 0.969 [0.952, 0.982]; Gaussian process 0.971 [0.955, 0.983];
+regular 0.333 straight interpolation 0.952 [0.928, 0.970]; Gaussian process 0.956 [0.933, 0.973];
+regular 0.25 straight interpolation 0.935 [0.902, 0.961]; Gaussian process 0.944 [0.915, 0.967];
+regular 0.167 straight interpolation 0.878 [0.810, 0.938]; Gaussian process 0.894 [0.829, 0.947];
+regular 0.125 straight interpolation 0.807 [0.700, 0.897]; Gaussian process 0.813 [0.689, 0.918];
+regular 0.1 straight interpolation 0.717 [0.617, 0.805]; Gaussian process 0.709 [0.611, 0.806];
+regular 0.0625 straight interpolation 0.470 [0.398, 0.554]; Gaussian process 0.562 [0.481, 0.644];
+jittered 0.5 straight interpolation 0.964 [0.945, 0.978]; Gaussian process 0.968 [0.951, 0.981];
+jittered 0.333 straight interpolation 0.940 [0.909, 0.964]; Gaussian process 0.945 [0.915, 0.967];
+jittered 0.25 straight interpolation 0.911 [0.865, 0.950]; Gaussian process 0.929 [0.891, 0.959];
+jittered 0.167 straight interpolation 0.852 [0.779, 0.915]; Gaussian process 0.913 [0.865, 0.949];
+jittered 0.125 straight interpolation 0.760 [0.672, 0.834]; Gaussian process 0.896 [0.837, 0.938];
+jittered 0.1 straight interpolation 0.685 [0.600, 0.765]; Gaussian process 0.883 [0.822, 0.930];
+jittered 0.0625 straight interpolation 0.478 [0.419, 0.549]; Gaussian process 0.825 [0.738, 0.888];
+
+## F1 against the distance between lines (regular lines, all shares)
+  0- 40 pm  cases  38  straight interpolation F1 0.969 worst 0.90 error 7.1 pm | biharmonic F1 0.969 worst 0.89 error 7.1 pm | Gaussian process F1 0.972 worst 0.90 error 6.6 pm
+ 40- 60 pm  cases  22  straight interpolation F1 0.943 worst 0.85 error 9.9 pm | biharmonic F1 0.942 worst 0.84 error 10.0 pm | Gaussian process F1 0.949 worst 0.86 error 9.2 pm
+ 60- 80 pm  cases  23  straight interpolation F1 0.919 worst 0.81 error 13.0 pm | biharmonic F1 0.917 worst 0.82 error 12.9 pm | Gaussian process F1 0.932 worst 0.82 error 11.6 pm
+ 80-100 pm  cases  10  straight interpolation F1 0.907 worst 0.72 error 16.2 pm | biharmonic F1 0.908 worst 0.71 error 15.7 pm | Gaussian process F1 0.910 worst 0.72 error 15.4 pm
+100-130 pm  cases  22  straight interpolation F1 0.797 worst 0.57 error 23.1 pm | biharmonic F1 0.807 worst 0.56 error 21.9 pm | Gaussian process F1 0.806 worst 0.48 error 20.9 pm
+130-170 pm  cases  17  straight interpolation F1 0.681 worst 0.47 error 27.9 pm | biharmonic F1 0.696 worst 0.45 error 27.4 pm | Gaussian process F1 0.669 worst 0.18 error 25.0 pm
+170-400 pm  cases  22  straight interpolation F1 0.414 worst 0.30 error 29.6 pm | biharmonic F1 0.449 worst 0.34 error 29.3 pm | Gaussian process F1 0.511 worst 0.29 error 28.7 pm
+
+## CHECK: sessions never used before, everything frozen (part fresh), next to the first test
+
+test, share 0.25
+  regular  straight interpolation n 22/16 sessions  F1 0.935  error 10.8 pm  weak: seen 0.83 false 0.068 AUC 0.93 | uneven GP minus this: F1 -0.006 [-0.019, +0.004], redrawn by material [-0.020, +0.004], higher in 11; seen -0.14 [-0.20, -0.09]
+  regular  biharmonic             n 22/16 sessions  F1 0.935  error 10.8 pm  weak: seen 0.82 false 0.066 AUC 0.93 | uneven GP minus this: F1 -0.006 [-0.017, +0.003], redrawn by material [-0.018, +0.003], higher in 8; seen -0.13 [-0.19, -0.08]
+  regular  Fourier shrinkage      n 22/16 sessions  F1 0.924  error 10.9 pm  weak: seen 0.81 false 0.069 AUC 0.92 | uneven GP minus this: F1 +0.005 [-0.008, +0.016], redrawn by material [-0.010, +0.017], higher in 15; seen -0.12 [-0.17, -0.07]
+  jittered straight interpolation n 22/16 sessions  F1 0.911  error 12.0 pm  weak: seen 0.80 false 0.096 AUC 0.91 | uneven GP minus this: F1 +0.018 [+0.001, +0.039], redrawn by material [+0.001, +0.038], higher in 14; seen -0.11 [-0.15, -0.07]
+  jittered Fourier shrinkage      n 22/16 sessions  F1 0.911  error 11.4 pm  weak: seen 0.20 false 0.028 AUC 0.85 | uneven GP minus this: F1 +0.018 [+0.003, +0.043], redrawn by material [+0.002, +0.046], higher in 14; seen +0.49 [+0.36, +0.61]
+  jittered Gaussian process       n 22/16 sessions  F1 0.929  error 10.5 pm  weak: seen 0.69 false 0.058 AUC 0.90
+  linehop  biharmonic             n 22/16 sessions  F1 0.945  error  7.9 pm  weak: seen 0.81 false 0.046 AUC 0.94 | uneven GP minus this: F1 -0.016 [-0.030, -0.003], redrawn by material [-0.035, -0.001], higher in 7; seen -0.12 [-0.16, -0.09]
+  linehop  Fourier shrinkage      n 22/16 sessions  F1 0.946  error  8.0 pm  weak: seen 0.37 false 0.025 AUC 0.89 | uneven GP minus this: F1 -0.017 [-0.028, -0.006], redrawn by material [-0.031, -0.005], higher in 7; seen +0.32 [+0.22, +0.43]
+  linehop  Gaussian process       n 22/16 sessions  F1 0.959  error  6.7 pm  weak: seen 0.73 false 0.038 AUC 0.93 | uneven GP minus this: F1 -0.030 [-0.048, -0.015], redrawn by material [-0.052, -0.013], higher in 0; seen -0.04 [-0.09, +0.02]
+  full     as measured            n 22/16 sessions  F1 0.953  error  6.9 pm  weak: seen 0.84 false 0.041 AUC 0.95 | uneven GP minus this: F1 -0.024 [-0.042, -0.008], redrawn by material [-0.047, -0.006], higher in 4; seen -0.15 [-0.18, -0.11]
+  full     Gaussian process       n 22/16 sessions  F1 0.961  error  6.0 pm  weak: seen 0.74 false 0.035 AUC 0.94 | uneven GP minus this: F1 -0.032 [-0.052, -0.016], redrawn by material [-0.057, -0.013], higher in 1; seen -0.05 [-0.10, +0.00]
+
+test, share 0.125
+  regular  straight interpolation n 22/16 sessions  F1 0.807  error 20.5 pm  weak: seen 0.75 false 0.175 AUC 0.85 | uneven GP minus this: F1 +0.089 [+0.021, +0.173], redrawn by material [+0.013, +0.174], higher in 18; seen -0.25 [-0.30, -0.20]
+  regular  biharmonic             n 22/16 sessions  F1 0.810  error 19.7 pm  weak: seen 0.74 false 0.171 AUC 0.85 | uneven GP minus this: F1 +0.086 [+0.016, +0.171], redrawn by material [+0.010, +0.176], higher in 16; seen -0.25 [-0.29, -0.19]
+  regular  Fourier shrinkage      n 22/16 sessions  F1 0.710  error 24.1 pm  weak: seen 0.72 false 0.190 AUC 0.83 | uneven GP minus this: F1 +0.186 [+0.133, +0.235], redrawn by material [+0.123, +0.236], higher in 19; seen -0.22 [-0.27, -0.17]
+  jittered straight interpolation n 22/16 sessions  F1 0.760  error 22.0 pm  weak: seen 0.74 false 0.228 AUC 0.80 | uneven GP minus this: F1 +0.135 [+0.086, +0.194], redrawn by material [+0.080, +0.194], higher in 21; seen -0.24 [-0.29, -0.19]
+  jittered Fourier shrinkage      n 22/16 sessions  F1 0.877  error 16.1 pm  weak: seen 0.08 false 0.039 AUC 0.72 | uneven GP minus this: F1 +0.019 [+0.001, +0.043], redrawn by material [+0.000, +0.045], higher in 12; seen +0.42 [+0.32, +0.53]
+  jittered Gaussian process       n 22/16 sessions  F1 0.896  error 14.6 pm  weak: seen 0.50 false 0.063 AUC 0.83
+  linehop  biharmonic             n 22/16 sessions  F1 0.893  error 12.3 pm  weak: seen 0.79 false 0.081 AUC 0.91 | uneven GP minus this: F1 +0.003 [-0.011, +0.016], redrawn by material [-0.013, +0.017], higher in 13; seen -0.29 [-0.33, -0.24]
+  linehop  Fourier shrinkage      n 22/16 sessions  F1 0.920  error 10.8 pm  weak: seen 0.12 false 0.024 AUC 0.82 | uneven GP minus this: F1 -0.024 [-0.037, -0.014], redrawn by material [-0.039, -0.013], higher in 2; seen +0.37 [+0.27, +0.48]
+  linehop  Gaussian process       n 22/16 sessions  F1 0.932  error  9.5 pm  weak: seen 0.67 false 0.047 AUC 0.91 | uneven GP minus this: F1 -0.036 [-0.057, -0.020], redrawn by material [-0.062, -0.018], higher in 3; seen -0.18 [-0.22, -0.12]
+  full     as measured            n 22/16 sessions  F1 0.915  error 10.2 pm  weak: seen 0.81 false 0.055 AUC 0.94 | uneven GP minus this: F1 -0.019 [-0.040, -0.001], redrawn by material [-0.047, +0.002], higher in 7; seen -0.32 [-0.36, -0.26]
+  full     Gaussian process       n 22/16 sessions  F1 0.938  error  8.4 pm  weak: seen 0.70 false 0.040 AUC 0.93 | uneven GP minus this: F1 -0.043 [-0.068, -0.022], redrawn by material [-0.073, -0.020], higher in 1; seen -0.20 [-0.25, -0.13]
+
+test, share 0.0625
+  regular  straight interpolation n 22/16 sessions  F1 0.470  error 30.0 pm  weak: seen 0.66 false 0.386 AUC 0.67 | uneven GP minus this: F1 +0.355 [+0.262, +0.432], redrawn by material [+0.251, +0.453], higher in 20; seen -0.34 [-0.41, -0.27]
+  regular  biharmonic             n 22/16 sessions  F1 0.505  error 29.4 pm  weak: seen 0.65 false 0.392 AUC 0.66 | uneven GP minus this: F1 +0.320 [+0.236, +0.390], redrawn by material [+0.226, +0.413], higher in 20; seen -0.33 [-0.40, -0.26]
+  regular  Fourier shrinkage      n 22/16 sessions  F1 0.452  error 27.4 pm  weak: seen 0.62 false 0.388 AUC 0.65 | uneven GP minus this: F1 +0.373 [+0.287, +0.448], redrawn by material [+0.279, +0.464], higher in 20; seen -0.29 [-0.35, -0.22]
+  jittered straight interpolation n 22/16 sessions  F1 0.478  error 28.8 pm  weak: seen 0.69 false 0.397 AUC 0.67 | uneven GP minus this: F1 +0.346 [+0.263, +0.409], redrawn by material [+0.248, +0.422], higher in 20; seen -0.37 [-0.42, -0.29]
+  jittered Fourier shrinkage      n 22/16 sessions  F1 0.817  error 21.6 pm  weak: seen 0.08 false 0.058 AUC 0.61 | uneven GP minus this: F1 +0.008 [-0.014, +0.031], redrawn by material [-0.016, +0.033], higher in 12; seen +0.24 [+0.17, +0.34]
+  jittered Gaussian process       n 22/16 sessions  F1 0.825  error 19.6 pm  weak: seen 0.32 false 0.092 AUC 0.71
+  linehop  biharmonic             n 22/16 sessions  F1 0.828  error 17.5 pm  weak: seen 0.75 false 0.145 AUC 0.86 | uneven GP minus this: F1 -0.003 [-0.035, +0.028], redrawn by material [-0.036, +0.028], higher in 11; seen -0.43 [-0.49, -0.35]
+  linehop  Fourier shrinkage      n 22/16 sessions  F1 0.891  error 13.7 pm  weak: seen 0.05 false 0.025 AUC 0.72 | uneven GP minus this: F1 -0.066 [-0.090, -0.044], redrawn by material [-0.092, -0.041], higher in 1; seen +0.27 [+0.20, +0.37]
+  linehop  Gaussian process       n 22/16 sessions  F1 0.901  error 13.0 pm  weak: seen 0.56 false 0.063 AUC 0.86 | uneven GP minus this: F1 -0.077 [-0.113, -0.046], redrawn by material [-0.118, -0.041], higher in 1; seen -0.24 [-0.29, -0.18]
+  full     as measured            n 22/16 sessions  F1 0.867  error 14.3 pm  weak: seen 0.78 false 0.083 AUC 0.91 | uneven GP minus this: F1 -0.042 [-0.079, -0.007], redrawn by material [-0.089, -0.002], higher in 7; seen -0.46 [-0.54, -0.37]
+  full     Gaussian process       n 22/16 sessions  F1 0.909  error 11.2 pm  weak: seen 0.63 false 0.050 AUC 0.90 | uneven GP minus this: F1 -0.085 [-0.124, -0.051], redrawn by material [-0.131, -0.045], higher in 1; seen -0.31 [-0.38, -0.24]
+
+test, lines 100-170 pm apart
+  regular  straight interpolation n 21/15 sessions  F1 0.765  error 23.6 pm  weak: seen 0.73 false 0.209 AUC 0.82 | uneven GP minus this: F1 +0.118 [+0.043, +0.201], redrawn by material [+0.041, +0.207], higher in 19; seen -0.29 [-0.34, -0.24]
+  regular  biharmonic             n 21/15 sessions  F1 0.772  error 22.3 pm  weak: seen 0.71 false 0.205 AUC 0.82 | uneven GP minus this: F1 +0.111 [+0.034, +0.199], redrawn by material [+0.030, +0.206], higher in 17; seen -0.28 [-0.34, -0.22]
+  regular  Fourier shrinkage      n 21/15 sessions  F1 0.654  error 26.8 pm  weak: seen 0.69 false 0.248 AUC 0.77 | uneven GP minus this: F1 +0.229 [+0.170, +0.289], redrawn by material [+0.175, +0.283], higher in 20; seen -0.25 [-0.31, -0.20]
+  jittered straight interpolation n 21/15 sessions  F1 0.713  error 24.2 pm  weak: seen 0.71 false 0.278 AUC 0.76 | uneven GP minus this: F1 +0.169 [+0.117, +0.222], redrawn by material [+0.117, +0.223], higher in 21; seen -0.27 [-0.33, -0.22]
+  jittered Fourier shrinkage      n 21/15 sessions  F1 0.855  error 17.3 pm  weak: seen 0.09 false 0.044 AUC 0.71 | uneven GP minus this: F1 +0.028 [+0.009, +0.053], redrawn by material [+0.007, +0.056], higher in 14; seen +0.35 [+0.25, +0.43]
+  jittered Gaussian process       n 21/15 sessions  F1 0.883  error 15.6 pm  weak: seen 0.43 false 0.067 AUC 0.81
+  linehop  biharmonic             n 21/15 sessions  F1 0.883  error 13.1 pm  weak: seen 0.77 false 0.091 AUC 0.90 | uneven GP minus this: F1 -0.000 [-0.016, +0.015], redrawn by material [-0.019, +0.016], higher in 11; seen -0.34 [-0.37, -0.30]
+  linehop  Fourier shrinkage      n 21/15 sessions  F1 0.911  error 11.3 pm  weak: seen 0.12 false 0.025 AUC 0.79 | uneven GP minus this: F1 -0.028 [-0.044, -0.016], redrawn by material [-0.047, -0.015], higher in 2; seen +0.32 [+0.21, +0.42]
+  linehop  Gaussian process       n 21/15 sessions  F1 0.926  error 10.1 pm  weak: seen 0.64 false 0.054 AUC 0.89 | uneven GP minus this: F1 -0.043 [-0.068, -0.024], redrawn by material [-0.073, -0.022], higher in 3; seen -0.21 [-0.25, -0.16]
+  full     as measured            n 21/15 sessions  F1 0.903  error 11.0 pm  weak: seen 0.79 false 0.062 AUC 0.93 | uneven GP minus this: F1 -0.020 [-0.042, -0.000], redrawn by material [-0.049, +0.002], higher in 6; seen -0.36 [-0.40, -0.32]
+  full     Gaussian process       n 21/15 sessions  F1 0.930  error  9.0 pm  weak: seen 0.68 false 0.044 AUC 0.92 | uneven GP minus this: F1 -0.047 [-0.072, -0.026], redrawn by material [-0.078, -0.023], higher in 1; seen -0.24 [-0.29, -0.19]
+
+fresh, share 0.25
+  regular  straight interpolation n 26/20 sessions  F1 0.864  error 12.4 pm  weak: seen 0.45 false 0.048 AUC 0.81 | uneven GP minus this: F1 -0.025 [-0.037, -0.013], redrawn by material [-0.038, -0.013], higher in 7; seen -0.00 [-0.05, +0.05]
+  regular  biharmonic             n 26/20 sessions  F1 0.861  error 12.5 pm  weak: seen 0.44 false 0.047 AUC 0.81 | uneven GP minus this: F1 -0.022 [-0.034, -0.009], redrawn by material [-0.035, -0.009], higher in 8; seen +0.01 [-0.04, +0.06]
+  regular  Fourier shrinkage      n 26/20 sessions  F1 0.814  error 12.6 pm  weak: seen 0.44 false 0.058 AUC 0.78 | uneven GP minus this: F1 +0.026 [-0.011, +0.068], redrawn by material [-0.010, +0.071], higher in 12; seen +0.01 [-0.05, +0.07]
+  jittered straight interpolation n 26/20 sessions  F1 0.850  error 13.5 pm  weak: seen 0.47 false 0.055 AUC 0.79 | uneven GP minus this: F1 -0.010 [-0.020, -0.001], redrawn by material [-0.021, -0.000], higher in 9; seen -0.02 [-0.04, +0.00]
+  jittered Fourier shrinkage      n 26/20 sessions  F1 0.774  error 17.5 pm  weak: seen 0.22 false 0.058 AUC 0.75 | uneven GP minus this: F1 +0.065 [+0.047, +0.084], redrawn by material [+0.044, +0.088], higher in 25; seen +0.23 [+0.16, +0.30]
+  jittered Gaussian process       n 26/20 sessions  F1 0.839  error 13.9 pm  weak: seen 0.45 false 0.059 AUC 0.78
+  linehop  biharmonic             n 26/20 sessions  F1 0.899  error  8.9 pm  weak: seen 0.45 false 0.039 AUC 0.82 | uneven GP minus this: F1 -0.060 [-0.081, -0.040], redrawn by material [-0.081, -0.039], higher in 3; seen -0.00 [-0.07, +0.07]
+  linehop  Fourier shrinkage      n 26/20 sessions  F1 0.887  error 10.0 pm  weak: seen 0.35 false 0.041 AUC 0.79 | uneven GP minus this: F1 -0.048 [-0.069, -0.027], redrawn by material [-0.069, -0.025], higher in 5; seen +0.10 [+0.02, +0.16]
+  linehop  Gaussian process       n 26/20 sessions  F1 0.912  error  8.0 pm  weak: seen 0.44 false 0.040 AUC 0.81 | uneven GP minus this: F1 -0.073 [-0.093, -0.053], redrawn by material [-0.094, -0.051], higher in 1; seen +0.01 [-0.04, +0.07]
+  full     as measured            n 26/20 sessions  F1 0.904  error  8.2 pm  weak: seen 0.48 false 0.037 AUC 0.83 | uneven GP minus this: F1 -0.064 [-0.084, -0.045], redrawn by material [-0.084, -0.045], higher in 2; seen -0.03 [-0.10, +0.04]
+  full     Gaussian process       n 26/20 sessions  F1 0.914  error  7.8 pm  weak: seen 0.46 false 0.036 AUC 0.82 | uneven GP minus this: F1 -0.074 [-0.097, -0.053], redrawn by material [-0.095, -0.053], higher in 2; seen -0.01 [-0.07, +0.06]
+
+fresh, share 0.125
+  regular  straight interpolation n 26/20 sessions  F1 0.774  error 19.7 pm  weak: seen 0.46 false 0.102 AUC 0.76 | uneven GP minus this: F1 -0.039 [-0.071, -0.008], redrawn by material [-0.075, -0.004], higher in 8; seen -0.05 [-0.13, +0.04]
+  regular  biharmonic             n 26/20 sessions  F1 0.774  error 19.5 pm  weak: seen 0.46 false 0.100 AUC 0.77 | uneven GP minus this: F1 -0.039 [-0.071, -0.008], redrawn by material [-0.075, -0.004], higher in 7; seen -0.05 [-0.13, +0.04]
+  regular  Fourier shrinkage      n 26/20 sessions  F1 0.610  error 21.0 pm  weak: seen 0.46 false 0.115 AUC 0.74 | uneven GP minus this: F1 +0.125 [+0.043, +0.214], redrawn by material [+0.038, +0.225], higher in 19; seen -0.05 [-0.12, +0.02]
+  jittered straight interpolation n 26/20 sessions  F1 0.736  error 21.2 pm  weak: seen 0.52 false 0.120 AUC 0.76 | uneven GP minus this: F1 -0.000 [-0.026, +0.024], redrawn by material [-0.027, +0.027], higher in 14; seen -0.11 [-0.15, -0.07]
+  jittered Fourier shrinkage      n 26/20 sessions  F1 0.636  error 24.4 pm  weak: seen 0.22 false 0.089 AUC 0.66 | uneven GP minus this: F1 +0.099 [+0.067, +0.134], redrawn by material [+0.064, +0.136], higher in 26; seen +0.19 [+0.10, +0.31]
+  jittered Gaussian process       n 26/20 sessions  F1 0.735  error 20.3 pm  weak: seen 0.41 false 0.100 AUC 0.75
+  linehop  biharmonic             n 26/20 sessions  F1 0.836  error 12.8 pm  weak: seen 0.43 false 0.046 AUC 0.78 | uneven GP minus this: F1 -0.100 [-0.130, -0.072], redrawn by material [-0.133, -0.068], higher in 2; seen -0.02 [-0.09, +0.06]
+  linehop  Fourier shrinkage      n 26/20 sessions  F1 0.817  error 15.5 pm  weak: seen 0.28 false 0.050 AUC 0.76 | uneven GP minus this: F1 -0.081 [-0.117, -0.048], redrawn by material [-0.119, -0.042], higher in 2; seen +0.14 [+0.04, +0.23]
+  linehop  Gaussian process       n 26/20 sessions  F1 0.871  error 11.4 pm  weak: seen 0.40 false 0.043 AUC 0.79 | uneven GP minus this: F1 -0.136 [-0.173, -0.101], redrawn by material [-0.175, -0.097], higher in 1; seen +0.02 [-0.06, +0.10]
+  full     as measured            n 26/20 sessions  F1 0.833  error 12.0 pm  weak: seen 0.50 false 0.049 AUC 0.82 | uneven GP minus this: F1 -0.098 [-0.125, -0.071], redrawn by material [-0.125, -0.071], higher in 2; seen -0.08 [-0.16, -0.02]
+  full     Gaussian process       n 26/20 sessions  F1 0.863  error 11.1 pm  weak: seen 0.47 false 0.047 AUC 0.82 | uneven GP minus this: F1 -0.127 [-0.158, -0.097], redrawn by material [-0.159, -0.093], higher in 1; seen -0.05 [-0.13, +0.02]
+
+fresh, share 0.0625
+  regular  straight interpolation n 26/20 sessions  F1 0.547  error 28.6 pm  weak: seen 0.53 false 0.226 AUC 0.71 | uneven GP minus this: F1 +0.068 [+0.024, +0.124], redrawn by material [+0.026, +0.126], higher in 18; seen -0.15 [-0.24, -0.05]
+  regular  biharmonic             n 26/20 sessions  F1 0.547  error 28.4 pm  weak: seen 0.54 false 0.233 AUC 0.71 | uneven GP minus this: F1 +0.068 [+0.025, +0.124], redrawn by material [+0.028, +0.124], higher in 18; seen -0.16 [-0.26, -0.06]
+  regular  Fourier shrinkage      n 26/20 sessions  F1 0.375  error 27.3 pm  weak: seen 0.50 false 0.231 AUC 0.67 | uneven GP minus this: F1 +0.240 [+0.156, +0.324], redrawn by material [+0.145, +0.332], higher in 24; seen -0.12 [-0.23, -0.00]
+  jittered straight interpolation n 26/20 sessions  F1 0.527  error 30.0 pm  weak: seen 0.47 false 0.279 AUC 0.65 | uneven GP minus this: F1 +0.088 [+0.049, +0.134], redrawn by material [+0.048, +0.137], higher in 23; seen -0.09 [-0.17, -0.01]
+  jittered Fourier shrinkage      n 26/20 sessions  F1 0.516  error 29.7 pm  weak: seen 0.18 false 0.171 AUC 0.59 | uneven GP minus this: F1 +0.100 [+0.051, +0.165], redrawn by material [+0.054, +0.177], higher in 23; seen +0.20 [+0.10, +0.31]
+  jittered Gaussian process       n 26/20 sessions  F1 0.615  error 25.4 pm  weak: seen 0.38 false 0.163 AUC 0.67
+  linehop  biharmonic             n 26/20 sessions  F1 0.752  error 18.8 pm  weak: seen 0.51 false 0.079 AUC 0.79 | uneven GP minus this: F1 -0.137 [-0.178, -0.097], redrawn by material [-0.179, -0.092], higher in 1; seen -0.13 [-0.23, -0.02]
+  linehop  Fourier shrinkage      n 26/20 sessions  F1 0.707  error 20.5 pm  weak: seen 0.24 false 0.076 AUC 0.72 | uneven GP minus this: F1 -0.092 [-0.138, -0.055], redrawn by material [-0.137, -0.052], higher in 3; seen +0.14 [+0.04, +0.24]
+  linehop  Gaussian process       n 26/20 sessions  F1 0.798  error 16.4 pm  weak: seen 0.42 false 0.064 AUC 0.79 | uneven GP minus this: F1 -0.183 [-0.227, -0.144], redrawn by material [-0.226, -0.143], higher in 0; seen -0.04 [-0.14, +0.05]
+  full     as measured            n 26/20 sessions  F1 0.755  error 16.4 pm  weak: seen 0.48 false 0.067 AUC 0.81 | uneven GP minus this: F1 -0.140 [-0.172, -0.111], redrawn by material [-0.173, -0.109], higher in 1; seen -0.10 [-0.19, +0.00]
+  full     Gaussian process       n 26/20 sessions  F1 0.797  error 14.8 pm  weak: seen 0.47 false 0.063 AUC 0.81 | uneven GP minus this: F1 -0.181 [-0.212, -0.150], redrawn by material [-0.215, -0.147], higher in 0; seen -0.09 [-0.16, -0.01]
+
+fresh, lines 100-170 pm apart
+  regular  straight interpolation n 22/17 sessions  F1 0.622  error 27.6 pm  weak: seen 0.47 false 0.172 AUC 0.72 | uneven GP minus this: F1 +0.016 [-0.037, +0.082], redrawn by material [-0.033, +0.085], higher in 12; seen -0.09 [-0.20, +0.02]
+  regular  biharmonic             n 22/17 sessions  F1 0.616  error 27.3 pm  weak: seen 0.49 false 0.171 AUC 0.71 | uneven GP minus this: F1 +0.022 [-0.030, +0.090], redrawn by material [-0.026, +0.094], higher in 12; seen -0.10 [-0.20, +0.00]
+  regular  Fourier shrinkage      n 22/17 sessions  F1 0.443  error 27.3 pm  weak: seen 0.45 false 0.200 AUC 0.68 | uneven GP minus this: F1 +0.195 [+0.103, +0.289], redrawn by material [+0.098, +0.304], higher in 19; seen -0.07 [-0.18, +0.06]
+  jittered straight interpolation n 22/17 sessions  F1 0.584  error 28.3 pm  weak: seen 0.46 false 0.221 AUC 0.70 | uneven GP minus this: F1 +0.055 [+0.014, +0.099], redrawn by material [+0.017, +0.102], higher in 19; seen -0.07 [-0.15, +0.01]
+  jittered Fourier shrinkage      n 22/17 sessions  F1 0.550  error 28.0 pm  weak: seen 0.18 false 0.127 AUC 0.63 | uneven GP minus this: F1 +0.088 [+0.068, +0.112], redrawn by material [+0.070, +0.108], higher in 21; seen +0.21 [+0.10, +0.31]
+  jittered Gaussian process       n 22/17 sessions  F1 0.638  error 24.6 pm  weak: seen 0.38 false 0.138 AUC 0.68
+  linehop  biharmonic             n 22/17 sessions  F1 0.767  error 17.6 pm  weak: seen 0.46 false 0.060 AUC 0.79 | uneven GP minus this: F1 -0.129 [-0.168, -0.090], redrawn by material [-0.168, -0.085], higher in 1; seen -0.08 [-0.18, +0.03]
+  linehop  Fourier shrinkage      n 22/17 sessions  F1 0.732  error 19.5 pm  weak: seen 0.20 false 0.060 AUC 0.72 | uneven GP minus this: F1 -0.094 [-0.136, -0.056], redrawn by material [-0.134, -0.053], higher in 1; seen +0.18 [+0.09, +0.28]
+  linehop  Gaussian process       n 22/17 sessions  F1 0.818  error 15.6 pm  weak: seen 0.37 false 0.049 AUC 0.78 | uneven GP minus this: F1 -0.180 [-0.228, -0.137], redrawn by material [-0.224, -0.134], higher in 0; seen +0.01 [-0.10, +0.12]
+  full     as measured            n 22/17 sessions  F1 0.771  error 15.9 pm  weak: seen 0.43 false 0.056 AUC 0.81 | uneven GP minus this: F1 -0.132 [-0.157, -0.108], redrawn by material [-0.157, -0.107], higher in 2; seen -0.05 [-0.16, +0.06]
+  full     Gaussian process       n 22/17 sessions  F1 0.809  error 14.3 pm  weak: seen 0.42 false 0.052 AUC 0.80 | uneven GP minus this: F1 -0.170 [-0.193, -0.147], redrawn by material [-0.193, -0.145], higher in 0; seen -0.04 [-0.13, +0.05]

@@ -1,0 +1,59 @@
+
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-22_12-31-40.nhf
+  real curves: peak 27.8 (12.7-47.5), dip 7.4 (0.6-10.2), ringing 2.2 (1.3-3.3) nm (median, 10-90 %)
+    flagged: soft 2 %, stiff 16 %; no solution with physical signs: soft 0 %, stiff 0 %
+  simulator of independent.py: peak 31.1 (13.7-54.0), dip 5.1 (1.9-21.0), ringing 6.1 (2.8-8.9) nm; 496 of 1654 curves lie inside the middle 95 % of the real ones in all three
+    only those, 496 curves: fit error (median / 90 %) 2.0 / 5.2 nm, flagged 14 %, no solution 24 %
+      up to 300 MPa: 1.9 / 4.8 nm, flagged 8 %, no solution 8 % | above: 2.4 / 5.7 nm, flagged 23 %, no solution 53 %
+      simple markers: dip_min 11.1 / 38.6 nm, fastest 2.5 / 29.0 nm, hertz_fit 12.0 / 244.6 nm
+  real soft, sphere, as in the method (75 curves): without sign conditions, impossible sign in the attraction 4 %, contact force 0 %, drag 0 %; with them, no solution 0 %
+  real stiff, sphere, as in the method (45 curves): without sign conditions, impossible sign in the attraction 98 %, contact force 4 %, drag 11 %; with them, no solution 0 %
+  real soft, flat-ended tip (75 curves): without sign conditions, impossible sign in the attraction 3 %, contact force 0 %, drag 0 %; with them, no solution 0 %
+  real stiff, flat-ended tip (45 curves): without sign conditions, impossible sign in the attraction 98 %, contact force 0 %, drag 20 %; with them, no solution 0 %
+  real soft, cone (75 curves): without sign conditions, impossible sign in the attraction 4 %, contact force 1 %, drag 0 %; with them, no solution 0 %
+  real stiff, cone (45 curves): without sign conditions, impossible sign in the attraction 96 %, contact force 9 %, drag 4 %; with them, no solution 0 %
+  real soft, sphere, ringing damped faster (Q 20) (75 curves): without sign conditions, impossible sign in the attraction 4 %, contact force 0 %, drag 0 %; with them, no solution 0 %
+  real stiff, sphere, ringing damped faster (Q 20) (45 curves): without sign conditions, impossible sign in the attraction 98 %, contact force 4 %, drag 11 %; with them, no solution 0 %
+
+2026-10-20_13-55-19_WMNMA_WM0.8PTD_SBS-PS_10kHz.nhf
+  real curves: peak 10.4 (8.4-12.1), dip 1.8 (0.7-2.4), ringing 0.3 (0.1-0.9) nm (median, 10-90 %)
+    flagged: soft 64 %, stiff 63 %; no solution with physical signs: soft 18 %, stiff 63 %
+  simulator of independent.py: peak 10.3 (2.3-29.0), dip 4.4 (1.8-8.8), ringing 4.0 (1.7-7.4) nm; 44 of 8573 curves lie inside the middle 95 % of the real ones in all three
+    only those, 44 curves: fit error (median / 90 %) 0.7 / 32.4 nm, flagged 27 %, no solution 16 %
+      up to 300 MPa: 0.7 / 1.0 nm, flagged 9 %, no solution 6 % | above: -
+      simple markers: dip_min 3.9 / 7.7 nm, fastest 3.2 / 9.0 nm, hertz_fit 2.3 / 76.4 nm
+  same simulator, signals of the real size: peak 7.9 (1.5-13.1), dip 1.8 (0.7-3.4), ringing 1.5 (0.6-3.0) nm
+    height known within 3 %, 1500 curves: fit error (median / 90 %) 0.8 / 68.7 nm, flagged 28 %, no solution 6 %
+      up to 300 MPa: 0.6 / 1.7 nm, flagged 12 %, no solution 6 % | above: 2.2 / 72.1 nm, flagged 54 %, no solution 7 %
+      simple markers: dip_min 4.1 / 11.2 nm, fastest 4.8 / 10.5 nm, hertz_fit 3.0 / 72.2 nm
+    stored phase ignored on purpose (wrong here), 1500 curves: fit error (median / 90 %) 0.7 / 9.7 nm, flagged 19 %, no solution 4 %
+      up to 300 MPa: 0.6 / 1.7 nm, flagged 9 %, no solution 4 % | above: 1.3 / 70.8 nm, flagged 34 %, no solution 4 %
+      simple markers: dip_min 4.1 / 11.2 nm, fastest 4.8 / 10.5 nm, hertz_fit 1.7 / 71.8 nm
+  real soft, sphere, as in the method (57 curves): without sign conditions, impossible sign in the attraction 26 %, contact force 0 %, drag 47 %; with them, no solution 11 %
+  real stiff, sphere, as in the method (63 curves): without sign conditions, impossible sign in the attraction 90 %, contact force 3 %, drag 73 %; with them, no solution 57 %
+  real soft, flat-ended tip (57 curves): without sign conditions, impossible sign in the attraction 53 %, contact force 0 %, drag 65 %; with them, no solution 53 %
+  real stiff, flat-ended tip (63 curves): without sign conditions, impossible sign in the attraction 81 %, contact force 0 %, drag 87 %; with them, no solution 75 %
+  real soft, cone (57 curves): without sign conditions, impossible sign in the attraction 37 %, contact force 0 %, drag 30 %; with them, no solution 4 %
+  real stiff, cone (63 curves): without sign conditions, impossible sign in the attraction 76 %, contact force 3 %, drag 65 %; with them, no solution 16 %
+  real soft, sphere, ringing damped faster (Q 20) (57 curves): without sign conditions, impossible sign in the attraction 25 %, contact force 0 %, drag 47 %; with them, no solution 11 %
+  real stiff, sphere, ringing damped faster (Q 20) (63 curves): without sign conditions, impossible sign in the attraction 90 %, contact force 3 %, drag 75 %; with them, no solution 57 %
+
+2026-10-13_11-47-28_WMNMA_WM0.8PTD_SBS-PS_SP0.06.nhf
+  real curves: peak 3.9 (3.5-4.5), dip 0.6 (0.3-0.7), ringing 0.2 (0.1-0.5) nm (median, 10-90 %)
+    flagged: soft 83 %, stiff 71 %; no solution with physical signs: soft 88 %, stiff 29 %
+  simulator of independent.py: peak 11.5 (2.5-26.4), dip 5.4 (2.2-10.2), ringing 5.5 (2.6-8.5) nm; 0 of 7598 curves lie inside the middle 95 % of the real ones in all three
+  same simulator, signals of the real size: peak 3.7 (0.8-7.2), dip 0.9 (0.3-1.6), ringing 0.8 (0.3-1.5) nm
+    height known within 3 %, 1500 curves: fit error (median / 90 %) 0.7 / 34.9 nm, flagged 30 %, no solution 9 %
+      up to 300 MPa: 0.7 / 2.1 nm, flagged 19 %, no solution 6 % | above: 0.9 / 38.7 nm, flagged 48 %, no solution 13 %
+      simple markers: dip_min 1.9 / 4.3 nm, fastest 2.6 / 5.6 nm, hertz_fit 2.3 / 38.4 nm
+    stored phase ignored on purpose (wrong here), 1500 curves: fit error (median / 90 %) 0.7 / 6.3 nm, flagged 21 %, no solution 5 %
+      up to 300 MPa: 0.6 / 1.7 nm, flagged 11 %, no solution 3 % | above: 0.9 / 38.6 nm, flagged 37 %, no solution 9 %
+      simple markers: dip_min 1.9 / 4.3 nm, fastest 2.6 / 5.6 nm, hertz_fit 1.4 / 37.1 nm
+  real soft, sphere, as in the method (60 curves): without sign conditions, impossible sign in the attraction 97 %, contact force 3 %, drag 25 %; with them, no solution 92 %
+  real stiff, sphere, as in the method (60 curves): without sign conditions, impossible sign in the attraction 83 %, contact force 0 %, drag 25 %; with them, no solution 23 %
+  real soft, flat-ended tip (60 curves): without sign conditions, impossible sign in the attraction 98 %, contact force 3 %, drag 53 %; with them, no solution 100 %
+  real stiff, flat-ended tip (60 curves): without sign conditions, impossible sign in the attraction 90 %, contact force 0 %, drag 23 %; with them, no solution 45 %
+  real soft, cone (60 curves): without sign conditions, impossible sign in the attraction 93 %, contact force 5 %, drag 20 %; with them, no solution 48 %
+  real stiff, cone (60 curves): without sign conditions, impossible sign in the attraction 83 %, contact force 2 %, drag 30 %; with them, no solution 3 %
+  real soft, sphere, ringing damped faster (Q 20) (60 curves): without sign conditions, impossible sign in the attraction 97 %, contact force 3 %, drag 23 %; with them, no solution 90 %
+  real stiff, sphere, ringing damped faster (Q 20) (60 curves): without sign conditions, impossible sign in the attraction 87 %, contact force 2 %, drag 22 %; with them, no solution 17 %

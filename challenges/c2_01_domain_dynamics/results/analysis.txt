@@ -1,0 +1,27 @@
+1. same bias, later visit: mean retreat nm/frame
+   8.5 V: {20: 10.7, 22: 8.2, 26: 5.1, 28: 2.7, 30: 3.0}
+   9.0 V: {21: 9.9, 27: 8.0, 29: 6.5, 31: 8.5}
+   9.5 V: {32: 8.6, 34: 9.1}
+   10.0 V: {33: 5.6, 35: -0.3}
+2. laws fitted on all 38 steps
+   constant        rms 6.59 nm  BIC 146.9  p [9.12]  95 % [[6.87, 11.79]]
+   creep           rms 6.59 nm  BIC 150.6  p [9.12 0.  ]  95 % [[6.98, 12.39], [0.0, 0.0]]
+   ageing          rms 5.45 nm  BIC 136.2  p [21.23  0.31]  95 % [[15.22, 157.36], [0.19, 0.92]]
+   creep + ageing  rms 5.13 nm  BIC 135.2  p [213.27   6.52   0.77]  95 % [[38.9, 1184733.08], [1.57, 24.12], [0.43, 2.96]]
+3. step up against step down of the bias (frames 10-35, where both happen)
+   all            up 9.1  down 6.8 nm/frame
+      detrended difference 1.9 nm, chance p = 0.135
+   striped grain  up 4.0  down 4.6 nm/frame
+      detrended difference -0.5 nm, chance p = 0.637
+   central grain  up 13.7  down 10.7 nm/frame
+      detrended difference 2.1 nm, chance p = 0.135
+   lower left     up 6.3  down -0.8 nm/frame
+      detrended difference 6.6 nm, chance p = 0.020
+4. pinning: walls on a grain boundary against walls inside the central grain, frames 10 -> 38
+   on the rim: 108 wall pixels, median retreat 0 nm, still within 2 pixels 74 %
+   inside: 665 wall pixels, median retreat 650 nm, still within 2 pixels 17 %
+5. direction of motion against the stripes (frames 10 -> 38)
+   striped grain: stripes at 10 deg (coherence 0.88); mean retreat along 497 nm (32 px), across 84 nm (449 px)
+   central grain: stripes at 116 deg (coherence 0.40); mean retreat along 1209 nm (159 px), across 679 nm (369 px)
+6. odd against even frames, last 8 steps: [ 8.5  8.6  5.6  9.1 -0.3 10.  -0.5  8.1]
+7. signal of never-switched area: mean -3.95 pm, slope +0.023 pm/V

@@ -1,0 +1,81 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.7cm,top=1.5cm,bottom=1.6cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,xcolor,enumitem,caption}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{HTML}{A31515}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.2em}
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\section}[1]{\par\medskip{\large\bfseries\color{accent}#1}\par\smallskip}
+\newcommand{\todo}[1]{\colorbox{yellow}{\textbf{#1}}}
+\pagestyle{plain}
+\begin{document}
+{\LARGE\bfseries From a raw WaveMode file to a checked report}\par\smallskip
+{\small Challenges 1.13, 1.14, 1.15 (Nanosurf) \quad Team: UCMerced-Team \quad Code: \todo{public repository link}}\par
+\medskip
+\textbf{In one sentence:} one command turns a raw \texttt{.nhf} file into maps of stiffness and adhesion, regions, numbers with uncertainty and a list of what the file does \emph{not} support, in 1--2 minutes; on two maps from Nanosurf's probe WM0.8PTD the rule for the regions, fixed before on other maps, separates two materials and the two scans agree (ARI 0.90 and 0.88); the contact point is given on 96\,\% of the curves at 10\,kHz, but \textbf{on only 40\,\% at 18\,kHz, where 80\,\% of the soft curves are refused}.
+
+\section{The problem}
+In WaveMode every pixel of the image holds a force curve. Nanosurf asked three questions: which materials are where, and how many (1.13); how many points per curve are needed (1.14); where the tip first touches the surface (1.15).
+Three words recur. \textbf{In-contact slope}: how much the cantilever bends per nanometre of travel while the tip touches; 1 = rigid, lower = softer. \textbf{Adhesion}: the largest pulling force when the tip leaves. \textbf{ARI}: agreement of two segmentations; 1 = identical, 0 = chance.
+
+\textbf{Data} (real, no labels). Development: 7 recordings of \emph{one place} of a ``PS-LDPE'' blend (polystyrene / polyethylene), slow lever, 4.9\,kHz. Test: 2 maps of an SBS-PS blend (soft rubber-like / hard polymer), probe WM0.8PTD, 10 and 18\,kHz, and 1 SBS-PS map from Nanosurf's Python package.
+
+\section{What we did}
+\begin{enumerate}
+\item \textbf{Regions (1.13).} Height calibration from a hard sample, the file or the stiffest pixels. One threshold on the slope per map (Otsu's method) gives stiff and soft. It must pass four tests before the report says ``two materials''. A small stiff disc reads softer than a large one, because the tip also feels the soft matrix around it; so each spot is compared with the matrix beside it, and round spots become discs, long or branched ones fibres.
+\item \textbf{Fewer points (1.14).} Full curves thinned in the computer in three ways (low-pass filter then drop, average, drop only) and rebuilt with a plain cubic spline. Rule: adhesion, slope and energy loss may each move by more than the typical change between two scans of the same pixel in at most 5\,\% of the pixels.
+\item \textbf{Contact point (1.15).} Two methods of the team made into one. The base (``first network'' below): three neural networks, trained only on simulated curves, that give a probability for every position. The ``joint network'' keeps this design and is trained on new simulated curves that contain the noise and free waves of these files. Our contact point is \emph{first touch}, where the gap closes on the approach, because indentation and modulus are counted from it; the lowest point of the dip is given beside it. The network refuses a curve when it is not sure; if more than half of the curves of a region are refused, the region gets no number.
+\end{enumerate}
+\begin{center}\includegraphics[width=0.74\linewidth]{example_report.png}
+\captionof{figure}{The report of the 10\,kHz SBS-PS map. Bottom right: depth after first touch (24\,nm soft, 2\,nm stiff; simple contact theory gives about 7 on soft, an open doubt) and typical curves, those nearest to the median of their group, with the point we mark. Data: Nanosurf.}
+\end{center}\vspace{-8pt}
+
+
+
+\section{Results}
+
+\textbf{Regions and materials.} ``At least two'' materials in all maps: a soft, sticky part and a stiff, less sticky one. For SBS-PS two phases are expected, PS and SBS, sometimes a second SBS phase (confirmed by Nanosurf). A test for a second soft phase, written before the result was seen, does \textbf{not resolve} one: one peak in the histogram, and the two halves agree between scans by ARI 0.05 and 0.20 (limit 0.5). This does not prove there is none. \textbf{On these maps our threshold is not better than usual clustering} (Gaussian mixture); the threshold helps where one material is rare. Discs in five PS-LDPE test maps: 219 of 268 found (82\,\%), 2 invented; one threshold finds 147 and invents 197, nearly all bits of fibres. Discs were marked by eye by the authors of the method; no one else has checked them.
+
+\textbf{Fewer points.} Yes, if the curve is low-pass filtered before points are removed: \textbf{1 point in 8} on the slow lever (77 of 612), \textbf{1 in 4} on WM0.8PTD. The rebuilt curve has a typical error of 0.05--0.2\,nm, and adhesion, slope and energy loss stay closer than two scans of the same pixel (median adhesion error 0.007--0.024\,nN, against 0.20--0.31\,nN between scans). Without the filter the slow lever fails even at 1 in 4. Files become 3 to 6.5 times smaller: 686\,MB becomes 105 with fewer points and 71 with lossless compression added (slow lever); 90 becomes 26 and 17 (10\,kHz). At these settings machine learning is not needed: on the slow lever at 1 in 8 a small neural network and the spline rebuild the curve equally well. The gain is smaller files, not speed: in air, ringing spoils force curves above about 10\,\% of the cantilever's resonance (Gunstheimer et al.).
+
+\noindent\begin{minipage}{\linewidth}\textbf{On the new probe} (all settings chosen on the PS-LDPE maps):\par{\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & 10 kHz, 300 points & 18 kHz, 166 points \\
+\midrule
+Stiff share (range) & 49\,\% (46--55) & 49\,\% (45--60) \\
+Slope, soft / stiff & 0.73 / 1.00 & 0.60 / 0.91 \\
+Adhesion, soft / stiff (nN) & 3.1\,$\pm$\,0.1 / 2.7\,$\pm$\,0.2 & 1.55\,$\pm$\,0.10 / 1.14\,$\pm$\,0.06 \\
+Energy lost per cycle, soft / stiff (aJ) & 131 / 32 & 37 / 6 \\
+Two scans agree (ARI): threshold / clustering of each scan & 0.90 / 0.92 & 0.88 / 0.94 \\
+Our height calibration / the one stored by Nanosurf & 0.795 / 0.787 (+1\,\%) & 0.835 / 0.883 ($-$5\,\%) \\
+Contact point refused, soft / stiff & 7\,\% / 0\,\% & \textbf{80\,\% / 40\,\%} \\
+\bottomrule
+\end{tabular}}\end{minipage}
+
+\textbf{Contact point.} On simulated curves with known contact the joint network is first in two tests, one by a separate tester with his own code: median error 0.61, 0.32 and 0.16\,nm (slow lever, 10, 18\,kHz) and 0.18\,nm on the tester's curves, against 1.23, 0.55, 0.30 and 0.54\,nm for the best rival. On the simulator made for the first network, that network wins (0.5 against 0.9\,nm). On real maps the joint network refuses 0 / 4 / 60\,\% of the curves (slow / 10 / 18\,kHz), the first network 0 / 5 / 39\,\%. Between two scans of the same place the joint network scatters by 0.65\,nm at 10\,kHz (first network 0.64) and 0.58\,nm at 18\,kHz (first network \textbf{0.43}). So we suggest the joint network for the slow lever and 10\,kHz, the first network at 18\,kHz.
+
+\section{Why we believe it}
+\begin{itemize}
+\item Region rule fixed on PS-LDPE, applied unchanged to SBS-PS. The stiff / soft split repeats between the two scans (ARI 0.87--0.98 on PS-LDPE) and between recordings of the same place (0.88--0.93 at 20\,$\mu$m, 0.58--0.77 at 5\,$\mu$m).
+\item A check with an outside value: our height calibration never reads the one stored by Nanosurf, yet is 1\,\% high at 10\,kHz and 5\,\% low at 18\,kHz. The stored delay of the free wave is in seconds and moves it earlier, as the code reads it (confirmed by Nanosurf).
+\item Fewer points: the spline has nothing to train; sizes and errors were measured on files written, read back and compared with all curves of the map.
+\item Contact point: method, limits and rivals were fixed before the two simulated tests; each ran once.
+\end{itemize}
+
+\section{Limits and open questions}
+\begin{itemize}
+\item \textbf{Contact point on soft areas at 18\,kHz:} 80\,\% of the curves are refused, so the report gives no number there. In simulation 0--1\,\% are refused: our simulators do not reproduce the real 18\,kHz curves, and we do not know why.
+\item \textbf{Accuracy of the contact point on real curves is unknown:} there is no reference for the true contact, and the simulated nm do not carry over to the real maps. A simple mark (lowest deflection) repeats better on the soft areas of WM0.8PTD, but it marks the end of the jump, not first touch.
+\item \textbf{Depth after first touch at 10\,kHz} is 24\,nm on soft areas, where simple contact theory gives about 7. A pulled-up neck, or a first touch marked too early? Only a sample of known modulus can tell. No elastic modulus is given.
+\item \textbf{Small discs in SBS-PS:} the program finds only 14 of 61, one plain threshold does better (50). When the two rules disagree, the report gives no number of discs, as on the two large maps.
+\item \textbf{The slower recording is simulated:} points were removed in the computer, not by the instrument. Does the instrument filter, average or only drop samples? Only the filter passes on all maps.
+\item All 7 PS-LDPE maps show one place: other recordings, not other samples. Test limits were set by hand on them.
+\end{itemize}
+
+\section{Sources and credits}
+Data: H\'ector Corte-Le\'on and Hans Gunstheimer (Nanosurf), figures shown with their permission. WaveMode method, force formula, calibration and the 10\,\% limit: Gunstheimer et al., \emph{Small} 2025, doi 10.1002/smll.202507640. Contact point: Morozov 2024 and 2026, Gavara 2016 (\emph{Sci.\ Rep.}). Clustering: Chang et al., \emph{Sensors} 23, 4730 (2023). File format: package \texttt{nanosurf} 2.0.7 (MIT).
+ {\scriptsize\textit{Use of AI:} the code, the analyses and this text were written with an AI coding assistant (Claude Opus 5.5, Anthropic), directed by the team; the team set the goals, reviewed the results and approved this write-up.}
+\end{document}

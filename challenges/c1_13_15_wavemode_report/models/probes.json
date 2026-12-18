@@ -1,0 +1,11 @@
+{
+ "f94ce2a8-d06b-4883-91bf-ea9c47a89595": {
+  "a": 1.1,
+  "phi": -3.042,
+  "a_range": [
+   1.084,
+   1.115
+  ],
+  "note": "mean of the three 20 um PS-LDPE maps, stiffest areas assumed rigid (c1_13_force_segmentation/calibrate.py)"
+ }
+}

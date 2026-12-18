@@ -1,0 +1,65 @@
+folds,model,rmse,r2,rmse_fold1,rmse_fold2,rmse_fold3,rmse_fold4,rmse_fold5,rmse_fold6,rmse_fold7,rmse_fold8
+4 column strips (first version),mean,110.05,-0.272,136.5,100.4,111.1,85.9,,,,
+4 column strips (first version),idw,109.81,-0.267,130.1,110.9,107.7,86.1,,,,
+4 column strips (first version),plane,129.55,-0.763,155.7,112.4,101.1,141.5,,,,
+4 column strips (first version),quadratic,88.9,0.17,69.2,95.0,102.7,85.1,,,,
+4 column strips (first version),kriging,105.05,-0.159,128.5,105.9,101.0,78.8,,,,
+4 column strips (first version),spatial,165.22,-1.868,75.4,221.0,170.8,159.7,,,,
+4 column strips (first version),topography,63.38,0.578,81.7,51.6,53.2,62.4,,,,
+4 column strips (first version),afm,65.81,0.545,89.0,52.7,54.9,60.0,,,,
+4 column strips (first version),hybrid,69.31,0.495,59.0,80.6,76.4,58.4,,,,
+4 column strips (first version),height,77.15,0.375,106.6,68.5,60.1,64.3,,,,
+4 column strips (first version),height_coarse,68.41,0.508,91.4,60.6,51.3,63.7,,,,
+4 column strips (first version),height+plane,90.96,0.131,118.8,83.6,55.5,94.3,,,,
+4 column strips (first version),topography+plane,67.4,0.523,89.7,61.8,51.5,60.4,,,,
+4 column strips (first version),"nested, the first version's 3 models",75.67,0.398,81.7,80.6,76.4,62.4,,,,
+4 column strips (first version),"nested, all AFM models",70.97,0.471,81.7,61.4,76.4,62.2,,,,
+4 column strips (first version),"nested, height with fitted blur",75.88,0.395,94.7,72.8,69.4,62.9,,,,
+"4 column strips, guard 3 px",mean,113.84,-0.362,139.5,96.3,122.8,89.6,,,,
+"4 column strips, guard 3 px",idw,110.91,-0.293,151.5,92.0,107.9,78.5,,,,
+"4 column strips, guard 3 px",plane,138.56,-1.017,184.2,107.0,111.8,137.5,,,,
+"4 column strips, guard 3 px",quadratic,101.62,-0.085,108.2,85.2,99.4,111.7,,,,
+"4 column strips, guard 3 px",kriging,113.33,-0.349,139.6,95.2,122.1,88.9,,,,
+"4 column strips, guard 3 px",spatial,213.8,-3.803,192.9,318.8,126.1,167.7,,,,
+"4 column strips, guard 3 px",topography,66.75,0.532,80.6,63.4,56.2,64.4,,,,
+"4 column strips, guard 3 px",afm,68.83,0.502,89.5,65.1,58.1,57.7,,,,
+"4 column strips, guard 3 px",hybrid,83.11,0.274,58.6,136.3,56.0,49.8,,,,
+"4 column strips, guard 3 px",height,82.97,0.277,108.2,79.7,71.9,65.6,,,,
+"4 column strips, guard 3 px",height_coarse,72.41,0.449,91.3,72.2,57.0,64.5,,,,
+"4 column strips, guard 3 px",height+plane,100.36,-0.058,133.3,92.3,65.6,98.4,,,,
+"4 column strips, guard 3 px",topography+plane,70.66,0.475,91.1,72.5,53.9,59.3,,,,
+"4 column strips, guard 3 px","nested, the first version's 3 models",92.04,0.11,89.5,136.3,56.2,64.4,,,,
+"4 column strips, guard 3 px","nested, all AFM models",68.97,0.5,89.5,63.3,53.9,64.1,,,,
+"4 column strips, guard 3 px","nested, height with fitted blur",78.56,0.352,102.1,76.4,65.6,64.2,,,,
+8 blocks (2 x 4),mean,103.53,-0.126,128.0,108.1,112.3,104.5,112.4,88.5,102.0,57.2
+8 blocks (2 x 4),idw,91.38,0.123,86.7,85.4,86.8,84.4,95.1,102.1,113.7,70.3
+8 blocks (2 x 4),plane,105.19,-0.163,121.2,108.1,107.0,108.5,78.9,111.8,93.1,107.4
+8 blocks (2 x 4),quadratic,87.99,0.187,71.8,95.2,92.6,85.6,77.3,84.4,111.5,79.4
+8 blocks (2 x 4),kriging,91.92,0.112,113.4,89.7,92.4,92.1,94.1,100.7,85.2,58.3
+8 blocks (2 x 4),spatial,144.68,-1.199,71.0,131.5,83.5,110.6,138.0,234.9,133.9,183.8
+8 blocks (2 x 4),topography,59.51,0.628,78.6,51.4,56.0,62.9,61.1,48.4,51.9,60.4
+8 blocks (2 x 4),afm,58.2,0.644,85.0,46.9,53.5,60.8,56.4,49.3,52.3,52.6
+8 blocks (2 x 4),hybrid,58.61,0.639,72.6,46.8,52.5,64.4,59.9,70.5,49.7,45.6
+8 blocks (2 x 4),height,73.78,0.428,111.3,70.3,73.2,59.5,87.0,59.5,43.2,65.9
+8 blocks (2 x 4),height_coarse,66.09,0.541,96.7,58.9,64.7,58.6,77.7,52.4,37.4,65.7
+8 blocks (2 x 4),height+plane,74.71,0.413,108.1,79.3,67.8,69.1,61.6,79.6,42.0,73.6
+8 blocks (2 x 4),topography+plane,58.64,0.639,78.2,60.0,54.9,59.1,49.4,56.4,49.7,56.4
+8 blocks (2 x 4),"nested, the first version's 3 models",57.9,0.648,85.0,46.9,53.5,60.8,59.9,49.3,52.3,45.6
+8 blocks (2 x 4),"nested, all AFM models",62.15,0.594,82.6,59.5,55.1,63.0,59.9,73.3,49.8,45.6
+8 blocks (2 x 4),"nested, height with fitted blur",67.81,0.517,92.8,65.8,62.5,63.1,72.1,62.5,54.5,62.3
+2 row halves,mean,97.91,-0.007,106.5,88.4,,,,,,
+2 row halves,idw,83.19,0.273,88.9,77.1,,,,,,
+2 row halves,plane,93.21,0.087,95.7,90.6,,,,,,
+2 row halves,quadratic,184.7,-2.584,124.6,229.6,,,,,,
+2 row halves,kriging,95.92,0.033,104.2,86.8,,,,,,
+2 row halves,spatial,115.68,-0.406,137.2,89.1,,,,,,
+2 row halves,topography,64.1,0.568,62.4,65.8,,,,,,
+2 row halves,afm,72.36,0.45,60.6,82.4,,,,,,
+2 row halves,hybrid,79.52,0.336,92.0,64.7,,,,,,
+2 row halves,height,77.46,0.37,77.8,77.1,,,,,,
+2 row halves,height_coarse,71.34,0.465,70.0,72.6,,,,,,
+2 row halves,height+plane,101.02,-0.072,69.5,124.8,,,,,,
+2 row halves,topography+plane,101.04,-0.073,62.4,128.5,,,,,,
+2 row halves,"nested, the first version's 3 models",64.1,0.568,62.4,65.8,,,,,,
+2 row halves,"nested, all AFM models",105.37,-0.167,61.3,135.8,,,,,,
+2 row halves,"nested, height with fitted blur",70.94,0.471,69.1,72.7,,,,,,

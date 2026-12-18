@@ -1,0 +1,14 @@
+after prepare [125, -201]
+after six moves [-3039, 666]
+reply {"drift": true, "projector": true, "ishift": null, "calign": {"x": 0, "y": 0}, "licence": "open", "misalignment": {"level": "slight", "params": {"creep": 0.003, "settleV": 0.2, "settleTau": 30, "walk": 0.005, "therm": {"amp": 3, "tau": 120}, "hyst": 0.5, "htDrift": 0.05, "gunDrift": 0.002}, "ishift"
+after calStage=0 [-3039, 666]
+21 asked 60.0 35.0 true centre um 50.4 32.6 under copper bar 1.0
+21 asked -150.0 90.0 true centre um -122.6 96.0 under copper bar 0.0
+21 asked 30.0 -20.0 true centre um -0.4 -5.0 under copper bar 0.0
+21 asked -25.0 30.0 true centre um -52.6 40.0 under copper bar 1.0
+22 asked 60.0 35.0 true centre um 8.0 42.0 under copper bar 0.19
+22 asked -150.0 90.0 true centre um -182.2 107.1 under copper bar 1.0
+22 asked 30.0 -20.0 true centre um -32.5 17.8 under copper bar 0.0
+22 asked -25.0 30.0 true centre um -74.7 65.1 under copper bar 1.0
+EXIT 0
+done

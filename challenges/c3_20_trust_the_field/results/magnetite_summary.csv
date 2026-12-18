@@ -1,0 +1,5 @@
+places,number,accepted,accepted_with_check,accepted_by_kit,mean_value,mean_bar,mean_published,rms_from_later,accepted_over_30mrad_from_later,accepted_over_30mrad_from_published,kit_mean_value,kit_mean_pairs
+empty corner,2,2,0,2,-0.1537,0.02287,0.02347,0.02355,0,2,-0.1522,6
+film,30,30,0,30,-0.1547,0.02349,0.007447,0.01322,1,30,-0.1537,9.067
+cube or film edge,12,9,0,7,0.06834,0.03188,0.2187,0.1566,6,9,0.07736,12.33
+reference against reference,882,882,714,,,,0,,,9,,

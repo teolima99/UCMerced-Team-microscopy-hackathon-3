@@ -1,0 +1,18 @@
+2026-10-20_13-55-19_WMNMA_WM0.8PTD_SBS-PS_10kHz.nhf
+  two scans agree (ARI): threshold carried over 0.90, set in each scan 0.90 | mixture carried over 0.39, fitted in each scan 0.92 | mixture against the threshold: forward 0.71, backward 0.70
+2026-10-13_11-47-28_WMNMA_WM0.8PTD_SBS-PS_SP0.06.nhf
+  two scans agree (ARI): threshold carried over 0.88, set in each scan 0.88 | mixture carried over 0.93, fitted in each scan 0.94 | mixture against the threshold: forward 0.74, backward 0.85
+fast_WNMA_self_adjust_air_PS-LDPE_104.875deg_2026-02-22_19-28-08.nhf
+  two scans agree (ARI): threshold carried over 0.98, set in each scan 0.98 | mixture carried over 0.97, fitted in each scan 0.97 | mixture against the threshold: forward 0.98, backward 0.97
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-22_12-31-40.nhf
+  two scans agree (ARI): threshold carried over 0.97, set in each scan 0.97 | mixture carried over 0.98, fitted in each scan 0.97 | mixture against the threshold: forward 0.94, backward 0.94
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_09-00-56.nhf
+  two scans agree (ARI): threshold carried over 0.89, set in each scan 0.89 | mixture carried over 0.70, fitted in each scan 0.65 | mixture against the threshold: forward 0.31, backward 0.23
+fast_WNMA_self_adjust_air_PS-LDPE_106.0deg_2026-02-23_12-57-24.nhf
+  two scans agree (ARI): threshold carried over 0.93, set in each scan 0.93 | mixture carried over 0.62, fitted in each scan 0.31 | mixture against the threshold: forward 0.17, backward 0.02
+fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-22_17-05-32.nhf
+  two scans agree (ARI): threshold carried over 0.98, set in each scan 0.98 | mixture carried over 0.98, fitted in each scan 0.97 | mixture against the threshold: forward 0.97, backward 0.99
+fast_WNMA_self_adjust_air_PS-LDPE_95.41176470588235deg_2026-02-23_11-41-17.nhf
+  two scans agree (ARI): threshold carried over 0.91, set in each scan 0.91 | mixture carried over 0.68, fitted in each scan 0.68 | mixture against the threshold: forward -0.03, backward -0.03
+fast_WNMA_self_adjust_air_PS-LDPE_96.47058823529412deg_2026-02-22_22-28-13.nhf
+  two scans agree (ARI): threshold carried over 0.87, set in each scan 0.87 | mixture carried over 0.73, fitted in each scan 0.54 | mixture against the threshold: forward 0.03, backward -0.03

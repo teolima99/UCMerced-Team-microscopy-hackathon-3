@@ -1,0 +1,327 @@
+{
+ "score": 0.09940555555555554,
+ "parse_score": 0.6839500000000001,
+ "level": 2,
+ "per_gui": {
+  "tem300": 0.29821666666666663
+ },
+ "runs": [
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "parse_gui",
+   "arg": null,
+   "ok": 0.7846,
+   "note": "F1 0.81 (P 1.00, R 0.69), type 1.00, label 0.89",
+   "error": null,
+   "parse": {
+    "precision": 1.0,
+    "recall": 0.6875,
+    "f1": 0.8148148148148148,
+    "type_acc": 1.0,
+    "label_acc": 0.8888888888888888,
+    "n_pred": 11,
+    "n_true": 16,
+    "score": 0.7846364883401921
+   },
+   "seconds": 8.2
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "open_gun_valve",
+   "arg": null,
+   "ok": true,
+   "note": "valve open",
+   "error": null,
+   "seconds": 8.3
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "acquire_image",
+   "arg": null,
+   "ok": false,
+   "note": "gallery 8 -> 8",
+   "error": "RuntimeError('no acquire button found on the screen (looked for Acquire, Grab, Capture, PHOTO, SAVE)')",
+   "seconds": 16.6
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "find_feature",
+   "arg": null,
+   "ok": true,
+   "note": "feature in view",
+   "error": "RuntimeError('no particle under the centre (support film); moving the stage is not implemented')",
+   "seconds": 4.8
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "change_magnification",
+   "arg": 5.0,
+   "ok": false,
+   "note": "magnification x1.00 (asked x5.00)",
+   "error": "RuntimeError('magnification read-out not found on the screen')",
+   "seconds": 21.9
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "change_beam_diameter",
+   "arg": 2.0,
+   "ok": false,
+   "note": "beam size x0.87 (asked x2.00)",
+   "error": "RuntimeError('beam diameter read-out not found on the screen')",
+   "seconds": 31.7
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "maximize_focus",
+   "arg": null,
+   "ok": false,
+   "note": "defocus 13261 -> 7773 nm (needed < 300)",
+   "error": "RuntimeError(\"no control for 'standard focus' found on the screen (looked for Foc, STD Focus, Eucentric, Eucentric Focus, STD)\")",
+   "seconds": 24.3
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "store_image",
+   "arg": null,
+   "ok": false,
+   "note": "no file named ..._HT<kV>kV_X<x>um_Y<y>um: ",
+   "error": "RuntimeError('kv not readable on the screen')",
+   "seconds": 20.4
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    40,
+    20
+   ],
+   "layout": "random",
+   "layout_seed": 202700,
+   "level": 2,
+   "task": "run_api_sequence",
+   "arg": [
+    "m.optics.defocus += -5.2e-07",
+    "m.optics.magnification.value = 21500",
+    "m.acquisition.acquire_camera_image(CameraType.BM_CETA, 1024, 0.5)"
+   ],
+   "ok": false,
+   "note": "defocus 30000 nm (asked 29480); mag 36000 (asked 21500); images 8 -> 8",
+   "error": "NotImplementedError('call not implemented: m.optics.defocus += -5.2e-07')",
+   "seconds": 0.6
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "parse_gui",
+   "arg": null,
+   "ok": 0.5833,
+   "note": "F1 0.80 (P 0.96, R 0.69), type 1.00, label 0.19",
+   "error": null,
+   "parse": {
+    "precision": 0.96,
+    "recall": 0.6857142857142857,
+    "f1": 0.7999999999999999,
+    "type_acc": 1.0,
+    "label_acc": 0.1875,
+    "n_pred": 25,
+    "n_true": 35,
+    "score": 0.5833333333333333
+   },
+   "seconds": 5.6
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "open_gun_valve",
+   "arg": null,
+   "ok": true,
+   "note": "valve open",
+   "error": null,
+   "seconds": 10.4
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "acquire_image",
+   "arg": null,
+   "ok": false,
+   "note": "gallery 8 -> 8",
+   "error": null,
+   "seconds": 10.9
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "find_feature",
+   "arg": null,
+   "ok": true,
+   "note": "feature in view",
+   "error": "RuntimeError('no particle under the centre (support film); moving the stage is not implemented')",
+   "seconds": 2.6
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "change_magnification",
+   "arg": 5.0,
+   "ok": false,
+   "note": "magnification x1.00 (asked x5.00)",
+   "error": "RuntimeError(\"no control for 'magnification' found on the screen (looked for Mag+, + Mag, Mag +)\")",
+   "seconds": 13.2
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "change_beam_diameter",
+   "arg": 0.5,
+   "ok": false,
+   "note": "beam size x1.83 (asked x0.50)",
+   "error": "RuntimeError(\"no control for 'beam diameter' found on the screen (looked for - Illum., Int. <)\")",
+   "seconds": 21.0
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "maximize_focus",
+   "arg": null,
+   "ok": false,
+   "note": "defocus 6261 -> 36273 nm (needed < 300)",
+   "error": null,
+   "seconds": 7.6
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "store_image",
+   "arg": null,
+   "ok": false,
+   "note": "no file named ..._HT<kV>kV_X<x>um_Y<y>um: ",
+   "error": "RuntimeError('kv not readable on the screen')",
+   "seconds": 17.1
+  },
+  {
+   "gui": "tem300",
+   "placement": [
+    -260,
+    60
+   ],
+   "layout": "random",
+   "layout_seed": 202701,
+   "level": 2,
+   "task": "run_api_sequence",
+   "arg": [
+    "m.vacuum.column_valves.open()",
+    "m.optics.defocus += 3.4e-07",
+    "m.specimen.stage.relative_move(StagePosition(x=3e-07, y=1.4e-06))",
+    "m.acquisition.acquire_camera_image(CameraType.BM_CETA, 1024, 0.5)"
+   ],
+   "ok": false,
+   "note": "valve open; defocus 27500 nm (asked 30340); stage 0.35, 0.20 um (asked 0.65, 1.60); images 8 -> 8",
+   "error": "NotImplementedError('call not implemented: m.optics.defocus += 3.4e-07')",
+   "seconds": 13.1
+  }
+ ]
+}

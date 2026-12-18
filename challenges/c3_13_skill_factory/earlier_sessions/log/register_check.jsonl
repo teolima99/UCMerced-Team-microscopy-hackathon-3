@@ -1,0 +1,12 @@
+{"session": 1, "seed": 13016, "passed": false, "true": 317, "found": 361, "f1": 0.537, "start_defocus_nm": 888, "register_quality": 21.9}
+{"session": 1, "seed": 13025, "passed": false, "true": 293, "found": 357, "f1": 0.535, "start_defocus_nm": 1025, "register_quality": 55.9}
+{"session": 1, "seed": 13001, "passed": true, "true": 189, "found": 152, "f1": 0.798, "start_defocus_nm": -1282, "register_quality": 115.9}
+{"session": 2, "seed": 13024, "passed": true, "true": 146, "found": 126, "f1": 0.831, "start_defocus_nm": -853, "register_quality": 95.1, "position_error_nm": [0.2, 0.1], "f1_after_removing_it": 0.831}
+{"session": 2, "seed": 13025, "passed": false, "true": 293, "found": 363, "f1": 0.0, "start_defocus_nm": 1025, "register_quality": 56.2, "position_error_nm": [29.2, -14.5], "f1_after_removing_it": 0.838}
+{"session": 2, "seed": 13016, "passed": false, "true": 318, "found": 368, "f1": 0.464, "start_defocus_nm": 888, "register_quality": 20.7, "position_error_nm": [-6.7, 11.3], "f1_after_removing_it": 0.851}
+{"session": 2, "seed": 13025, "passed": true, "true": 292, "found": 365, "f1": 0.779, "start_defocus_nm": 1025, "register_quality": 56.9, "position_error_nm": [-5.9, -5.7], "f1_after_removing_it": 0.852}
+{"session": 2, "seed": 13016, "passed": true, "true": 318, "found": 373, "f1": 0.654, "start_defocus_nm": 888, "register_quality": 21.7, "position_error_nm": [-1.1, -10.9], "f1_after_removing_it": 0.88}
+{"session": 2, "seed": 13002, "passed": true, "true": 292, "found": 339, "f1": 0.881, "start_defocus_nm": -506, "register_quality": 96.0, "position_error_nm": [-0.0, 0.2], "f1_after_removing_it": 0.881}
+{"session": 2, "seed": 13017, "passed": true, "true": 315, "found": 369, "f1": 0.871, "start_defocus_nm": -585, "register_quality": 80.6, "position_error_nm": [0.2, -0.3], "f1_after_removing_it": 0.868}
+{"session": 2, "seed": 13025, "passed": false, "true": 293, "found": 365, "f1": 0.0, "start_defocus_nm": 1019, "register_quality": 57.0, "position_error_nm": [24.3, -14.5], "f1_after_removing_it": 0.83}
+{"session": 2, "seed": 13016, "passed": false, "true": 318, "found": 373, "f1": 0.463, "start_defocus_nm": 888, "register_quality": 20.9, "position_error_nm": [-0.6, -13.0], "f1_after_removing_it": 0.874}

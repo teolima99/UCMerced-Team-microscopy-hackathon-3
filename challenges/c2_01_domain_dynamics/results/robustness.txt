@@ -1,0 +1,30 @@
+smoothing 0.8 px, drift correction True
+   frames 5-38, retreat nm: rim 0, inside 734 | along stripes 809, across 228
+   frames 10-38, retreat nm: rim 0, inside 706 | along stripes 744, across 137
+   frames 15-38, retreat nm: rim 0, inside 500 | along stripes 382, across 82
+   forecast, wrong um2: {'nothing moves': 2.51, 'one constant speed': 3.66, 'constant speed of each wall': 2.73, 'speed of each wall, ageing': 2.63, 'learned': 3.0}
+smoothing 0.8 px, drift correction False
+   frames 5-38, retreat nm: rim 0, inside 758 | along stripes 865, across 215
+   frames 10-38, retreat nm: rim 0, inside 687 | along stripes 759, across 134
+   frames 15-38, retreat nm: rim 40, inside 505 | along stripes 410, across 82
+   forecast, wrong um2: {'nothing moves': 2.67, 'one constant speed': 3.71, 'constant speed of each wall': 2.76, 'speed of each wall, ageing': 2.68, 'learned': 2.92}
+smoothing 1.2 px, drift correction True
+   frames 5-38, retreat nm: rim 0, inside 843 | along stripes 934, across 148
+   frames 10-38, retreat nm: rim 0, inside 650 | along stripes 497, across 84
+   frames 15-38, retreat nm: rim 0, inside 505 | along stripes 444, across 79
+   forecast, wrong um2: {'nothing moves': 2.46, 'one constant speed': 3.81, 'constant speed of each wall': 2.35, 'speed of each wall, ageing': 2.24, 'learned': 2.85}
+smoothing 1.2 px, drift correction False
+   frames 5-38, retreat nm: rim 0, inside 864 | along stripes 946, across 147
+   frames 10-38, retreat nm: rim 0, inside 669 | along stripes 491, across 86
+   frames 15-38, retreat nm: rim 40, inside 481 | along stripes 482, across 84
+   forecast, wrong um2: {'nothing moves': 2.55, 'one constant speed': 3.75, 'constant speed of each wall': 2.38, 'speed of each wall, ageing': 2.27, 'learned': 2.78}
+smoothing 2.0 px, drift correction True
+   frames 5-38, retreat nm: rim 0, inside 1043 | along stripes 804, across 213
+   frames 10-38, retreat nm: rim 0, inside 706 | along stripes 689, across 203
+   frames 15-38, retreat nm: rim 0, inside 556 | along stripes 693, across 194
+   forecast, wrong um2: {'nothing moves': 2.37, 'one constant speed': 3.77, 'constant speed of each wall': 2.44, 'speed of each wall, ageing': 2.33, 'learned': 2.67}
+smoothing 2.0 px, drift correction False
+   frames 5-38, retreat nm: rim 0, inside 1041 | along stripes 810, across 220
+   frames 10-38, retreat nm: rim 0, inside 689 | along stripes 686, across 210
+   frames 15-38, retreat nm: rim 40, inside 572 | along stripes 701, across 198
+   forecast, wrong um2: {'nothing moves': 2.43, 'one constant speed': 3.82, 'constant speed of each wall': 2.45, 'speed of each wall, ageing': 2.35, 'learned': 2.66}

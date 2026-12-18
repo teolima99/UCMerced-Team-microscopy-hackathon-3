@@ -1,0 +1,18 @@
+test images 252
+raw       F1 0.8429 precision 0.7665 recall 0.9363 error 0.7285 px | failed images (F1<0.8) 0.262 | failures kept at 25,50,75,100% 0.190 0.206 0.270 0.262 | reliable yield 0.738 | rank corr confidence-F1 0.15 | |conf-F1| 0.128
+gaussian  F1 0.9692 precision 0.9915 recall 0.9478 error 0.4541 px | failed images (F1<0.8) 0.004 | failures kept at 25,50,75,100% 0.016 0.008 0.005 0.004 | reliable yield 0.996 | rank corr confidence-F1 -0.08 | |conf-F1| 0.095
+cleaned   F1 0.9884 precision 0.9964 recall 0.9807 error 0.2836 px | failed images (F1<0.8) 0.004 | failures kept at 25,50,75,100% 0.000 0.000 0.005 0.004 | reliable yield 0.996 | rank corr confidence-F1 -0.32 | |conf-F1| 0.031
+direct    F1 0.9917 precision 0.9929 recall 0.9905 error 0.2387 px | failed images (F1<0.8) 0.004 | failures kept at 25,50,75,100% 0.000 0.000 0.000 0.004 | reliable yield 0.996 | rank corr confidence-F1 0.29 | |conf-F1| 0.028
+   noise-00 raw 0.991/0.18 gaussian 0.986/0.17 cleaned 0.989/0.15 direct 0.990/0.08
+   noise-01 raw 0.992/0.40 gaussian 0.985/0.22 cleaned 0.989/0.17 direct 0.992/0.11
+   noise-02 raw 0.989/0.51 gaussian 0.984/0.26 cleaned 0.990/0.19 direct 0.993/0.14
+   noise-03 raw 0.983/0.60 gaussian 0.984/0.31 cleaned 0.993/0.21 direct 0.995/0.16
+   noise-04 raw 0.976/0.68 gaussian 0.981/0.35 cleaned 0.991/0.23 direct 0.995/0.19
+   noise-05 raw 0.959/0.74 gaussian 0.977/0.40 cleaned 0.992/0.25 direct 0.995/0.21
+   noise-06 raw 0.928/0.84 gaussian 0.979/0.48 cleaned 0.992/0.28 direct 0.996/0.25
+   noise-07 raw 0.885/0.88 gaussian 0.974/0.52 cleaned 0.992/0.31 direct 0.996/0.27
+   noise-08 raw 0.812/0.96 gaussian 0.972/0.59 cleaned 0.992/0.34 direct 0.996/0.30
+   noise-09 raw 0.759/0.99 gaussian 0.960/0.67 cleaned 0.991/0.38 direct 0.996/0.35
+   noise-10 raw 0.647/1.04 gaussian 0.943/0.74 cleaned 0.988/0.42 direct 0.992/0.39
+   noise-11 raw 0.500/1.07 gaussian 0.901/0.82 cleaned 0.962/0.48 direct 0.965/0.44
+cleaned vs raw per image: new 2.9 lost 18.5 shift 0.70 px

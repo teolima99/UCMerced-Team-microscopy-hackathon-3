@@ -1,0 +1,17 @@
+layer 1, equal columns across the layers: -0.4 -1.7 -1.4 -1.7 -3.1 -1.2 pm | mean -1.58, spread 0.89
+layer 2, equal columns across the layers: +0.1 -1.2 -0.7 -1.0 +0.9 -1.3 pm | mean -0.53, spread 0.88
+layer 3, equal columns across the layers: +0.3 +1.1 +1.3 +0.9 +0.3 +0.1 pm | mean +0.66, spread 0.52
+layer 4, equal columns across the layers: -1.4 +1.5 -0.5 -0.3 +2.4 -0.6 pm | mean +0.17, spread 1.43
+layer 5, equal columns across the layers: +1.6 +2.1 +0.8 +1.4 +2.3 +1.8 pm | mean +1.68, spread 0.55
+varied_test      as it is                           rms per axis 2.37 pm | gap, image means -3.38 +- 1.39, single pairs +- 3.26
+varied_test      column shifts off                  rms per axis 2.23 pm | gap, image means -3.38 +- 1.38, single pairs +- 3.13
+varied_test      column shifts and layer means off  rms per axis 2.06 pm | gap, image means -0.13 +- 1.38, single pairs +- 3.13
+   gap error against blur -0.2 pm per 0.1 A, thickness +0.12 per 10 nm, jitter +0.02 per 0.1 px, log dose -0.42; scatter left 1.34; by thickness {10: -3.1, 20: -3.9, 30: -3.7, 40: -3.2, 50: -2.7} by blur third [-3.2, -3.3, -3.6]
+three_test       as it is                           rms per axis 3.19 pm | gap, image means -1.76 +- 6.33, single pairs +- 7.37
+three_test       column shifts off                  rms per axis 3.07 pm | gap, image means -1.76 +- 6.35, single pairs +- 7.33
+three_test       column shifts and layer means off  rms per axis 3.02 pm | gap, image means +1.49 +- 6.35, single pairs +- 7.33
+   gap error against blur +1.2 pm per 0.1 A, thickness +0.68 per 10 nm, jitter -0.20 per 0.1 px, log dose -2.61; scatter left 5.97; by thickness {10: -2.3, 20: -2.3, 30: -2.4, 40: -2.3, 50: 2.0} by blur third [-3.2, -2.0, -0.1]
+learned_test     as it is                           rms per axis 1.02 pm | gap, image means +0.01 +- 0.26, single pairs +- 0.89
+learned_test     column shifts off                  rms per axis 1.21 pm | gap, image means +0.00 +- 0.32, single pairs +- 1.29
+learned_test     column shifts and layer means off  rms per axis 1.44 pm | gap, image means +3.26 +- 0.32, single pairs +- 1.29
+   gap error against blur +0.0 pm per 0.1 A, thickness +0.04 per 10 nm, jitter +0.01 per 0.1 px, log dose +0.02; scatter left 0.32; by thickness {10: -0.0, 20: -0.1, 30: -0.0, 40: 0.1, 50: 0.1} by blur third [-0.0, 0.0, -0.0]

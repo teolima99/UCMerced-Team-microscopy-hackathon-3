@@ -1,0 +1,15 @@
+noise_level,area,image,limit,images,missed,extra,f1,mean_error_px
+all,whole image,raw,0.25,10,25,56,0.9436,0.4103
+all,whole image,smoothed,0.25,10,51,51,0.9274,0.2609
+all,whole image,cleaned,0.25,10,48,54,0.9277,0.2035
+all,whole image,raw,0.0625,10,4,65,0.9529,0.4204
+all,whole image,smoothed,0.0625,10,3,55,0.9602,0.2742
+all,whole image,cleaned,0.0625,10,3,59,0.9575,0.2233
+all,whole image,direct,-,10,0,23,0.9839,0.1567
+all,without 3 px border,raw,0.25,10,26,2,0.9795,0.4127
+all,without 3 px border,smoothed,0.25,10,52,0,0.9611,0.2601
+all,without 3 px border,cleaned,0.25,10,49,0,0.9634,0.2034
+all,without 3 px border,raw,0.0625,10,5,8,0.9907,0.4229
+all,without 3 px border,smoothed,0.0625,10,4,1,0.9964,0.2735
+all,without 3 px border,cleaned,0.0625,10,4,2,0.9957,0.2235
+all,without 3 px border,direct,-,10,0,7,0.995,0.1567

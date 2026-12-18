@@ -1,0 +1,9 @@
+all                                proofread first 0.893 (by batch 0.92 0.96 0.80 0.96 0.88 0.88 0.84) | worst found 0.710 | rank corr among the 3 models 0.52 | IoU of the pick, mean 0.9961 worst 5% 0.977
+without agree                      proofread first 0.781 (by batch 0.92 0.80 0.68 0.84 0.64 0.84 0.74) | worst found 0.627 | rank corr among the 3 models 0.44 | IoU of the pick, mean 0.9925 worst 5% 0.967
+without edge                       proofread first 0.840 (by batch 0.84 0.88 0.76 0.92 0.84 0.88 0.74) | worst found 0.669 | rank corr among the 3 models 0.49 | IoU of the pick, mean 0.9938 worst 5% 0.963
+without shape                      proofread first 0.864 (by batch 0.84 0.92 0.76 0.96 0.88 0.88 0.79) | worst found 0.722 | rank corr among the 3 models 0.51 | IoU of the pick, mean 0.9934 worst 5% 0.963
+without inside                     proofread first 0.811 (by batch 0.68 0.88 0.72 0.84 0.88 0.84 0.84) | worst found 0.746 | rank corr among the 3 models 0.56 | IoU of the pick, mean 0.9952 worst 5% 0.977
+without shape and inside           proofread first 0.769 (by batch 0.60 0.88 0.76 0.88 0.80 0.80 0.63) | worst found 0.734 | rank corr among the 3 models 0.55 | IoU of the pick, mean 0.9932 worst 5% 0.959
+only shape                         proofread first 0.580 (by batch 0.56 0.48 0.60 0.60 0.68 0.56 0.58) | worst found 0.651 | rank corr among the 3 models 0.51 | IoU of the pick, mean 0.9876 worst 5% 0.951
+only inside                        proofread first 0.544 (by batch 0.52 0.60 0.64 0.64 0.40 0.48 0.53) | worst found 0.355 | rank corr among the 3 models 0.05 | IoU of the pick, mean 0.9664 worst 5% 0.816
+inside_alone: negative = its lone regions fit its own class. share < 0: proofread 0.69, models 0.36; has a lone region at all: 0.86, 0.93

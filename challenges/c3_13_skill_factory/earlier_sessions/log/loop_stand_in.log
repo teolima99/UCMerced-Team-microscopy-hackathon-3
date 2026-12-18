@@ -1,0 +1,13 @@
+stand-in agent got a prompt of 11360 characters
+tem_autofocus        seed 1  FAIL  0.0 s  {"defocus_nm": 863.4022445373245}
+tem_autofocus        seed 2  FAIL  0.0 s  {"defocus_nm": -2535.56445224689}
+tem_autofocus        seed 3  FAIL  0.0 s  {"defocus_nm": 2503.192360100329}
+tem_autofocus        seed 4  FAIL  0.0 s  {"defocus_nm": 2946.6099277690173}
+tem_autofocus        seed 5  FAIL  0.0 s  {"defocus_nm": 1794.3112379070833}
+turn 1: pass rate 0.00, mean 0 s
+tem_autofocus        seed 1  ok    21.9 s  {"defocus_nm": 7.351561334842465}
+tem_autofocus        seed 2  ok    15.1 s  {"defocus_nm": 4.6586618055205875}
+tem_autofocus        seed 3  ok    14.3 s  {"defocus_nm": -12.589130282205922}
+tem_autofocus        seed 4  ok    14.1 s  {"defocus_nm": 32.7980667356497}
+tem_autofocus        seed 5  ok    21.2 s  {"defocus_nm": -4.2120020844607255}
+turn 2: pass rate 1.00, mean 17 s

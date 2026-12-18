@@ -1,0 +1,301 @@
+seed,strength,method,share_all,share_visible,share_hidden
+0,0.2,threshold per scan,0.0,0.0,0.0
+0,0.2,"series, line median",0.0,0.0,0.0
+0,0.2,"series, same-line filter",0.9512,1.0,0.9481
+0,0.2,"tracker, refusal switched off",0.8049,1.0,0.7922
+0,0.4,threshold per scan,0.1098,0.0769,0.1395
+0,0.4,"series, line median",0.0,0.0,0.0
+0,0.4,"series, same-line filter",0.8049,1.0,0.6279
+0,1.0,threshold per scan,0.5976,0.8958,0.1765
+0,1.0,"series, line median",0.8049,0.9583,0.5882
+0,1.0,"series, same-line filter",0.9756,1.0,0.9412
+1,0.2,threshold per scan,0.0,0.0,0.0
+1,0.2,"series, line median",0.0,0.0,0.0
+1,0.2,"series, same-line filter",0.5244,0.0,0.5584
+1,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+1,0.4,threshold per scan,0.1098,0.0769,0.1395
+1,0.4,"series, line median",0.0,0.0,0.0
+1,0.4,"series, same-line filter",0.7927,0.9744,0.6279
+1,1.0,threshold per scan,0.5854,0.875,0.1765
+1,1.0,"series, line median",0.8049,0.9583,0.5882
+1,1.0,"series, same-line filter",0.8049,0.9583,0.5882
+2,0.2,threshold per scan,0.122,0.0,0.1299
+2,0.2,"series, line median",0.0,0.0,0.0
+2,0.2,"series, same-line filter",0.8171,1.0,0.8052
+2,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+2,0.4,threshold per scan,0.1829,0.2051,0.1628
+2,0.4,"series, line median",0.0,0.0,0.0
+2,0.4,"series, same-line filter",0.9756,1.0,0.9535
+2,1.0,threshold per scan,0.6098,0.9167,0.1765
+2,1.0,"series, line median",0.9146,1.0,0.7941
+2,1.0,"series, same-line filter",1.0,1.0,1.0
+3,0.2,threshold per scan,0.0,0.0,0.0
+3,0.2,"series, line median",0.0,0.0,0.0
+3,0.2,"series, same-line filter",0.0,0.0,0.0
+3,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+3,0.4,threshold per scan,0.0,0.0,0.0
+3,0.4,"series, line median",0.0,0.0,0.0
+3,0.4,"series, same-line filter",0.6463,1.0,0.3256
+3,1.0,threshold per scan,0.5,0.7292,0.1765
+3,1.0,"series, line median",0.8049,0.9583,0.5882
+3,1.0,"series, same-line filter",0.9756,1.0,0.9412
+4,0.2,threshold per scan,0.0,0.0,0.0
+4,0.2,"series, line median",0.0,0.0,0.0
+4,0.2,"series, same-line filter",0.5244,1.0,0.4935
+4,0.2,"tracker, refusal switched off",0.939,1.0,0.9351
+4,0.4,threshold per scan,0.0122,0.0256,0.0
+4,0.4,"series, line median",0.0,0.0,0.0
+4,0.4,"series, same-line filter",0.9878,1.0,0.9767
+4,1.0,threshold per scan,0.5976,0.8958,0.1765
+4,1.0,"series, line median",0.7073,0.9583,0.3529
+4,1.0,"series, same-line filter",1.0,1.0,1.0
+5,0.2,threshold per scan,0.0,0.0,0.0
+5,0.2,"series, line median",0.0,0.0,0.0
+5,0.2,"series, same-line filter",0.939,1.0,0.9351
+5,0.2,"tracker, refusal switched off",0.6098,1.0,0.5844
+5,0.4,threshold per scan,0.061,0.1282,0.0
+5,0.4,"series, line median",0.0,0.0,0.0
+5,0.4,"series, same-line filter",0.9512,1.0,0.907
+5,1.0,threshold per scan,0.5976,0.8958,0.1765
+5,1.0,"series, line median",0.8049,0.9583,0.5882
+5,1.0,"series, same-line filter",1.0,1.0,1.0
+6,0.2,threshold per scan,0.0,0.0,0.0
+6,0.2,"series, line median",0.0,0.0,0.0
+6,0.2,"series, same-line filter",0.1951,0.0,0.2078
+6,0.2,"tracker, refusal switched off",0.5854,0.6,0.5844
+6,0.4,threshold per scan,0.3659,0.6154,0.1395
+6,0.4,"series, line median",0.6951,1.0,0.4186
+6,0.4,"series, same-line filter",0.7683,1.0,0.5581
+6,1.0,threshold per scan,0.5732,0.9167,0.0882
+6,1.0,"series, line median",0.6951,0.9583,0.3235
+6,1.0,"series, same-line filter",0.9268,1.0,0.8235
+7,0.2,threshold per scan,0.122,0.0,0.1299
+7,0.2,"series, line median",0.0,0.0,0.0
+7,0.2,"series, same-line filter",0.7439,1.0,0.7273
+7,0.2,"tracker, refusal switched off",0.9756,1.0,0.974
+7,0.4,threshold per scan,0.2317,0.3077,0.1628
+7,0.4,"series, line median",0.8049,1.0,0.6279
+7,0.4,"series, same-line filter",0.7805,1.0,0.5814
+7,1.0,threshold per scan,0.5976,0.8958,0.1765
+7,1.0,"series, line median",0.8049,0.9583,0.5882
+7,1.0,"series, same-line filter",0.9756,1.0,0.9412
+8,0.2,threshold per scan,0.0,0.0,0.0
+8,0.2,"series, line median",0.0,0.0,0.0
+8,0.2,"series, same-line filter",0.0,0.0,0.0
+8,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+8,0.4,threshold per scan,0.0,0.0,0.0
+8,0.4,"series, line median",0.0,0.0,0.0
+8,0.4,"series, same-line filter",0.8049,1.0,0.6279
+8,1.0,threshold per scan,0.5244,0.7708,0.1765
+8,1.0,"series, line median",0.8049,0.9583,0.5882
+8,1.0,"series, same-line filter",0.8049,0.9583,0.5882
+9,0.2,threshold per scan,0.0,0.0,0.0
+9,0.2,"series, line median",0.0,0.0,0.0
+9,0.2,"series, same-line filter",0.0,0.0,0.0
+9,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+9,0.4,threshold per scan,0.0,0.0,0.0
+9,0.4,"series, line median",0.0,0.0,0.0
+9,0.4,"series, same-line filter",0.7683,1.0,0.5581
+9,1.0,threshold per scan,0.5732,0.875,0.1471
+9,1.0,"series, line median",0.7927,0.9583,0.5588
+9,1.0,"series, same-line filter",0.9512,1.0,0.8824
+10,0.2,threshold per scan,0.0,0.0,0.0
+10,0.2,"series, line median",0.0,0.0,0.0
+10,0.2,"series, same-line filter",0.0,0.0,0.0
+10,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+10,0.4,threshold per scan,0.1951,0.2564,0.1395
+10,0.4,"series, line median",0.0,0.0,0.0
+10,0.4,"series, same-line filter",0.7317,0.8974,0.5814
+10,1.0,threshold per scan,0.5732,0.8542,0.1765
+10,1.0,"series, line median",0.6951,0.9583,0.3235
+10,1.0,"series, same-line filter",1.0,1.0,1.0
+11,0.2,threshold per scan,0.0,0.0,0.0
+11,0.2,"series, line median",0.0,0.0,0.0
+11,0.2,"series, same-line filter",0.4268,0.0,0.4545
+11,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+11,0.4,threshold per scan,0.1341,0.1026,0.1628
+11,0.4,"series, line median",0.0,0.0,0.0
+11,0.4,"series, same-line filter",0.8049,1.0,0.6279
+11,1.0,threshold per scan,0.6098,0.9167,0.1765
+11,1.0,"series, line median",0.8049,0.9583,0.5882
+11,1.0,"series, same-line filter",1.0,1.0,1.0
+12,0.2,threshold per scan,0.0,0.0,0.0
+12,0.2,"series, line median",0.0,0.0,0.0
+12,0.2,"series, same-line filter",0.0,0.0,0.0
+12,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+12,0.4,threshold per scan,0.0,0.0,0.0
+12,0.4,"series, line median",0.0,0.0,0.0
+12,0.4,"series, same-line filter",0.7439,1.0,0.5116
+12,1.0,threshold per scan,0.4146,0.5833,0.1765
+12,1.0,"series, line median",0.6585,0.9583,0.2353
+12,1.0,"series, same-line filter",0.7195,0.9583,0.3824
+13,0.2,threshold per scan,0.0,0.0,0.0
+13,0.2,"series, line median",0.0,0.0,0.0
+13,0.2,"series, same-line filter",0.4024,1.0,0.3636
+13,0.2,"tracker, refusal switched off",0.8049,1.0,0.7922
+13,0.4,threshold per scan,0.1341,0.1026,0.1628
+13,0.4,"series, line median",0.0,0.0,0.0
+13,0.4,"series, same-line filter",0.7927,1.0,0.6047
+13,1.0,threshold per scan,0.5244,0.8542,0.0588
+13,1.0,"series, line median",0.5976,0.9167,0.1471
+13,1.0,"series, same-line filter",0.9634,1.0,0.9118
+14,0.2,threshold per scan,0.0,0.0,0.0
+14,0.2,"series, line median",0.0,0.0,0.0
+14,0.2,"series, same-line filter",1.0,1.0,1.0
+14,0.2,"tracker, refusal switched off",0.9024,1.0,0.8961
+14,0.4,threshold per scan,0.0366,0.0769,0.0
+14,0.4,"series, line median",0.0,0.0,0.0
+14,0.4,"series, same-line filter",0.8049,1.0,0.6279
+14,1.0,threshold per scan,0.5244,0.8542,0.0588
+14,1.0,"series, line median",0.7927,0.9583,0.5588
+14,1.0,"series, same-line filter",0.9878,1.0,0.9706
+15,0.2,threshold per scan,0.0,0.0,0.0
+15,0.2,"series, line median",0.0,0.0,0.0
+15,0.2,"series, same-line filter",0.378,0.8,0.3506
+15,0.2,"tracker, refusal switched off",0.5732,1.0,0.5455
+15,0.4,threshold per scan,0.3537,0.4615,0.2558
+15,0.4,"series, line median",0.0,0.0,0.0
+15,0.4,"series, same-line filter",0.7805,1.0,0.5814
+15,1.0,threshold per scan,0.5488,0.8958,0.0588
+15,1.0,"series, line median",0.7195,0.9583,0.3824
+15,1.0,"series, same-line filter",0.9878,1.0,0.9706
+16,0.2,threshold per scan,0.0,0.0,0.0
+16,0.2,"series, line median",0.0,0.0,0.0
+16,0.2,"series, same-line filter",0.6585,1.0,0.6364
+16,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+16,0.4,threshold per scan,0.0,0.0,0.0
+16,0.4,"series, line median",0.0,0.0,0.0
+16,0.4,"series, same-line filter",0.8049,1.0,0.6279
+16,1.0,threshold per scan,0.5732,0.8542,0.1765
+16,1.0,"series, line median",0.8049,0.9583,0.5882
+16,1.0,"series, same-line filter",1.0,1.0,1.0
+17,0.2,threshold per scan,0.0,0.0,0.0
+17,0.2,"series, line median",0.0,0.0,0.0
+17,0.2,"series, same-line filter",0.6585,1.0,0.6364
+17,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+17,0.4,threshold per scan,0.0,0.0,0.0
+17,0.4,"series, line median",0.0,0.0,0.0
+17,0.4,"series, same-line filter",0.7805,1.0,0.5814
+17,1.0,threshold per scan,0.5976,0.9167,0.1471
+17,1.0,"series, line median",0.7927,0.9583,0.5588
+17,1.0,"series, same-line filter",0.9756,1.0,0.9412
+18,0.2,threshold per scan,0.122,0.0,0.1299
+18,0.2,"series, line median",0.0,0.0,0.0
+18,0.2,"series, same-line filter",0.0,0.0,0.0
+18,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+18,0.4,threshold per scan,0.122,0.0769,0.1628
+18,0.4,"series, line median",0.0,0.0,0.0
+18,0.4,"series, same-line filter",0.8049,1.0,0.6279
+18,1.0,threshold per scan,0.5854,0.875,0.1765
+18,1.0,"series, line median",0.8049,0.9583,0.5882
+18,1.0,"series, same-line filter",1.0,1.0,1.0
+19,0.2,threshold per scan,0.0,0.0,0.0
+19,0.2,"series, line median",0.0122,0.0,0.013
+19,0.2,"series, same-line filter",0.7805,1.0,0.7662
+19,0.2,"tracker, refusal switched off",0.622,1.0,0.5974
+19,0.4,threshold per scan,0.122,0.0769,0.1628
+19,0.4,"series, line median",0.0122,0.0,0.0233
+19,0.4,"series, same-line filter",0.8049,1.0,0.6279
+19,1.0,threshold per scan,0.4756,0.6875,0.1765
+19,1.0,"series, line median",0.5,0.7292,0.1765
+19,1.0,"series, same-line filter",0.9878,1.0,0.9706
+20,0.2,threshold per scan,0.0,0.0,0.0
+20,0.2,"series, line median",0.0,0.0,0.0
+20,0.2,"series, same-line filter",0.4146,1.0,0.3766
+20,0.2,"tracker, refusal switched off",0.8049,1.0,0.7922
+20,0.4,threshold per scan,0.1098,0.2308,0.0
+20,0.4,"series, line median",0.7439,1.0,0.5116
+20,0.4,"series, same-line filter",0.7439,1.0,0.5116
+20,1.0,threshold per scan,0.5976,0.8958,0.1765
+20,1.0,"series, line median",0.8049,0.9583,0.5882
+20,1.0,"series, same-line filter",1.0,1.0,1.0
+21,0.2,threshold per scan,0.0,0.0,0.0
+21,0.2,"series, line median",0.0,0.0,0.0
+21,0.2,"series, same-line filter",0.8049,1.0,0.7922
+21,0.2,"tracker, refusal switched off",0.7439,1.0,0.7273
+21,0.4,threshold per scan,0.1341,0.1026,0.1628
+21,0.4,"series, line median",0.0,0.0,0.0
+21,0.4,"series, same-line filter",0.8049,1.0,0.6279
+21,1.0,threshold per scan,0.5854,0.875,0.1765
+21,1.0,"series, line median",0.9878,1.0,0.9706
+21,1.0,"series, same-line filter",0.8049,0.9583,0.5882
+22,0.2,threshold per scan,0.0,0.0,0.0
+22,0.2,"series, line median",0.0122,0.0,0.013
+22,0.2,"series, same-line filter",0.439,0.8,0.4156
+22,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+22,0.4,threshold per scan,0.1463,0.1538,0.1395
+22,0.4,"series, line median",0.1585,0.3077,0.0233
+22,0.4,"series, same-line filter",0.7805,1.0,0.5814
+22,1.0,threshold per scan,0.5854,0.8958,0.1471
+22,1.0,"series, line median",0.5976,0.9167,0.1471
+22,1.0,"series, same-line filter",0.9878,1.0,0.9706
+23,0.2,threshold per scan,0.0,0.0,0.0
+23,0.2,"series, line median",0.0,0.0,0.0
+23,0.2,"series, same-line filter",0.7439,1.0,0.7273
+23,0.2,"tracker, refusal switched off",0.6463,1.0,0.6234
+23,0.4,threshold per scan,0.1463,0.1538,0.1395
+23,0.4,"series, line median",0.0122,0.0,0.0233
+23,0.4,"series, same-line filter",0.8049,1.0,0.6279
+23,1.0,threshold per scan,0.5854,0.875,0.1765
+23,1.0,"series, line median",0.6098,0.9167,0.1765
+23,1.0,"series, same-line filter",1.0,1.0,1.0
+24,0.2,threshold per scan,0.1463,0.8,0.1039
+24,0.2,"series, line median",0.0,0.0,0.0
+24,0.2,"series, same-line filter",0.7683,1.0,0.7532
+24,0.2,"tracker, refusal switched off",0.622,1.0,0.5974
+24,0.4,threshold per scan,0.439,0.7949,0.1163
+24,0.4,"series, line median",0.622,1.0,0.2791
+24,0.4,"series, same-line filter",0.7561,1.0,0.5349
+24,1.0,threshold per scan,0.5366,0.8958,0.0294
+24,1.0,"series, line median",0.6463,0.9375,0.2353
+24,1.0,"series, same-line filter",0.9634,1.0,0.9118
+25,0.2,threshold per scan,0.0,0.0,0.0
+25,0.2,"series, line median",0.0244,0.0,0.026
+25,0.2,"series, same-line filter",0.8049,1.0,0.7922
+25,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+25,0.4,threshold per scan,0.122,0.1026,0.1395
+25,0.4,"series, line median",0.0122,0.0,0.0233
+25,0.4,"series, same-line filter",0.7683,1.0,0.5581
+25,1.0,threshold per scan,0.5976,0.9167,0.1471
+25,1.0,"series, line median",0.5488,0.875,0.0882
+25,1.0,"series, same-line filter",0.9634,1.0,0.9118
+26,0.2,threshold per scan,0.0,0.0,0.0
+26,0.2,"series, line median",0.0,0.0,0.0
+26,0.2,"series, same-line filter",0.7683,1.0,0.7532
+26,0.2,"tracker, refusal switched off",0.6707,1.0,0.6494
+26,0.4,threshold per scan,0.2195,0.3077,0.1395
+26,0.4,"series, line median",0.8049,1.0,0.6279
+26,0.4,"series, same-line filter",0.8049,1.0,0.6279
+26,1.0,threshold per scan,0.6098,0.9167,0.1765
+26,1.0,"series, line median",0.8049,0.9583,0.5882
+26,1.0,"series, same-line filter",0.9878,1.0,0.9706
+27,0.2,threshold per scan,0.0,0.0,0.0
+27,0.2,"series, line median",0.0,0.0,0.0
+27,0.2,"series, same-line filter",0.7805,0.2,0.8182
+27,0.2,"tracker, refusal switched off",0.9146,1.0,0.9091
+27,0.4,threshold per scan,0.1098,0.0769,0.1395
+27,0.4,"series, line median",0.0,0.0,0.0
+27,0.4,"series, same-line filter",0.9268,1.0,0.8605
+27,1.0,threshold per scan,0.6098,0.9167,0.1765
+27,1.0,"series, line median",0.6951,0.9583,0.3235
+27,1.0,"series, same-line filter",1.0,1.0,1.0
+28,0.2,threshold per scan,0.0,0.0,0.0
+28,0.2,"series, line median",0.0,0.0,0.0
+28,0.2,"series, same-line filter",0.8049,1.0,0.7922
+28,0.2,"tracker, refusal switched off",0.6098,1.0,0.5844
+28,0.4,threshold per scan,0.0,0.0,0.0
+28,0.4,"series, line median",0.0,0.0,0.0
+28,0.4,"series, same-line filter",0.8049,1.0,0.6279
+28,1.0,threshold per scan,0.5976,0.8958,0.1765
+28,1.0,"series, line median",0.7927,0.9583,0.5588
+28,1.0,"series, same-line filter",0.9756,1.0,0.9412
+29,0.2,threshold per scan,0.0,0.0,0.0
+29,0.2,"series, line median",0.0,0.0,0.0
+29,0.2,"series, same-line filter",0.3415,1.0,0.2987
+29,0.2,"tracker, refusal switched off",0.0,0.0,0.0
+29,0.4,threshold per scan,0.3415,0.6154,0.093
+29,0.4,"series, line median",0.7439,1.0,0.5116
+29,0.4,"series, same-line filter",0.9634,1.0,0.9302
+29,1.0,threshold per scan,0.5976,0.9167,0.1471
+29,1.0,"series, line median",0.7927,0.9583,0.5588
+29,1.0,"series, same-line filter",0.9756,1.0,0.9412

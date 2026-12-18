@@ -1,0 +1,232 @@
+{
+  "source": "Zenodo 24968106",
+  "grid_shape_yx": [
+    64,
+    128
+  ],
+  "pixel_pitch_nm": 156.25,
+  "optical_crop_shape": [
+    22,
+    40
+  ],
+  "optical_pixel_pitch_um": 0.5,
+  "nominal_psf_fwhm_um": 0.6,
+  "psf_range_um": [
+    0.4,
+    0.9
+  ],
+  "raw_recreation_transform_col_row_deg": [
+    25.000186137062382,
+    29.99934938601915,
+    95.00151786032212
+  ],
+  "raw_recreation_rmse_counts": 0.9069361318076421,
+  "raw_recreation_corr": 0.999961365466879,
+  "kpfm_transform_afm_to_kpfm_tx_ty_deg": [
+    -0.019284503763246648,
+    0.03612804289929458,
+    0.21144258962364454
+  ],
+  "kpfm_height_corr": 0.9515110679269978,
+  "pl_transform_roi_to_afm_tx_ty_deg": [
+    -0.23246774261775943,
+    -0.9268481537205043,
+    0.22696622833421315
+  ],
+  "pl_registration_corr": 0.7352942942058124,
+  "unregistered_height_corr_core": 0.4530489488019794,
+  "valid_optical_pixels": 702,
+  "cv_core_pixels": 448,
+  "intensity_model": "topography",
+  "intensity_cv": {
+    "spatial": {
+      "rmse": 165.22353884843565,
+      "mae": 129.95969446766782,
+      "r2": -1.8682241214427755,
+      "pearson": 0.09890316293798257
+    },
+    "topography": {
+      "rmse": 63.378370451995664,
+      "mae": 51.533456275717235,
+      "r2": 0.5779621699289033,
+      "pearson": 0.7641362308424547
+    },
+    "afm": {
+      "rmse": 65.81238310632962,
+      "mae": 53.319694545524904,
+      "r2": 0.5449234275666085,
+      "pearson": 0.7475912076751937
+    },
+    "hybrid": {
+      "rmse": 69.3142965100136,
+      "mae": 55.4141826317077,
+      "r2": 0.49520518694682547,
+      "pearson": 0.7132979981635224
+    },
+    "mean": {
+      "rmse": 110.05025773773104,
+      "mae": 94.05579031953273,
+      "r2": -0.2724811924862678,
+      "pearson": -0.5323871064039959
+    },
+    "idw": {
+      "rmse": 109.80843521301816,
+      "mae": 94.47515473052947,
+      "r2": -0.26689508051232336,
+      "pearson": -0.025693840790877755
+    }
+  },
+  "intensity_in_sample_reblurred": {
+    "rmse": 55.1882669159419,
+    "mae": 44.36813134445588,
+    "r2": 0.6728238004023517,
+    "pearson": 0.8203125617270187
+  },
+  "intensity_latent_std_median_counts": 14.677921720882912,
+  "intensity_cv_90_interval_coverage": 0.8415178571428571,
+  "lifetime_model": "raw_transient_dip",
+  "lifetime_constant_mean_ns": 83.29428483665913,
+  "lifetime_recommended_model": "constant",
+  "lifetime_LOO": {
+    "constant": {
+      "rmse": 6.152339409895213,
+      "mae": 5.3072115076542685,
+      "r2": -0.43999999999999795,
+      "pearson": -1.0
+    },
+    "timing": {
+      "rmse": 6.3128984945454825,
+      "mae": 5.3720252701209175,
+      "r2": -0.5161407892736547,
+      "pearson": -0.9769292226712318
+    },
+    "timing_morphology": {
+      "rmse": 6.577583586312279,
+      "mae": 5.749108208347451,
+      "r2": -0.6459425427397667,
+      "pearson": -0.959458985279005
+    },
+    "timing_shift_morphology": {
+      "rmse": 6.649040940391785,
+      "mae": 5.72885430094924,
+      "r2": -0.681899081194548,
+      "pearson": -0.9284885614965497
+    },
+    "raw_transient_dip": {
+      "rmse": 6.236623545933375,
+      "mae": 5.2791749044633205,
+      "r2": -0.47972489088452774,
+      "pearson": -0.9307626690718612
+    },
+    "raw_transient_early_late": {
+      "rmse": 6.373072463385456,
+      "mae": 5.431621636918313,
+      "r2": -0.5451819712942518,
+      "pearson": -0.921199641506555
+    }
+  },
+  "lifetime_range_measured_ns_helper_axis": [
+    73.88764090154906,
+    89.11435936839672
+  ],
+  "lifetime_map_std_median_ns": 1.9068546071345873,
+  "full_temporal_features_used": true,
+  "temporal_features_metadata": {
+    "shape": [
+      64,
+      128,
+      40000
+    ],
+    "source_file": "instfreq.npy",
+    "sample_rate_Hz": 10000000.0,
+    "light_onset_bin": 4000,
+    "baseline_bins": [
+      3000,
+      4000
+    ],
+    "window_bins": {
+      "early": [
+        4000,
+        5500
+      ],
+      "mid": [
+        5500,
+        9500
+      ],
+      "late": [
+        9500,
+        18000
+      ],
+      "dip_timing": [
+        4000,
+        6500
+      ]
+    },
+    "dip_smoothing_samples": 21,
+    "orientation_code": 0,
+    "orientation_scores": [
+      1.219787899183674,
+      0.09470648024800274,
+      0.03354953320923152,
+      0.07900375917524273
+    ],
+    "dip_vs_provided_shift_pearson": 0.9866092733597269,
+    "timing_vs_provided_tfp_pearson": -0.23317862582394697,
+    "timing_note": "Raw window-relative dip timing is not the supplied TFP definition or a PL lifetime."
+  },
+  "registered_channel_names": [
+    "height_nm",
+    "height_smooth",
+    "height_highpass",
+    "slope",
+    "tfp_us",
+    "tfp_smooth",
+    "shift_hz",
+    "shift_smooth",
+    "kpfm_height_nm",
+    "amplitude",
+    "phase",
+    "potential_V",
+    "temporal_early",
+    "temporal_mid",
+    "temporal_late",
+    "temporal_dip",
+    "temporal_timing"
+  ],
+  "notes": [
+    "No experimental nanoscale PL ground truth; held-out metrics evaluate diffraction-limited consistency only.",
+    "PSF assumed; not directly calibrated.",
+    "Six lifetime labels only; map exploratory; helper time-axis must be verified with instrument calibration.",
+    "Ensemble spread is model sensitivity, not a calibrated high-resolution credible interval."
+  ],
+  "synthetic_benchmark": {
+    "afm_guided_hr": {
+      "rmse": 18.87051084003488,
+      "mae": 13.642271305338408,
+      "r2": 0.9523084791026685,
+      "pearson": 0.976226991721952
+    },
+    "bilinear_hr": {
+      "rmse": 47.723694539401095,
+      "mae": 36.011234765480275,
+      "r2": 0.6949704086056813,
+      "pearson": 0.84303312395477
+    },
+    "truth_construction": "feature-driven favorable simulation, not independent experimental evidence"
+  },
+  "synthetic_unobserved_detail_stress": {
+    "afm_guided_hr": {
+      "rmse": 56.642694447968,
+      "mae": 45.119963219727985,
+      "r2": 0.6922842119878831,
+      "pearson": 0.8322277478647814
+    },
+    "bilinear_hr": {
+      "rmse": 66.3420504237414,
+      "mae": 52.225847527809236,
+      "r2": 0.5778762856602773,
+      "pearson": 0.768936034744124
+    },
+    "independent_nanoscale_component_sd_counts": 55.0
+  }
+}

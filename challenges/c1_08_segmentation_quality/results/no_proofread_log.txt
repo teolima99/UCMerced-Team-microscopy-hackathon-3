@@ -1,0 +1,10 @@
+images 169, poor candidates (overlap < 0.9) 81 of 507
+chance                                     best first 0.37 | worst last 0.35 | rank correlation 0.09 | overlap of the choice, mean 0.9393, worst 5 % 0.786 | poor ones found by opening 10, 20 %: 0.09 0.17
+mean agreement with the other two          best first 0.54 | worst last 0.88 | rank correlation 0.68 | overlap of the choice, mean 0.9460, worst 5 % 0.724 | poor ones found by opening 10, 20 %: 0.44 0.86
+overlap with the majority vote             best first 0.54 | worst last 0.66 | rank correlation 0.52 | overlap of the choice, mean 0.9509, worst 5 % 0.828 | poor ones found by opening 10, 20 %: 0.48 0.83
+trees, batch left out                      best first 0.66 | worst last 0.86 | rank correlation 0.71 | overlap of the choice, mean 0.9634, worst 5 % 0.864 | poor ones found by opening 10, 20 %: 0.60 0.94
+always the same program                    best first 0.62 | worst last 0.58 | rank correlation 0.51 | overlap of the choice, mean 0.9436, worst 5 % 0.712 | poor ones found by opening 10, 20 %: 0.07 0.14
+best most often: {'model_1': 0.62, 'model_2': 0.15, 'model_3': 0.22} | median lead of the best over the second, overlap: 0.0077
+trees minus agreement, 95 % interval over images: best first 0.11 (0.02 to 0.21), overlap of the choice 0.0173 (0.0076 to 0.0288) | best first by batch +0.08 +0.16 +0.24 +0.08 +0.08 +0.08 +0.05
+trees minus majority vote, 95 % interval over images: best first 0.12 (0.02 to 0.21), overlap of the choice 0.0125 (0.0042 to 0.0212) | best first by batch +0.08 +0.08 +0.16 +0.08 +0.08 +0.16 +0.21
+trees minus the same program, 95 % interval over images: best first 0.04 (-0.06 to 0.14), overlap of the choice 0.0198 (0.0099 to 0.0313) | best first by batch +0.08 -0.04 +0.16 +0.28 -0.12 +0.00 -0.16

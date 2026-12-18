@@ -1,0 +1,311 @@
+Share of the long-range kernel inside a written square, seen from the centre (times eta and mean dose = background)
+  side  0.04 um: beta 2.0 um 0.00013, beta 4.0 um 0.00003, beta 5.8 um 0.00002
+  side  1.00 um: beta 2.0 um 0.07636, beta 4.0 um 0.01969, beta 5.8 um 0.00942
+  side  4.00 um: beta 2.0 um 0.71014, beta 4.0 um 0.27092, beta 5.8 um 0.14003
+  side 10.00 um: beta 2.0 um 0.99919, beta 4.0 um 0.85174, beta 5.8 um 0.60406
+  side 20.00 um: beta 2.0 um 1.00000, beta 4.0 um 0.99919, beta 5.8 um 0.97070
+  largest change of the background across one 40 nm field, at the edge of a large array: 0.011 of its full value (beta 2 um), 0.006 (4 um)
+
+===== eta 0.51: mean IoU, 60 new patterns | 20 bowties | new patterns with gain 10 % low, 10 % high | background | points at the dose limit / target points | patterns below 0.05, and below uniform 4 without the term
+no long-range term (the kit)
+  Network + 10                  without the term                           0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  One uniform dose (4)          without the term                           0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  Physics, kit                  without the term                           0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Network + 10                  term in the model                          0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.594 | 0.820 | 0.598 0.590 | 0.000 | 0.00 |  3 10
+field alone
+  Network + 10                  without the term                           0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  One uniform dose (4)          without the term                           0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  Physics, kit                  without the term                           0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Network + 10                  term in the model                          0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.594 | 0.820 | 0.598 0.590 | 0.000 | 0.00 |  3 10
+large array, centre
+  Network + 10                  without the term                           0.836 | 0.955 | 0.907 0.669 | 0.114 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.722 0.820 | 0.100 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.722 0.820 | 0.100 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.966 | 0.996 | 0.647 0.866 | 0.097 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.539 | 0.763 | 0.553 0.538 | 0.153 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.602 0.582 | 0.127 | 0.00 |  3 11
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.602 0.582 | 0.127 | 0.00 |  3 11
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.605 | 0.822 | 0.609 0.597 | 0.122 | 0.00 |  3 11
+  Physics, kit                  without the term                           0.388 | 0.820 | 0.282 0.503 | 0.071 | 0.04 | 20 33
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.201 0.416 | 0.065 | 0.00 | 22 45
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.201 0.416 | 0.065 | 0.00 | 22 45
+  Physics, kit                  density correction, strength 0.63 assumed  0.287 | 0.788 | 0.183 0.385 | 0.063 | 0.00 | 22 48
+  Network + 10                  term in the model                          0.978 | 0.999 | 0.723 0.820 | 0.100 | 0.01 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.967 | 0.996 | 0.655 0.867 | 0.097 | 0.01 |  0  0
+  One uniform dose, tuned again level 3.3                                  0.567 | 0.831 | 0.573 0.552 | 0.126 | 0.00 |  5 13
+large array, corner
+  Network + 10                  without the term                           0.952 | 0.997 | 0.819 0.793 | 0.028 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.744 0.835 | 0.027 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.744 0.835 | 0.027 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.977 | 0.999 | 0.728 0.849 | 0.027 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.578 | 0.808 | 0.593 0.573 | 0.038 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.587 | 0.036 | 0.00 |  3  6
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.587 | 0.036 | 0.00 |  3  6
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.596 | 0.813 | 0.601 0.590 | 0.036 | 0.00 |  3  5
+  Physics, kit                  without the term                           0.310 | 0.799 | 0.244 0.441 | 0.018 | 0.04 | 22 49
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.209 0.408 | 0.017 | 0.00 | 22 53
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.209 0.408 | 0.017 | 0.00 | 22 53
+  Physics, kit                  density correction, strength 0.63 assumed  0.295 | 0.793 | 0.203 0.398 | 0.017 | 0.00 | 22 54
+  Network + 10                  term in the model                          0.980 | 0.999 | 0.740 0.833 | 0.028 | 0.11 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.724 0.847 | 0.027 | 0.09 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.581 | 0.810 | 0.593 0.572 | 0.037 | 0.00 |  3  8
+  Network + 10                  planned for the centre                     0.846 | 0.974 | 0.504 0.935 | 0.025 | 0.00 |  0  5
+  One uniform dose (4)          planned for the centre                     0.626 | 0.832 | 0.616 0.625 | 0.032 | 0.00 |  3 11
+  Physics, kit                  planned for the centre                     0.263 | 0.778 | 0.147 0.331 | 0.016 | 0.00 | 22 54
+half of the surroundings exposed at dose 1
+  Network + 10                  without the term                           0.592 | 0.849 | 0.737 0.543 | 0.255 | 0.20 |  0 12
+  Network + 10                  density correction                         0.976 | 0.999 | 0.634 0.786 | 0.255 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.634 0.786 | 0.255 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.813 | 0.957 | 0.391 0.931 | 0.255 | 0.00 |  0  8
+  One uniform dose (4)          without the term                           0.533 | 0.728 | 0.570 0.504 | 0.255 | 1.00 |  0  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.580 | 0.255 | 0.00 |  3 10
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.580 | 0.255 | 0.00 |  3 10
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.600 | 0.831 | 0.592 0.592 | 0.255 | 0.00 |  3 10
+  Physics, kit                  without the term                           0.622 | 0.956 | 0.473 0.689 | 0.255 | 0.04 |  7 20
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.180 0.455 | 0.255 | 0.00 | 22 48
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.180 0.455 | 0.255 | 0.00 | 22 48
+  Physics, kit                  density correction, strength 0.63 assumed  0.248 | 0.758 | 0.099 0.336 | 0.255 | 0.00 | 22 52
+  Network + 10                  term in the model                          0.973 | 0.997 | 0.643 0.786 | 0.255 | 0.00 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.845 | 0.957 | 0.397 0.930 | 0.255 | 0.00 |  0  0
+  One uniform dose, tuned again level 2.9                                  0.594 | 0.821 | 0.594 0.588 | 0.255 | 0.00 |  3 10
+field alone, dose scale from a large pad
+  Network + 10                  without the term                           0.203 | 0.763 | 0.124 0.293 | 0.000 | 0.20 | 31 49
+  Network + 10                  density correction                         0.295 | 0.802 | 0.184 0.493 | 0.000 | 0.77 | 20 47
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.77 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.329 | 0.804 | 0.189 0.517 | 0.000 | 0.80 | 18 46
+  One uniform dose (4)          without the term                           0.576 | 0.948 | 0.492 0.581 | 0.000 | 1.00 | 12  0
+  One uniform dose (4)          density correction                         0.576 | 0.948 | 0.492 0.581 | 0.000 | 1.00 | 12  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3 34
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.576 | 0.948 | 0.492 0.581 | 0.000 | 1.00 | 12  0
+  Physics, kit                  without the term                           0.015 | 0.069 | 0.000 0.059 | 0.000 | 0.04 | 55 49
+  Physics, kit                  density correction                         0.194 | 0.774 | 0.084 0.275 | 0.000 | 0.23 | 26 49
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.23 | 22 49
+  Physics, kit                  density correction, strength 0.63 assumed  0.240 | 0.797 | 0.106 0.312 | 0.000 | 0.28 | 25 49
+  Network + 10                  term in the model                          0.606 | 0.920 | 0.315 0.950 | 0.000 | 0.80 |  1 25
+  Network + 10                  term in the model, strength 0.63 assumed   0.669 | 0.926 | 0.382 0.932 | 0.000 | 0.83 |  0 18
+  One uniform dose, tuned again level 4.0                                  0.576 | 0.948 | 0.492 0.581 | 0.000 | 1.00 | 12  0
+
+===== eta 0.63: mean IoU, 60 new patterns | 20 bowties | new patterns with gain 10 % low, 10 % high | background | points at the dose limit / target points | patterns below 0.05, and below uniform 4 without the term
+no long-range term (the kit)
+  Network + 10                  without the term                           0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  One uniform dose (4)          without the term                           0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  Physics, kit                  without the term                           0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Network + 10                  term in the model                          0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.594 | 0.820 | 0.598 0.590 | 0.000 | 0.00 |  3 10
+field alone
+  Network + 10                  without the term                           0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  One uniform dose (4)          without the term                           0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  Physics, kit                  without the term                           0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Network + 10                  term in the model                          0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.594 | 0.820 | 0.598 0.590 | 0.000 | 0.00 |  3 10
+large array, centre
+  Network + 10                  without the term                           0.796 | 0.945 | 0.884 0.639 | 0.140 | 0.20 |  0  1
+  Network + 10                  density correction                         0.976 | 0.999 | 0.715 0.816 | 0.120 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.715 0.816 | 0.120 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.715 0.816 | 0.120 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.530 | 0.752 | 0.540 0.527 | 0.189 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.602 0.581 | 0.151 | 0.00 |  3 11
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.602 0.581 | 0.151 | 0.00 |  3 11
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.602 0.581 | 0.151 | 0.00 |  3 11
+  Physics, kit                  without the term                           0.411 | 0.827 | 0.294 0.524 | 0.087 | 0.04 | 20 29
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.198 0.418 | 0.078 | 0.00 | 22 45
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.198 0.418 | 0.078 | 0.00 | 22 45
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.198 0.418 | 0.078 | 0.00 | 22 45
+  Network + 10                  term in the model                          0.978 | 0.999 | 0.717 0.817 | 0.120 | 0.01 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.978 | 0.999 | 0.717 0.817 | 0.120 | 0.01 |  0  0
+  One uniform dose, tuned again level 3.3                                  0.559 | 0.829 | 0.570 0.538 | 0.156 | 0.00 |  5 11
+large array, corner
+  Network + 10                  without the term                           0.945 | 0.996 | 0.836 0.783 | 0.035 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.742 0.834 | 0.034 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.742 0.834 | 0.034 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.742 0.834 | 0.034 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.574 | 0.807 | 0.591 0.569 | 0.047 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.587 | 0.044 | 0.00 |  3  7
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.587 | 0.044 | 0.00 |  3  7
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.587 | 0.044 | 0.00 |  3  7
+  Physics, kit                  without the term                           0.313 | 0.800 | 0.252 0.448 | 0.022 | 0.04 | 22 47
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.208 0.409 | 0.021 | 0.00 | 22 52
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.208 0.409 | 0.021 | 0.00 | 22 52
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.208 0.409 | 0.021 | 0.00 | 22 52
+  Network + 10                  term in the model                          0.980 | 0.999 | 0.739 0.832 | 0.034 | 0.09 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.980 | 0.999 | 0.739 0.832 | 0.034 | 0.09 |  0  0
+  One uniform dose, tuned again level 3.8                                  0.584 | 0.815 | 0.589 0.573 | 0.045 | 0.00 |  3 11
+  Network + 10                  planned for the centre                     0.802 | 0.959 | 0.456 0.934 | 0.030 | 0.00 |  0  9
+  One uniform dose (4)          planned for the centre                     0.629 | 0.836 | 0.616 0.631 | 0.038 | 0.00 |  3 12
+  Physics, kit                  planned for the centre                     0.253 | 0.773 | 0.128 0.321 | 0.020 | 0.00 | 22 54
+half of the surroundings exposed at dose 1
+  Network + 10                  without the term                           0.559 | 0.813 | 0.652 0.506 | 0.315 | 0.20 |  0 16
+  Network + 10                  density correction                         0.976 | 0.999 | 0.611 0.751 | 0.315 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.611 0.751 | 0.315 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.611 0.751 | 0.315 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.514 | 0.719 | 0.548 0.490 | 0.315 | 1.00 |  0  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.595 0.574 | 0.315 | 0.00 |  3  9
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.595 0.574 | 0.315 | 0.00 |  3  9
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.595 0.574 | 0.315 | 0.00 |  3  9
+  Physics, kit                  without the term                           0.673 | 0.967 | 0.567 0.698 | 0.315 | 0.04 |  4 13
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.171 0.464 | 0.315 | 0.00 | 22 44
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.171 0.464 | 0.315 | 0.00 | 22 44
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.171 0.464 | 0.315 | 0.00 | 22 44
+  Network + 10                  term in the model                          0.970 | 0.997 | 0.623 0.753 | 0.315 | 0.00 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.970 | 0.997 | 0.623 0.753 | 0.315 | 0.00 |  0  0
+  One uniform dose, tuned again level 2.7                                  0.596 | 0.815 | 0.595 0.581 | 0.315 | 0.00 |  3  9
+field alone, dose scale from a large pad
+  Network + 10                  without the term                           0.154 | 0.719 | 0.084 0.212 | 0.000 | 0.20 | 35 48
+  Network + 10                  density correction                         0.215 | 0.773 | 0.148 0.380 | 0.000 | 0.80 | 27 46
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.80 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.215 | 0.773 | 0.148 0.380 | 0.000 | 0.80 | 27 46
+  One uniform dose (4)          without the term                           0.509 | 0.947 | 0.419 0.578 | 0.000 | 1.00 | 13  0
+  One uniform dose (4)          density correction                         0.509 | 0.947 | 0.419 0.578 | 0.000 | 1.00 | 13  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3 26
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.509 | 0.947 | 0.419 0.578 | 0.000 | 1.00 | 13  0
+  Physics, kit                  without the term                           0.001 | 0.000 | 0.000 0.018 | 0.000 | 0.04 | 60 48
+  Physics, kit                  density correction                         0.123 | 0.763 | 0.067 0.251 | 0.000 | 0.28 | 36 48
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.28 | 22 45
+  Physics, kit                  density correction, strength 0.63 assumed  0.123 | 0.763 | 0.067 0.251 | 0.000 | 0.28 | 36 48
+  Network + 10                  term in the model                          0.432 | 0.834 | 0.215 0.742 | 0.000 | 0.83 | 10 35
+  Network + 10                  term in the model, strength 0.63 assumed   0.432 | 0.834 | 0.215 0.742 | 0.000 | 0.83 | 10 35
+  One uniform dose, tuned again level 4.0                                  0.509 | 0.947 | 0.419 0.578 | 0.000 | 1.00 | 13  0
+
+===== eta 0.75: mean IoU, 60 new patterns | 20 bowties | new patterns with gain 10 % low, 10 % high | background | points at the dose limit / target points | patterns below 0.05, and below uniform 4 without the term
+no long-range term (the kit)
+  Network + 10                  without the term                           0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  One uniform dose (4)          without the term                           0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  Physics, kit                  without the term                           0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Network + 10                  term in the model                          0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.594 | 0.820 | 0.598 0.590 | 0.000 | 0.00 |  3 10
+field alone
+  Network + 10                  without the term                           0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.20 |  0  0
+  One uniform dose (4)          without the term                           0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3  0
+  Physics, kit                  without the term                           0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Physics, kit                  density correction, strength 0.63 assumed  0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.04 | 22 55
+  Network + 10                  term in the model                          0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.981 | 0.999 | 0.744 0.838 | 0.000 | 0.30 |  0  0
+  One uniform dose, tuned again level 3.9                                  0.594 | 0.820 | 0.598 0.590 | 0.000 | 0.00 |  3 10
+large array, centre
+  Network + 10                  without the term                           0.755 | 0.938 | 0.861 0.614 | 0.167 | 0.20 |  0  2
+  Network + 10                  density correction                         0.976 | 0.999 | 0.707 0.813 | 0.139 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.707 0.813 | 0.139 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.955 | 0.997 | 0.777 0.777 | 0.143 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.518 | 0.747 | 0.527 0.513 | 0.225 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.602 0.580 | 0.173 | 0.00 |  3 11
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.602 0.580 | 0.173 | 0.00 |  3 11
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.579 | 0.808 | 0.596 0.567 | 0.179 | 0.00 |  3 11
+  Physics, kit                  without the term                           0.436 | 0.834 | 0.308 0.540 | 0.104 | 0.04 | 19 29
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.196 0.420 | 0.092 | 0.00 | 22 43
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.196 0.420 | 0.092 | 0.00 | 22 43
+  Physics, kit                  density correction, strength 0.63 assumed  0.309 | 0.798 | 0.224 0.452 | 0.093 | 0.00 | 22 40
+  Network + 10                  term in the model                          0.977 | 0.999 | 0.711 0.813 | 0.139 | 0.00 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.956 | 0.998 | 0.776 0.777 | 0.142 | 0.01 |  0  0
+  One uniform dose, tuned again level 3.1                                  0.549 | 0.835 | 0.558 0.539 | 0.175 | 0.00 |  9  8
+large array, corner
+  Network + 10                  without the term                           0.938 | 0.994 | 0.852 0.773 | 0.042 | 0.20 |  0  0
+  Network + 10                  density correction                         0.976 | 0.999 | 0.741 0.832 | 0.040 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.741 0.832 | 0.040 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.974 | 0.999 | 0.757 0.821 | 0.040 | 0.00 |  0  0
+  One uniform dose (4)          without the term                           0.571 | 0.806 | 0.589 0.565 | 0.056 | 1.00 |  3  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.600 0.586 | 0.052 | 0.00 |  3  7
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.600 0.586 | 0.052 | 0.00 |  3  7
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.590 | 0.810 | 0.598 0.583 | 0.053 | 0.00 |  3  6
+  Physics, kit                  without the term                           0.317 | 0.802 | 0.255 0.453 | 0.026 | 0.04 | 22 47
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.208 0.409 | 0.025 | 0.00 | 22 51
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.208 0.409 | 0.025 | 0.00 | 22 51
+  Physics, kit                  density correction, strength 0.63 assumed  0.302 | 0.795 | 0.216 0.415 | 0.025 | 0.00 | 22 51
+  Network + 10                  term in the model                          0.980 | 0.999 | 0.738 0.831 | 0.040 | 0.07 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.978 | 0.999 | 0.753 0.818 | 0.040 | 0.09 |  0  0
+  One uniform dose, tuned again level 3.5                                  0.589 | 0.832 | 0.587 0.576 | 0.049 | 0.00 |  4 12
+  Network + 10                  planned for the centre                     0.752 | 0.955 | 0.424 0.925 | 0.035 | 0.00 |  2 11
+  One uniform dose (4)          planned for the centre                     0.630 | 0.834 | 0.617 0.639 | 0.043 | 0.00 |  3 14
+  Physics, kit                  planned for the centre                     0.238 | 0.768 | 0.111 0.305 | 0.023 | 0.00 | 22 53
+half of the surroundings exposed at dose 1
+  Network + 10                  without the term                           0.526 | 0.795 | 0.587 0.468 | 0.375 | 0.20 |  0 20
+  Network + 10                  density correction                         0.976 | 0.999 | 0.557 0.735 | 0.375 | 0.00 |  0  0
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.557 0.735 | 0.375 | 0.00 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.848 | 0.956 | 0.860 0.637 | 0.375 | 0.00 |  0  2
+  One uniform dose (4)          without the term                           0.496 | 0.700 | 0.528 0.456 | 0.375 | 1.00 |  0  0
+  One uniform dose (4)          density correction                         0.593 | 0.812 | 0.594 0.570 | 0.375 | 0.00 |  3  7
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.594 0.570 | 0.375 | 0.00 |  3  7
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.587 | 0.803 | 0.599 0.541 | 0.375 | 0.00 |  3  5
+  Physics, kit                  without the term                           0.691 | 0.946 | 0.631 0.687 | 0.375 | 0.04 |  3  9
+  Physics, kit                  density correction                         0.298 | 0.794 | 0.161 0.475 | 0.375 | 0.00 | 22 42
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.161 0.475 | 0.375 | 0.00 | 22 42
+  Physics, kit                  density correction, strength 0.63 assumed  0.397 | 0.840 | 0.257 0.582 | 0.375 | 0.00 | 20 30
+  Network + 10                  term in the model                          0.967 | 0.996 | 0.583 0.736 | 0.375 | 0.00 |  0  0
+  Network + 10                  term in the model, strength 0.63 assumed   0.853 | 0.959 | 0.880 0.626 | 0.375 | 0.00 |  0  2
+  One uniform dose, tuned again level 2.5                                  0.593 | 0.812 | 0.594 0.570 | 0.375 | 0.00 |  3  7
+field alone, dose scale from a large pad
+  Network + 10                  without the term                           0.094 | 0.671 | 0.055 0.166 | 0.000 | 0.20 | 38 45
+  Network + 10                  density correction                         0.173 | 0.751 | 0.106 0.257 | 0.000 | 0.82 | 32 40
+  Network + 10                  density correction, no dose limit          0.976 | 0.999 | 0.751 0.840 | 0.000 | 0.82 |  0  0
+  Network + 10                  density correction, strength 0.63 assumed  0.170 | 0.747 | 0.104 0.247 | 0.000 | 0.80 | 32 42
+  One uniform dose (4)          without the term                           0.445 | 0.955 | 0.341 0.529 | 0.000 | 1.00 | 16  0
+  One uniform dose (4)          density correction                         0.445 | 0.955 | 0.341 0.529 | 0.000 | 1.00 | 16  0
+  One uniform dose (4)          density correction, no dose limit          0.593 | 0.812 | 0.599 0.588 | 0.000 | 1.00 |  3 25
+  One uniform dose (4)          density correction, strength 0.63 assumed  0.445 | 0.955 | 0.341 0.529 | 0.000 | 1.00 | 16  0
+  Physics, kit                  without the term                           0.000 | 0.000 | 0.000 0.004 | 0.000 | 0.04 | 60 45
+  Physics, kit                  density correction                         0.094 | 0.746 | 0.044 0.229 | 0.000 | 0.35 | 39 45
+  Physics, kit                  density correction, no dose limit          0.298 | 0.794 | 0.213 0.404 | 0.000 | 0.35 | 22 37
+  Physics, kit                  density correction, strength 0.63 assumed  0.077 | 0.706 | 0.038 0.165 | 0.000 | 0.28 | 43 45
+  Network + 10                  term in the model                          0.321 | 0.796 | 0.159 0.499 | 0.000 | 0.87 | 19 33
+  Network + 10                  term in the model, strength 0.63 assumed   0.261 | 0.794 | 0.156 0.486 | 0.000 | 0.83 | 22 36
+  One uniform dose, tuned again level 4.0                                  0.445 | 0.955 | 0.341 0.529 | 0.000 | 1.00 | 16  0
+Halo of the neighbouring fields in the array, left out: at most 0.005 of the threshold on a target; with it the plan without any long-range term scores 0.976

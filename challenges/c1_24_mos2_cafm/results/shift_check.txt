@@ -1,0 +1,28 @@
+series 1 defect 1 strong negative (-2.0 to -1.7 V)  : x  58.62 (first 58.62, last 58.62)  y  52.91  in 2 scans, 1486 to 1502 s
+series 1 defect 2 strong negative (-2.0 to -1.7 V)  : x  25.31 (first 25.40, last 25.31)  y  25.57  in 4 scans, 1449 to 1502 s
+series 1 defect 1 weak negative (-0.7 to -0.3 V)    : x  55.26 (first 55.26, last 55.26)  y  54.20  in 6 scans, 855 to 945 s
+series 1 defect 2 weak negative (-0.7 to -0.3 V)    : x  22.94 (first 22.95, last 22.93)  y  27.06  in 4 scans, 855 to 908 s
+series 1 defect 1 +0.5 to +2 V                      : x  56.73 (first 57.61, last 55.93)  y  55.69  in 32 scans, 0 to 574 s
+series 1 defect 2 +0.5 to +2 V                      : x  24.04 (first 25.27, last 23.12)  y  28.22  in 31 scans, 0 to 557 s
+series 2 defect 1 strong negative (-2.0 to -1.7 V)  : x  58.19 (first 58.29, last 57.95)  y  52.62  in 7 scans, 1597 to 1708 s
+series 2 defect 2 strong negative (-2.0 to -1.7 V)  : x  24.57 (first 24.57, last 24.43)  y  25.06  in 8 scans, 1597 to 1725 s
+series 2 defect 1 weak negative (-0.7 to -0.3 V)    : x  53.28 (first 53.25, last 52.91)  y  51.57  in 10 scans, 2080 to 2245 s
+series 2 defect 2 weak negative (-0.7 to -0.3 V)    : x  20.72 (first 20.91, last 20.58)  y  24.08  in 8 scans, 2117 to 2245 s
+series 2 defect 1 +0.5 to +2 V                      : x  52.81 (first 53.25, last 52.57)  y  50.65  in 30 scans, 2526 to 3099 s
+series 2 defect 2 +0.5 to +2 V                      : x  20.44 (first 20.57, last 20.58)  y  23.48  in 29 scans, 2526 to 3099 s
+distance in x between the defects, series 1, strong negative: 33.28 +- 0.03 nm (2 scans)
+distance in x between the defects, series 2, strong negative: 33.60 +- 0.14 nm (7 scans)
+distance in x between the defects, series 1, weak negative: 32.32 +- 0.07 nm (4 scans)
+distance in x between the defects, series 2, weak negative: 32.57 +- 0.30 nm (8 scans)
+distance in x between the defects, series 1, +0.5 to +2 V: 32.72 +- 0.31 nm (31 scans)
+distance in x between the defects, series 2, +0.5 to +2 V: 32.36 +- 0.24 nm (29 scans)
+defect 1, strong negative bias, distance in x from a smooth drift: 4.11 nm (range 3.88 to 4.27, 9 scans); at -2.0 V 4.17, at -1.7 or -1.8 V 4.00
+defect 1, strong negative bias, distance in y from a smooth drift: 0.03 nm (range -0.12 to 0.44, 9 scans); at -2.0 V -0.05, at -1.7 or -1.8 V 0.18
+defect 2, strong negative bias, distance in x from a smooth drift: 3.11 nm (range 2.80 to 3.47, 12 scans); at -2.0 V 3.18, at -1.7 or -1.8 V 2.88
+defect 2, strong negative bias, distance in y from a smooth drift: -0.22 nm (range -0.77 to 0.49, 12 scans); at -2.0 V -0.20, at -1.7 or -1.8 V 0.04
+defect 1, series 2, x at +1.8 to +2 V minus x at +0.5 to +1 V: -0.44 nm
+defect 2, series 2, x at +1.8 to +2 V minus x at +0.5 to +1 V: 0.01 nm
+trace minus retrace, defect 2, series 1, strong negative: 0.10 +- 0.09 nm (4 scans)
+trace minus retrace, defect 2, series 1, weak negative: -0.12 +- 0.23 nm (4 scans)
+trace minus retrace, defect 2, series 2, strong negative: 0.21 +- 0.07 nm (8 scans)
+trace minus retrace, defect 2, series 2, weak negative: -0.51 +- 0.45 nm (8 scans)

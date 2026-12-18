@@ -1,0 +1,48 @@
+TRUTH start: euc -28.51 um, tilt [4.40599343049343, -1.3926096066263134]
+  27.1 s  beam centred at 8.3 kx (radius 2423 nm at intensity 0.58)
+  83.8 s  defocus -28427 nm (picture moves 0.0040 nm per nm at 2 mrad; expected 0.0040)
+ 124.8 s  defocus -227 nm (picture moves 0.0081 nm per nm at 4 mrad; expected 0.0080)
+ 168.3 s  defocus 49 nm (picture moves 0.0081 nm per nm at 4 mrad; expected 0.0080)
+ 235.5 s  rotation centre: beam tilt off the axis 6.39 -> 0.13 mrad
+   TRUTH eucentric: euc 0.145 um, defocus 148 nm (Scherzer -61), beam tilt off axis 0.07 mrad
+ 252.8 s  stage response (picture nm per stage nm): [[-0.111, -0.86], [-1.032, -0.016]]
+ 257.1 s  search: 48 objects; target of 17 nm at (-152, 327) nm
+ 268.5 s  target 10 nm from the centre at 28.5 kx (10 um under focus)
+ 293.4 s  particle 3 nm from the centre
+   TRUTH target: object {'a': 14.351} at 0.004 of the field
+ 321.0 s  condenser stigmator: disc 651 x 158 nm -> 410 x 400 nm
+ 343.2 s  condenser stigmator: disc 125 x 116 nm -> 120 x 120 nm
+ 356.0 s  crossover at intensity 0.4786; 87 nm of radius per 0.01
+ 358.6 s  nano-beam: 18 x 18 nm, 0.1 nm from the centre
+ 383.7 s  nano-beam: 18 x 18 nm, 0.1 nm from the centre
+ 385.4 s  pattern: 0.0105 nA, camera length 235 mm, 85 mrad across, at most 2.3e+04 e/px/s, 0.68 s in 18 frames
+ 387.1 s  pattern 0 at alpha 0.05 beta -0.03: [001] is 54.2 mrad from the beam (-54.1, -1.8), t 14 nm, match 1.00, 30 spots
+   TRUTH pattern: beam r 18 nm, 1 nm from a 14 nm cube (next -1 nm); model two-beam (mesoscale); true tilt (-53.3, 1.6) = 53.4 mrad; nearest zone [0, 0, -1] at 53.3 mrad; stage 0.05 -0.03
+ 402.8 s  nano-beam: 18 x 18 nm, 0.2 nm from the centre
+ 404.6 s  pattern: 0.0104 nA, camera length 235 mm, 85 mrad across, at most 2.3e+04 e/px/s, 0.67 s in 18 frames
+ 406.1 s  pattern 1 at alpha 1.55 beta -0.03: [001] is 57.8 mrad from the beam (-52.5, 24.3), t 15 nm, match 0.99, 31 spots
+   TRUTH pattern: beam r 18 nm, 4 nm from a 14 nm cube (next -1 nm); model two-beam (mesoscale); true tilt (-53.7, -24.6) = 59.1 mrad; nearest zone [0, 0, -1] at 59.0 mrad; stage 1.55 -0.05
+ 424.7 s  nano-beam: 18 x 18 nm, 0.2 nm from the centre
+ 426.2 s  pattern: 0.0104 nA, camera length 235 mm, 85 mrad across, at most 2.3e+04 e/px/s, 0.68 s in 18 frames
+ 427.4 s  pattern 2 at alpha 1.55 beta 1.47: [001] is 37.2 mrad from the beam (-28.3, 24.2), t 14 nm, match 1.00, 27 spots
+   TRUTH pattern: beam r 18 nm, 2 nm from a 14 nm cube (next -1 nm); model two-beam (mesoscale); true tilt (-27.1, -23.2) = 35.7 mrad; nearest zone [0, 0, -1] at 35.7 mrad; stage 1.47 1.47
+ 451.6 s  nano-beam: 18 x 18 nm, 0.2 nm from the centre
+ 453.0 s  pattern: 0.0105 nA, camera length 235 mm, 85 mrad across, at most 2.4e+04 e/px/s, 0.67 s in 18 frames
+ 453.6 s  pattern 3 at alpha 0.16 beta 3.32: [001] is 5.3 mrad from the beam (5.2, -0.5), t 14 nm, match 1.00, 26 spots
+   TRUTH pattern: beam r 18 nm, 2 nm from a 14 nm cube (next -1 nm); model two-beam (mesoscale); true tilt (5.2, 0.6) = 5.2 mrad; nearest zone [0, 0, -1] at 5.2 mrad; stage 0.11 3.32
+ 463.6 s  nano-beam: 18 x 18 nm, 0.2 nm from the centre
+ 464.6 s  pattern: 0.0105 nA, camera length 235 mm, 85 mrad across, at most 2.3e+04 e/px/s, 0.67 s in 18 frames
+ 465.0 s  pattern 4 at alpha 0.19 beta 3.02: [001] is 1.0 mrad from the beam (-1.0, 0.1), t 15 nm, match 1.00, 29 spots
+   TRUTH pattern: beam r 18 nm, 3 nm from a 14 nm cube (next -1 nm); model two-beam (mesoscale); true tilt (-1.0, -0.0) = 1.0 mrad; nearest zone [0, 0, -1] at 1.0 mrad; stage 0.14 2.97
+ 475.0 s  nano-beam: 18 x 18 nm, 0.2 nm from the centre
+ 475.9 s  pattern: 0.0105 nA, camera length 235 mm, 85 mrad across, at most 2.4e+04 e/px/s, 0.67 s in 18 frames
+ 476.3 s  pattern 5 at alpha 0.18 beta 3.08: [001] is 0.5 mrad from the beam (0.0, 0.5), t 15 nm, match 1.00, 32 spots
+   TRUTH pattern: beam r 18 nm, 3 nm from a 14 nm cube (next -1 nm); model two-beam (mesoscale); true tilt (-0.0, -0.4) = 0.4 mrad; nearest zone [0, 0, -1] at 0.4 mrad; stage 0.16 3.03
+ 483.9 s  particle 2.7 nm from the centre before HRTEM
+ 487.1 s  beam condensed to 151 x 150 nm
+ 490.2 s  the beam walks 108 and 110 nm per mrad of beam tilt along x and y
+ 540.2 s  focus: defocus 138 nm, moved to -61 nm
+   TRUTH focus: euc 0.145 um, defocus -57 nm (Scherzer -61), beam tilt off axis 0.07 mrad
+ 558.1 s  beam condensed to 90 x 89 nm
+ 618.2 s  HRTEM: 2 images at 660 kx, pixel 0.0874 nm
+{"sample": "MgO_small_cubes", "found": true, "centre_offset_fraction": 0.14060436516377728, "misorientation_mrad": 0.4145463152300654, "zone_axis": [0, 0, -1], "alpha_deg": 0.16279878408909043, "beta_deg": 3.026568139964492, "n_images": 2, "defocus_error_nm": 9.9, "focus": 0.901, "overexposed_frames": 0, "damage_risk_frames": 0, "camera": 1.0, "seconds": 618.2, "score": 0.6426842551021333}

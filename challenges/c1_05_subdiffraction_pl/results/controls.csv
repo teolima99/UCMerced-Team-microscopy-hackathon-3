@@ -1,0 +1,61 @@
+case,mean,height,topography
+true pair,-0.272,0.375,0.578
+AFM flipped left-right,-0.272,-0.299,-0.424
+AFM flipped up-down,-0.272,-0.33,-0.292
+AFM rotated 180,-0.272,-0.161,-0.166
+wrong place row 24 col 16 turn 95 overlap 0.00,-0.04,-0.06,-0.251
+wrong place row 24 col 24 turn 95 overlap 0.00,-0.386,-0.445,-0.911
+wrong place row 24 col 32 turn 95 overlap 0.07,-0.235,-0.595,-0.659
+wrong place row 24 col 40 turn 95 overlap 0.25,-0.307,-0.374,-0.599
+wrong place row 24 col 64 turn 95 overlap 0.20,-0.157,-0.164,-0.37
+wrong place row 24 col 72 turn 95 overlap 0.04,-0.171,-0.222,-0.398
+wrong place row 32 col 16 turn 95 overlap 0.00,-0.042,0.005,-0.094
+wrong place row 32 col 24 turn 95 overlap 0.00,-0.378,-0.461,-0.736
+wrong place row 32 col 32 turn 95 overlap 0.13,-0.175,-0.376,-0.399
+wrong place row 32 col 72 turn 95 overlap 0.03,-0.331,-0.368,-0.399
+wrong place row 40 col 16 turn 95 overlap 0.00,-0.045,-0.281,-0.424
+wrong place row 40 col 24 turn 95 overlap 0.00,-0.266,-0.444,-0.536
+wrong place row 40 col 32 turn 95 overlap 0.17,-0.227,-0.33,-0.366
+wrong place row 40 col 72 turn 95 overlap 0.00,-0.339,-0.367,-0.486
+wrong place row 48 col 16 turn 95 overlap 0.00,-0.025,-0.084,-0.181
+wrong place row 48 col 24 turn 95 overlap 0.00,-0.291,-0.437,-0.369
+wrong place row 48 col 32 turn 95 overlap 0.20,-0.252,-0.25,-0.143
+wrong place row 48 col 72 turn 95 overlap 0.00,-0.028,-0.064,-0.192
+wrong place row 56 col 16 turn 95 overlap 0.00,-0.108,-0.182,-0.226
+wrong place row 56 col 24 turn 95 overlap 0.00,-0.509,-0.638,-1.091
+wrong place row 56 col 32 turn 95 overlap 0.18,-0.375,-0.533,-0.744
+wrong place row 56 col 64 turn 95 overlap 0.24,-0.345,-0.498,-0.72
+wrong place row 56 col 72 turn 95 overlap 0.00,-0.031,-0.097,-0.13
+wrong place row 64 col 16 turn 95 overlap 0.00,-0.099,-0.122,-0.125
+wrong place row 64 col 24 turn 95 overlap 0.00,-0.544,-0.605,-1.25
+wrong place row 64 col 32 turn 95 overlap 0.14,-0.511,-0.533,-0.778
+wrong place row 64 col 64 turn 95 overlap 0.15,-0.566,-0.677,-1.287
+wrong place row 64 col 72 turn 95 overlap 0.00,-0.343,-0.588,-0.565
+wrong place row 24 col 16 turn 275 overlap 0.00,-0.04,-0.127,-0.293
+wrong place row 24 col 24 turn 275 overlap 0.00,-0.386,-0.529,-0.939
+wrong place row 24 col 32 turn 275 overlap 0.07,-0.235,-0.388,-0.739
+wrong place row 24 col 40 turn 275 overlap 0.25,-0.307,-0.467,-0.69
+wrong place row 24 col 64 turn 275 overlap 0.20,-0.157,-0.145,-0.232
+wrong place row 24 col 72 turn 275 overlap 0.04,-0.171,-0.248,-0.195
+wrong place row 32 col 16 turn 275 overlap 0.00,-0.042,0.111,0.039
+wrong place row 32 col 24 turn 275 overlap 0.00,-0.378,-0.463,-0.893
+wrong place row 32 col 32 turn 275 overlap 0.13,-0.175,-0.399,-0.619
+wrong place row 32 col 72 turn 275 overlap 0.03,-0.331,-0.381,-0.455
+wrong place row 40 col 16 turn 275 overlap 0.00,-0.045,-0.14,-0.164
+wrong place row 40 col 24 turn 275 overlap 0.00,-0.266,-0.518,-0.759
+wrong place row 40 col 32 turn 275 overlap 0.17,-0.227,-0.32,-0.206
+wrong place row 40 col 72 turn 275 overlap 0.00,-0.339,-0.38,-0.842
+wrong place row 48 col 16 turn 275 overlap 0.00,-0.025,-0.074,0.011
+wrong place row 48 col 24 turn 275 overlap 0.00,-0.291,-0.413,-0.281
+wrong place row 48 col 32 turn 275 overlap 0.20,-0.252,-0.016,-0.051
+wrong place row 48 col 72 turn 275 overlap 0.00,-0.028,-0.036,-0.18
+wrong place row 56 col 16 turn 275 overlap 0.00,-0.108,-0.133,-0.086
+wrong place row 56 col 24 turn 275 overlap 0.00,-0.509,-0.573,-0.883
+wrong place row 56 col 32 turn 275 overlap 0.18,-0.375,-0.372,-0.209
+wrong place row 56 col 64 turn 275 overlap 0.24,-0.345,-0.438,-0.743
+wrong place row 56 col 72 turn 275 overlap 0.00,-0.031,-0.082,-0.074
+wrong place row 64 col 16 turn 275 overlap 0.00,-0.099,-0.124,-0.221
+wrong place row 64 col 24 turn 275 overlap 0.00,-0.544,-0.486,-0.354
+wrong place row 64 col 32 turn 275 overlap 0.14,-0.511,-0.507,-0.616
+wrong place row 64 col 64 turn 275 overlap 0.15,-0.566,-0.461,-0.528
+wrong place row 64 col 72 turn 275 overlap 0.00,-0.343,-0.42,-0.221

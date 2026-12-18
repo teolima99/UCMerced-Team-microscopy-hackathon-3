@@ -1,0 +1,19 @@
+
+assumed error 0.10 Hz, 6 functions per axis: geometric mean, ratio to spacefill [95 %]
+  spacefill       total 82.36: 1.00 [1.00, 1.00] | contrast_total 27.39: 1.00 [1.00, 1.00] | apex 7.95: 1.00 [1.00, 1.00] | bulk 83.29: 1.00 [1.00, 1.00] | df 0.41: 1.00 [1.00, 1.00] | apex coverage 0.59, total 0.71
+  adaptive        total 70.33: 0.85 [0.75, 0.97] | contrast_total 20.29: 0.74 [0.62, 0.88] | apex 7.22: 0.91 [0.85, 0.97] | bulk 70.98: 0.85 [0.75, 0.96] | df 0.52: 1.27 [1.12, 1.45] | apex coverage 0.53, total 0.61
+  noncurrent      total 77.77: 0.94 [0.87, 1.03] | contrast_total 20.17: 0.74 [0.62, 0.87] | apex 7.12: 0.89 [0.85, 0.95] | bulk 78.06: 0.94 [0.86, 1.02] | df 0.48: 1.18 [1.06, 1.30] | apex coverage 0.54, total 0.56
+  ordered         total 82.60: 1.00 [0.89, 1.13] | contrast_total 24.02: 0.88 [0.73, 1.04] | apex 7.31: 0.92 [0.87, 0.97] | bulk 82.25: 0.99 [0.88, 1.11] | df 0.25: 0.61 [0.55, 0.67] | apex coverage 0.51, total 0.63
+  planned         total 69.73: 0.85 [0.76, 0.95] | contrast_total 17.32: 0.63 [0.54, 0.74] | apex 7.22: 0.91 [0.85, 0.97] | bulk 70.89: 0.85 [0.77, 0.95] | df 0.59: 1.44 [1.26, 1.68] | apex coverage 0.52, total 0.55
+  focused chosen  total 72.93: 0.89 [0.77, 1.02] | contrast_total 24.52: 0.90 [0.75, 1.06] | apex 7.59: 0.95 [0.89, 1.02] | bulk 74.25: 0.89 [0.78, 1.01] | df 0.18: 0.45 [0.42, 0.48] | apex coverage 0.50, total 0.77
+
+assumed error 0.10 Hz, 9 functions per axis: geometric mean, ratio to spacefill [95 %]
+  spacefill       total 74.85: 1.00 [1.00, 1.00] | contrast_total 24.71: 1.00 [1.00, 1.00] | apex 7.82: 1.00 [1.00, 1.00] | bulk 76.70: 1.00 [1.00, 1.00] | df 0.90: 1.00 [1.00, 1.00] | apex coverage 0.93, total 0.75
+  adaptive        total 79.38: 1.06 [0.96, 1.18] | contrast_total 22.51: 0.91 [0.78, 1.07] | apex 6.19: 0.79 [0.72, 0.86] | bulk 79.73: 1.04 [0.95, 1.14] | df 0.97: 1.08 [1.00, 1.17] | apex coverage 0.71, total 0.67
+  noncurrent      total 77.66: 1.04 [0.95, 1.13] | contrast_total 24.06: 0.97 [0.82, 1.14] | apex 6.38: 0.82 [0.74, 0.90] | bulk 78.98: 1.03 [0.95, 1.12] | df 0.97: 1.08 [0.97, 1.20] | apex coverage 0.71, total 0.65
+  ordered         total 75.18: 1.00 [0.90, 1.11] | contrast_total 22.13: 0.90 [0.74, 1.07] | apex 7.01: 0.90 [0.85, 0.95] | bulk 76.60: 1.00 [0.90, 1.10] | df 0.68: 0.75 [0.68, 0.82] | apex coverage 0.87, total 0.70
+  planned         total 71.31: 0.95 [0.86, 1.06] | contrast_total 19.22: 0.78 [0.66, 0.91] | apex 5.74: 0.73 [0.67, 0.80] | bulk 74.02: 0.97 [0.88, 1.06] | df 1.06: 1.18 [1.08, 1.29] | apex coverage 0.73, total 0.66
+  focused chosen  total 73.75: 0.99 [0.88, 1.11] | contrast_total 26.38: 1.07 [0.89, 1.28] | apex 6.40: 0.82 [0.72, 0.91] | bulk 74.36: 0.97 [0.87, 1.08] | df 0.11: 0.13 [0.12, 0.14] | apex coverage 0.66, total 0.77
+
+trivial answers: flat total energy, contrast error 13.49 meV; no apex energy 13.31 meV
+ROBUST DONE

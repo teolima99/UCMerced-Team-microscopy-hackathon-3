@@ -1,0 +1,776 @@
+[
+ {
+  "case": "blue -> green",
+  "recipe": [
+   0,
+   0,
+   5,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 2.94,
+  "distance_of_same_recipe": 2.94,
+  "best_in_pool": 2.94,
+  "random_pick": 55.71,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   4,
+   0,
+   4,
+   2
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 2,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 7.82,
+  "distance_of_same_recipe": 7.82,
+  "best_in_pool": 6.94,
+  "random_pick": 43.13,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   0,
+   5,
+   4,
+   1
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 3,
+  "rank_among_146": 5,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 1.86,
+  "distance_of_same_recipe": 4.81,
+  "best_in_pool": 1.86,
+  "random_pick": 44.2,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   0,
+   5,
+   5,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 3,
+  "distance_of_first_choice": 1.31,
+  "distance_of_same_recipe": 1.31,
+  "best_in_pool": 1.31,
+  "random_pick": 44.63,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   5,
+   0,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 3,
+  "rank_among_146": 15,
+  "rank_without_mixing_model": 3,
+  "distance_of_first_choice": 4.97,
+  "distance_of_same_recipe": 0.43,
+  "best_in_pool": 0.43,
+  "random_pick": 48.01,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 2,
+  "rank_among_146": 11,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 1.03,
+  "distance_of_same_recipe": 4.13,
+  "best_in_pool": 1.03,
+  "random_pick": 48.07,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   0,
+   5,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 4.56,
+  "distance_of_same_recipe": 4.56,
+  "best_in_pool": 4.56,
+  "random_pick": 49.81,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> green",
+  "recipe": [
+   5,
+   0,
+   5,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 3,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 7.75,
+  "distance_of_same_recipe": 7.75,
+  "best_in_pool": 7.45,
+  "random_pick": 43.45,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> orange",
+  "recipe": [
+   0,
+   0,
+   5,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 1.69,
+  "distance_of_same_recipe": 1.69,
+  "best_in_pool": 1.69,
+  "random_pick": 55.2,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> orange",
+  "recipe": [
+   0,
+   5,
+   5,
+   0
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 4.37,
+  "distance_of_same_recipe": 4.37,
+  "best_in_pool": 4.37,
+  "random_pick": 67.52,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> orange",
+  "recipe": [
+   5,
+   0,
+   0,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 5,
+  "rank_among_146": 6,
+  "rank_without_mixing_model": 10,
+  "distance_of_first_choice": 1.76,
+  "distance_of_same_recipe": 0.94,
+  "best_in_pool": 0.85,
+  "random_pick": 9.6,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> orange",
+  "recipe": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 8,
+  "rank_among_146": 11,
+  "rank_without_mixing_model": 11,
+  "distance_of_first_choice": 0.72,
+  "distance_of_same_recipe": 1.33,
+  "best_in_pool": 0.72,
+  "random_pick": 9.82,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue -> orange",
+  "recipe": [
+   0,
+   5,
+   0,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 5.33,
+  "distance_of_same_recipe": 5.33,
+  "best_in_pool": 5.33,
+  "random_pick": 58.39,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   0,
+   0,
+   5,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 20,
+  "rank_among_146": 126,
+  "rank_without_mixing_model": 17,
+  "distance_of_first_choice": 44.88,
+  "distance_of_same_recipe": 2.94,
+  "best_in_pool": 2.94,
+  "random_pick": 51.56,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   4,
+   0,
+   4,
+   2
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 5,
+  "rank_among_146": 13,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 6.83,
+  "distance_of_same_recipe": 7.82,
+  "best_in_pool": 6.6,
+  "random_pick": 21.85,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   0,
+   5,
+   4,
+   1
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 2,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 4.81,
+  "distance_of_same_recipe": 4.81,
+  "best_in_pool": 4.81,
+  "random_pick": 58.45,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   0,
+   5,
+   5,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 1.31,
+  "distance_of_same_recipe": 1.31,
+  "best_in_pool": 1.31,
+  "random_pick": 53.72,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   5,
+   0,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 2,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 0.43,
+  "distance_of_same_recipe": 0.43,
+  "best_in_pool": 0.43,
+  "random_pick": 36.42,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 9,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 4.13,
+  "distance_of_same_recipe": 4.13,
+  "best_in_pool": 3.48,
+  "random_pick": 36.71,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   0,
+   5,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 4.56,
+  "distance_of_same_recipe": 4.56,
+  "best_in_pool": 4.56,
+  "random_pick": 67.73,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> blue",
+  "recipe": [
+   5,
+   0,
+   5,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 4,
+  "rank_among_146": 12,
+  "rank_without_mixing_model": 8,
+  "distance_of_first_choice": 8.19,
+  "distance_of_same_recipe": 7.75,
+  "best_in_pool": 5.63,
+  "random_pick": 17.45,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   0,
+   0,
+   5,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 4.19,
+  "distance_of_same_recipe": 4.19,
+  "best_in_pool": 4.19,
+  "random_pick": 53.5,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   0,
+   3,
+   2,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 3,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 5.24,
+  "distance_of_same_recipe": 5.24,
+  "best_in_pool": 5.24,
+  "random_pick": 71.95,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   0,
+   5,
+   5,
+   0
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 3.24,
+  "distance_of_same_recipe": 3.24,
+  "best_in_pool": 3.24,
+  "random_pick": 68.08,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   5,
+   0,
+   0,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 5,
+  "rank_among_146": 6,
+  "rank_without_mixing_model": 10,
+  "distance_of_first_choice": 2.16,
+  "distance_of_same_recipe": 0.99,
+  "best_in_pool": 0.54,
+  "random_pick": 9.82,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 9,
+  "rank_among_146": 14,
+  "rank_without_mixing_model": 12,
+  "distance_of_first_choice": 5.03,
+  "distance_of_same_recipe": 3.37,
+  "best_in_pool": 0.5,
+  "random_pick": 8.06,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   0,
+   5,
+   0,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 0.83,
+  "distance_of_same_recipe": 0.83,
+  "best_in_pool": 0.83,
+  "random_pick": 63.5,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "green -> orange",
+  "recipe": [
+   3,
+   2,
+   0,
+   5
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 3,
+  "rank_among_146": 7,
+  "rank_without_mixing_model": 10,
+  "distance_of_first_choice": 7.06,
+  "distance_of_same_recipe": 5.69,
+  "best_in_pool": 1.19,
+  "random_pick": 8.09,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> blue",
+  "recipe": [
+   0,
+   0,
+   5,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 3,
+  "rank_among_146": 25,
+  "rank_without_mixing_model": 4,
+  "distance_of_first_choice": 48.43,
+  "distance_of_same_recipe": 1.69,
+  "best_in_pool": 1.69,
+  "random_pick": 53.47,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> blue",
+  "recipe": [
+   0,
+   5,
+   5,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 2,
+  "rank_among_146": 4,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 3.24,
+  "distance_of_same_recipe": 4.37,
+  "best_in_pool": 1.48,
+  "random_pick": 54.77,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> blue",
+  "recipe": [
+   5,
+   0,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 0.94,
+  "distance_of_same_recipe": 0.94,
+  "best_in_pool": 0.72,
+  "random_pick": 36.27,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> blue",
+  "recipe": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 6,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 1.33,
+  "distance_of_same_recipe": 1.33,
+  "best_in_pool": 0.85,
+  "random_pick": 35.9,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> blue",
+  "recipe": [
+   0,
+   5,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 5.33,
+  "distance_of_same_recipe": 5.33,
+  "best_in_pool": 5.33,
+  "random_pick": 68.24,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   0,
+   0,
+   5,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 4.19,
+  "distance_of_same_recipe": 4.19,
+  "best_in_pool": 4.19,
+  "random_pick": 56.64,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   0,
+   3,
+   2,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 6,
+  "rank_among_146": 7,
+  "rank_without_mixing_model": 12,
+  "distance_of_first_choice": 1.43,
+  "distance_of_same_recipe": 5.24,
+  "best_in_pool": 0.87,
+  "random_pick": 51.65,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   0,
+   5,
+   5,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 3,
+  "rank_among_146": 7,
+  "rank_without_mixing_model": 7,
+  "distance_of_first_choice": 4.21,
+  "distance_of_same_recipe": 3.24,
+  "best_in_pool": 1.48,
+  "random_pick": 43.44,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   5,
+   0,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 3,
+  "rank_among_146": 15,
+  "rank_without_mixing_model": 3,
+  "distance_of_first_choice": 5.86,
+  "distance_of_same_recipe": 0.99,
+  "best_in_pool": 0.99,
+  "random_pick": 48.14,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   5,
+   5,
+   0,
+   0
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 7,
+  "rank_without_mixing_model": 3,
+  "distance_of_first_choice": 3.37,
+  "distance_of_same_recipe": 3.37,
+  "best_in_pool": 0.54,
+  "random_pick": 47.73,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   0,
+   5,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 3,
+  "distance_of_first_choice": 0.83,
+  "distance_of_same_recipe": 0.83,
+  "best_in_pool": 0.83,
+  "random_pick": 54.86,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "orange -> green",
+  "recipe": [
+   3,
+   2,
+   0,
+   5
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 3,
+  "distance_of_first_choice": 5.69,
+  "distance_of_same_recipe": 5.69,
+  "best_in_pool": 4.08,
+  "random_pick": 47.84,
+  "trial_of_the_organisers": null
+ },
+ {
+  "case": "blue, its own target",
+  "recipe": [
+   1,
+   0,
+   5,
+   4
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 2,
+  "distance_of_first_choice": 2.83,
+  "distance_of_same_recipe": 2.83,
+  "best_in_pool": 2.83,
+  "random_pick": 32.23,
+  "trial_of_the_organisers": 24
+ },
+ {
+  "case": "green, its own target",
+  "recipe": [
+   0,
+   5,
+   2,
+   3
+  ],
+  "pool": 24,
+  "rank_without_any_trial": 2,
+  "rank_among_146": 3,
+  "rank_without_mixing_model": 1,
+  "distance_of_first_choice": 1.55,
+  "distance_of_same_recipe": 1.77,
+  "best_in_pool": 1.55,
+  "random_pick": 55.03,
+  "trial_of_the_organisers": 12
+ },
+ {
+  "case": "orange, its own target",
+  "recipe": [
+   2,
+   5,
+   0,
+   3
+  ],
+  "pool": 21,
+  "rank_without_any_trial": 1,
+  "rank_among_146": 1,
+  "rank_without_mixing_model": 10,
+  "distance_of_first_choice": 2.8,
+  "distance_of_same_recipe": 2.8,
+  "best_in_pool": 2.8,
+  "random_pick": 10.6,
+  "trial_of_the_organisers": 14
+ }
+]

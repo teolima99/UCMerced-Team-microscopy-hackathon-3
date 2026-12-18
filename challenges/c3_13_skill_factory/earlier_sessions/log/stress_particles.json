@@ -1,0 +1,446 @@
+[
+ {
+  "condition": "new area 35 um away",
+  "seed": 21,
+  "ok": true,
+  "seconds": 56.8,
+  "error": null,
+  "params": {
+   "size_nm": [
+    20.0,
+    60.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 388,
+  "found": 363,
+  "matched": 340,
+  "f1": 0.9054593874833555,
+  "returned": {
+   "objects": 1473,
+   "selected": 363,
+   "pixel_nm": 1.74520752,
+   "focus_um": -1.1822547904825205,
+   "focus_check": 0.9959028685428933,
+   "axes_deg": 83.64913927774897,
+   "axes_skew_deg": -0.19275974251963165,
+   "view_turn_deg": -0.5,
+   "view_offset_nm": [
+    11.828652256531635,
+    14.578999319443417
+   ],
+   "view_match": 46.87969378038784,
+   "typical_needle_ratio": 4.8822603245323535
+  }
+ },
+ {
+  "condition": "new area 35 um away",
+  "seed": 22,
+  "ok": true,
+  "seconds": 44.3,
+  "error": null,
+  "params": {
+   "size_nm": [
+    40.0,
+    120.0
+   ],
+   "aspect": [
+    3.0,
+    50.0
+   ]
+  },
+  "true": 44,
+  "found": 50,
+  "matched": 40,
+  "f1": 0.8510638297872342,
+  "returned": {
+   "objects": 1564,
+   "selected": 50,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.4663048319416036,
+   "focus_check": 1.0012145887944,
+   "axes_deg": 83.66203610579286,
+   "axes_skew_deg": -0.31142587573599173,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    6.140433073182405,
+    5.092222572145274
+   ],
+   "view_match": 80.62938864566233,
+   "typical_needle_ratio": 4.959005531840051
+  }
+ },
+ {
+  "condition": "new area 35 um away",
+  "seed": 23,
+  "ok": true,
+  "seconds": 39.3,
+  "error": null,
+  "params": {
+   "size_nm": [
+    10.0,
+    30.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 265,
+  "found": 305,
+  "matched": 246,
+  "f1": 0.8631578947368421,
+  "returned": {
+   "objects": 1398,
+   "selected": 305,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.4875469345064075,
+   "focus_check": 0.994416254660339,
+   "axes_deg": 83.6214597957086,
+   "axes_skew_deg": 0.2935013725060258,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    5.457998773270089,
+    5.548972334537255
+   ],
+   "view_match": 68.91567789351915,
+   "typical_needle_ratio": 4.956361288939991
+  }
+ },
+ {
+  "condition": "new area 40 um away",
+  "seed": 21,
+  "ok": true,
+  "seconds": 37.1,
+  "error": null,
+  "params": {
+   "size_nm": [
+    20.0,
+    60.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 382,
+  "found": 315,
+  "matched": 288,
+  "f1": 0.8263988522238164,
+  "returned": {
+   "objects": 1370,
+   "selected": 315,
+   "pixel_nm": 1.74520752,
+   "focus_um": -0.4327583236745529,
+   "focus_check": 0.9223362410937381,
+   "axes_deg": 83.86653081369374,
+   "axes_skew_deg": 0.013091863246261964,
+   "view_turn_deg": null,
+   "view_offset_nm": [
+    0.0,
+    0.0
+   ],
+   "view_match": 9.138825205877485,
+   "typical_needle_ratio": 4.948856430722636
+  }
+ },
+ {
+  "condition": "new area 40 um away",
+  "seed": 22,
+  "ok": true,
+  "seconds": 53.2,
+  "error": null,
+  "params": {
+   "size_nm": [
+    40.0,
+    120.0
+   ],
+   "aspect": [
+    3.0,
+    50.0
+   ]
+  },
+  "true": 35,
+  "found": 39,
+  "matched": 33,
+  "f1": 0.8918918918918919,
+  "returned": {
+   "objects": 1486,
+   "selected": 39,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.48401021307444864,
+   "focus_check": 1.0015859353971677,
+   "axes_deg": 83.66331398837325,
+   "axes_skew_deg": 0.05594776006841209,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    4.164080987443035,
+    8.552260935575791
+   ],
+   "view_match": 85.41429223443554,
+   "typical_needle_ratio": 4.896310707565771
+  }
+ },
+ {
+  "condition": "new area 40 um away",
+  "seed": 23,
+  "ok": true,
+  "seconds": 43.1,
+  "error": null,
+  "params": {
+   "size_nm": [
+    10.0,
+    30.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 226,
+  "found": 242,
+  "matched": 205,
+  "f1": 0.8760683760683761,
+  "returned": {
+   "objects": 1283,
+   "selected": 242,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.45115666092871876,
+   "focus_check": 1.0004572492582928,
+   "axes_deg": 83.61839708516486,
+   "axes_skew_deg": 0.0846787237995605,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    3.302123486729056,
+    8.032026350500425
+   ],
+   "view_match": 84.97731213844699,
+   "typical_needle_ratio": 4.908618320217168
+  }
+ },
+ {
+  "condition": "other powder, holey carbon",
+  "seed": 21,
+  "ok": true,
+  "seconds": 35.2,
+  "error": null,
+  "params": {
+   "size_nm": [
+    20.0,
+    60.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 492,
+  "found": 479,
+  "matched": 465,
+  "f1": 0.9577754891864058,
+  "returned": {
+   "objects": 1082,
+   "selected": 479,
+   "pixel_nm": 1.74520752,
+   "focus_um": -1.1371527128399044,
+   "focus_check": 0.9947534874671875,
+   "axes_deg": 83.75225083069081,
+   "axes_skew_deg": 0.08123272836247329,
+   "view_turn_deg": -0.5,
+   "view_offset_nm": [
+    3.936858690065322,
+    3.3798612110427873
+   ],
+   "view_match": 64.81216264182332,
+   "typical_needle_ratio": 7.708815453127745
+  }
+ },
+ {
+  "condition": "other powder, holey carbon",
+  "seed": 22,
+  "ok": true,
+  "seconds": 25.1,
+  "error": null,
+  "params": {
+   "size_nm": [
+    40.0,
+    120.0
+   ],
+   "aspect": [
+    3.0,
+    50.0
+   ]
+  },
+  "true": 25,
+  "found": 29,
+  "matched": 22,
+  "f1": 0.8148148148148148,
+  "returned": {
+   "objects": 1118,
+   "selected": 29,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.46100094125311747,
+   "focus_check": 1.0019518309966509,
+   "axes_deg": 83.75619387673687,
+   "axes_skew_deg": -0.0346471205113965,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    5.530474477819944,
+    5.892239024507124
+   ],
+   "view_match": 79.93409040269539,
+   "typical_needle_ratio": 7.736750081955124
+  }
+ },
+ {
+  "condition": "other powder, holey carbon",
+  "seed": 23,
+  "ok": true,
+  "seconds": 35.5,
+  "error": null,
+  "params": {
+   "size_nm": [
+    10.0,
+    30.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 196,
+  "found": 225,
+  "matched": 174,
+  "f1": 0.826603325415677,
+  "returned": {
+   "objects": 1121,
+   "selected": 225,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.4537567810230963,
+   "focus_check": 1.0013948136723718,
+   "axes_deg": 83.73654682411967,
+   "axes_skew_deg": 0.0302160247094238,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    4.512066851651172,
+    6.3018098697259495
+   ],
+   "view_match": 82.71040243466162,
+   "typical_needle_ratio": 7.75815992392033
+  }
+ },
+ {
+  "condition": "other powder, lacey carbon",
+  "seed": 21,
+  "ok": false,
+  "seconds": 88.1,
+  "error": null,
+  "params": {
+   "size_nm": [
+    20.0,
+    60.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 458,
+  "found": 108,
+  "matched": 103,
+  "f1": 0.3639575971731449,
+  "returned": {
+   "objects": 228,
+   "selected": 108,
+   "pixel_nm": 1.74520752,
+   "focus_um": -1.1624896765421466,
+   "focus_check": 0.9957741160868055,
+   "axes_deg": 83.69714445477871,
+   "axes_skew_deg": 0.05478654043770423,
+   "view_turn_deg": -0.5,
+   "view_offset_nm": [
+    -7.872231679258673,
+    12.871137237518314
+   ],
+   "view_match": 53.610621249853324,
+   "typical_needle_ratio": 7.85301789326944
+  }
+ },
+ {
+  "condition": "other powder, lacey carbon",
+  "seed": 22,
+  "ok": false,
+  "seconds": 80.8,
+  "error": null,
+  "params": {
+   "size_nm": [
+    40.0,
+    120.0
+   ],
+   "aspect": [
+    3.0,
+    50.0
+   ]
+  },
+  "true": 2,
+  "found": 3,
+  "matched": 1,
+  "f1": 0.4,
+  "returned": {
+   "objects": 410,
+   "selected": 3,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.468059524934646,
+   "focus_check": 0.9991927122046947,
+   "axes_deg": 83.72657108853383,
+   "axes_skew_deg": 0.05076139443332443,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    5.418362226296989,
+    7.228850523340859
+   ],
+   "view_match": 81.81990968359266,
+   "typical_needle_ratio": 6.098460388646897
+  }
+ },
+ {
+  "condition": "other powder, lacey carbon",
+  "seed": 23,
+  "ok": false,
+  "seconds": 81.9,
+  "error": null,
+  "params": {
+   "size_nm": [
+    10.0,
+    30.0
+   ],
+   "aspect": [
+    1.0,
+    1.6
+   ]
+  },
+  "true": 201,
+  "found": 56,
+  "matched": 35,
+  "f1": 0.27237354085603116,
+  "returned": {
+   "objects": 246,
+   "selected": 56,
+   "pixel_nm": 1.74520752,
+   "focus_um": 0.47434237013265745,
+   "focus_check": 0.9966277821961681,
+   "axes_deg": 83.70970113386134,
+   "axes_skew_deg": -0.011178417048617747,
+   "view_turn_deg": 0.0,
+   "view_offset_nm": [
+    3.94752249470364,
+    6.2766403070629355
+   ],
+   "view_match": 79.4313431539387,
+   "typical_needle_ratio": 7.578374463862852
+  }
+ }
+]

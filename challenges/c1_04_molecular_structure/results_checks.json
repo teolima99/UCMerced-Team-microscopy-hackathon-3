@@ -1,0 +1,797 @@
+{
+ "ptcda": {
+  "first 6 images": {
+   "0.8": {
+    "true": 0.941,
+    "true_outline": 0.927,
+    "best_core": [
+     "tetracene",
+     0.901
+    ],
+    "perylene": 0.865
+   },
+   "0.85": {
+    "true": 0.943,
+    "true_outline": 0.93,
+    "best_core": [
+     "tetracene",
+     0.886
+    ],
+    "perylene": 0.858
+   },
+   "0.9": {
+    "true": 0.94,
+    "true_outline": 0.932,
+    "best_core": [
+     "tetracene",
+     0.869
+    ],
+    "perylene": 0.846
+   },
+   "0.95": {
+    "true": 0.933,
+    "true_outline": 0.929,
+    "best_core": [
+     "tetracene",
+     0.848
+    ],
+    "perylene": 0.828
+   },
+   "1.0": {
+    "true": 0.913,
+    "true_outline": 0.918,
+    "best_core": [
+     "tetracene",
+     0.82
+    ],
+    "perylene": 0.799
+   },
+   "1.05": {
+    "true": 0.893,
+    "true_outline": 0.909,
+    "best_core": [
+     "tetracene",
+     0.796
+    ],
+    "perylene": 0.771
+   },
+   "1.1": {
+    "true": 0.862,
+    "true_outline": 0.891,
+    "best_core": [
+     "tetracene",
+     0.768
+    ],
+    "perylene": 0.732
+   }
+  },
+  "all 15 images": {
+   "0.8": {
+    "true": 0.878,
+    "true_outline": 0.863,
+    "best_core": [
+     "tetracene",
+     0.793
+    ],
+    "perylene": 0.777
+   },
+   "0.85": {
+    "true": 0.88,
+    "true_outline": 0.863,
+    "best_core": [
+     "perylene",
+     0.776
+    ],
+    "perylene": 0.776
+   },
+   "0.9": {
+    "true": 0.871,
+    "true_outline": 0.862,
+    "best_core": [
+     "perylene",
+     0.763
+    ],
+    "perylene": 0.763
+   },
+   "0.95": {
+    "true": 0.854,
+    "true_outline": 0.856,
+    "best_core": [
+     "perylene",
+     0.737
+    ],
+    "perylene": 0.737
+   },
+   "1.0": {
+    "true": 0.823,
+    "true_outline": 0.838,
+    "best_core": [
+     "perylene",
+     0.695
+    ],
+    "perylene": 0.695
+   },
+   "1.05": {
+    "true": 0.795,
+    "true_outline": 0.824,
+    "best_core": [
+     "perylene",
+     0.657
+    ],
+    "perylene": 0.657
+   },
+   "1.1": {
+    "true": 0.755,
+    "true_outline": 0.799,
+    "best_core": [
+     "fluorene",
+     0.614
+    ],
+    "perylene": 0.609
+   }
+  }
+ },
+ "ptcda_reversed": [
+  "tetracene",
+  0.666
+ ],
+ "ptcda_simulated": [
+  {
+   "best_core": [
+    "tetracene",
+    0.923
+   ],
+   "true": 0.983
+  },
+  {
+   "best_core": [
+    "perylene",
+    0.917
+   ],
+   "true": 0.984
+  },
+  {
+   "best_core": [
+    "perylene",
+    0.899
+   ],
+   "true": 0.96
+  },
+  {
+   "best_core": [
+    "tetracene",
+    0.959
+   ],
+   "true": 0.981
+  },
+  {
+   "best_core": [
+    "tetracene",
+    0.915
+   ],
+   "true": 0.961
+  },
+  {
+   "best_core": [
+    "perylene",
+    0.88
+   ],
+   "true": 0.939
+  },
+  {
+   "best_core": [
+    "perylene",
+    0.89
+   ],
+   "true": 0.949
+  },
+  {
+   "best_core": [
+    "perylene",
+    0.879
+   ],
+   "true": 0.969
+  }
+ ],
+ "toat_main": [
+  0.715,
+  0.689
+ ],
+ "toat_closer": {
+  "Br Br Cl": 0.715,
+  "Br Br Br": 0.715,
+  "Br Cl Cl": 0.709,
+  "Cl Cl Cl": 0.71,
+  "Br Br H": 0.698,
+  "Br Cl H": 0.697,
+  "Cl Cl H": 0.693,
+  "Br H H": 0.668,
+  "Cl H H": 0.667,
+  "H H H": 0.637
+ },
+ "meteorite": {
+  "0.8": {
+   "00": [
+    "tetracene",
+    0.638,
+    0.601
+   ],
+   "01": [
+    "dibenzofuran",
+    0.893,
+    0.894
+   ],
+   "02": [
+    "dibenzofuran",
+    0.908,
+    0.889
+   ],
+   "02b": [
+    "tetracene",
+    0.496,
+    0.499
+   ],
+   "03": [
+    "tetracene",
+    0.638,
+    0.654
+   ],
+   "04": [
+    "fluorene",
+    0.98,
+    0.977
+   ],
+   "05": [
+    "tetracene",
+    0.949,
+    0.945
+   ],
+   "06": [
+    "phenanthrene",
+    0.589,
+    0.561
+   ],
+   "07": [
+    "carbazole",
+    0.502,
+    0.469
+   ],
+   "09-a": [
+    "triphenylene",
+    0.921,
+    0.924
+   ],
+   "09-b": [
+    "dibenzofuran",
+    0.527,
+    0.499
+   ],
+   "10": [
+    "tetracene",
+    0.714,
+    0.72
+   ],
+   "11-a": [
+    "tetracene",
+    0.765,
+    0.756
+   ],
+   "11-b": [
+    "coronene",
+    0.43,
+    0.441
+   ],
+   "11-c": [
+    "acridine",
+    0.955,
+    0.952
+   ]
+  },
+  "0.85": {
+   "00": [
+    "tetracene",
+    0.634,
+    0.599
+   ],
+   "01": [
+    "dibenzofuran",
+    0.889,
+    0.895
+   ],
+   "02": [
+    "dibenzofuran",
+    0.913,
+    0.9
+   ],
+   "02b": [
+    "tetracene",
+    0.485,
+    0.497
+   ],
+   "03": [
+    "tetracene",
+    0.638,
+    0.658
+   ],
+   "04": [
+    "phenanthrene",
+    0.979,
+    0.98
+   ],
+   "05": [
+    "tetracene",
+    0.942,
+    0.942
+   ],
+   "06": [
+    "tetracene",
+    0.601,
+    0.585
+   ],
+   "07": [
+    "anthracene",
+    0.545,
+    0.514
+   ],
+   "09-a": [
+    "triphenylene",
+    0.922,
+    0.928
+   ],
+   "09-b": [
+    "dibenzofuran",
+    0.587,
+    0.572
+   ],
+   "10": [
+    "tetracene",
+    0.723,
+    0.727
+   ],
+   "11-a": [
+    "tetracene",
+    0.756,
+    0.749
+   ],
+   "11-b": [
+    "perylene",
+    0.439,
+    0.445
+   ],
+   "11-c": [
+    "tetracene",
+    0.953,
+    0.954
+   ]
+  },
+  "0.9": {
+   "00": [
+    "tetracene",
+    0.626,
+    0.592
+   ],
+   "01": [
+    "tetracene",
+    0.887,
+    0.892
+   ],
+   "02": [
+    "dibenzofuran",
+    0.913,
+    0.907
+   ],
+   "02b": [
+    "tetracene",
+    0.47,
+    0.488
+   ],
+   "03": [
+    "tetracene",
+    0.639,
+    0.657
+   ],
+   "04": [
+    "perylene",
+    0.979,
+    0.978
+   ],
+   "05": [
+    "tetracene",
+    0.93,
+    0.935
+   ],
+   "06": [
+    "tetracene",
+    0.598,
+    0.604
+   ],
+   "07": [
+    "anthracene",
+    0.585,
+    0.563
+   ],
+   "09-a": [
+    "triphenylene",
+    0.918,
+    0.928
+   ],
+   "09-b": [
+    "dibenzofuran",
+    0.642,
+    0.639
+   ],
+   "10": [
+    "tetracene",
+    0.728,
+    0.733
+   ],
+   "11-a": [
+    "tetracene",
+    0.743,
+    0.74
+   ],
+   "11-b": [
+    "tetracene",
+    0.456,
+    0.459
+   ],
+   "11-c": [
+    "tetracene",
+    0.95,
+    0.955
+   ]
+  },
+  "0.95": {
+   "00": [
+    "tetracene",
+    0.612,
+    0.583
+   ],
+   "01": [
+    "tetracene",
+    0.887,
+    0.894
+   ],
+   "02": [
+    "tetracene",
+    0.916,
+    0.911
+   ],
+   "02b": [
+    "tetracene",
+    0.453,
+    0.477
+   ],
+   "03": [
+    "tetracene",
+    0.638,
+    0.655
+   ],
+   "04": [
+    "perylene",
+    0.977,
+    0.98
+   ],
+   "05": [
+    "tetracene",
+    0.915,
+    0.924
+   ],
+   "06": [
+    "fluorene",
+    0.59,
+    0.612
+   ],
+   "07": [
+    "tetracene",
+    0.622,
+    0.609
+   ],
+   "09-a": [
+    "perylene",
+    0.911,
+    0.923
+   ],
+   "09-b": [
+    "dibenzofuran",
+    0.694,
+    0.7
+   ],
+   "10": [
+    "tetracene",
+    0.728,
+    0.736
+   ],
+   "11-a": [
+    "tetracene",
+    0.724,
+    0.731
+   ],
+   "11-b": [
+    "tetracene",
+    0.488,
+    0.487
+   ],
+   "11-c": [
+    "tetracene",
+    0.943,
+    0.951
+   ]
+  },
+  "1.0": {
+   "00": [
+    "tetracene",
+    0.604,
+    0.581
+   ],
+   "01": [
+    "tetracene",
+    0.884,
+    0.893
+   ],
+   "02": [
+    "tetracene",
+    0.919,
+    0.916
+   ],
+   "02b": [
+    "tetracene",
+    0.434,
+    0.46
+   ],
+   "03": [
+    "tetracene",
+    0.632,
+    0.65
+   ],
+   "04": [
+    "perylene",
+    0.97,
+    0.979
+   ],
+   "05": [
+    "tetracene",
+    0.894,
+    0.908
+   ],
+   "06": [
+    "fluorene",
+    0.581,
+    0.611
+   ],
+   "07": [
+    "tetracene",
+    0.666,
+    0.662
+   ],
+   "09-a": [
+    "coronene",
+    0.9,
+    0.914
+   ],
+   "09-b": [
+    "dibenzofuran",
+    0.739,
+    0.756
+   ],
+   "10": [
+    "tetracene",
+    0.724,
+    0.735
+   ],
+   "11-a": [
+    "tetracene",
+    0.699,
+    0.715
+   ],
+   "11-b": [
+    "tetracene",
+    0.557,
+    0.555
+   ],
+   "11-c": [
+    "tetracene",
+    0.931,
+    0.944
+   ]
+  },
+  "1.05": {
+   "00": [
+    "tetracene",
+    0.588,
+    0.575
+   ],
+   "01": [
+    "tetracene",
+    0.88,
+    0.891
+   ],
+   "02": [
+    "tetracene",
+    0.921,
+    0.921
+   ],
+   "02b": [
+    "tetracene",
+    0.416,
+    0.445
+   ],
+   "03": [
+    "tetracene",
+    0.627,
+    0.647
+   ],
+   "04": [
+    "perylene",
+    0.963,
+    0.976
+   ],
+   "05": [
+    "tetracene",
+    0.877,
+    0.894
+   ],
+   "06": [
+    "coronene",
+    0.56,
+    0.574
+   ],
+   "07": [
+    "tetracene",
+    0.703,
+    0.711
+   ],
+   "09-a": [
+    "coronene",
+    0.893,
+    0.91
+   ],
+   "09-b": [
+    "tetracene",
+    0.784,
+    0.792
+   ],
+   "10": [
+    "tetracene",
+    0.72,
+    0.735
+   ],
+   "11-a": [
+    "tetracene",
+    0.675,
+    0.698
+   ],
+   "11-b": [
+    "tetracene",
+    0.607,
+    0.607
+   ],
+   "11-c": [
+    "tetracene",
+    0.918,
+    0.936
+   ]
+  },
+  "1.1": {
+   "00": [
+    "tetracene",
+    0.57,
+    0.565
+   ],
+   "01": [
+    "tetracene",
+    0.874,
+    0.887
+   ],
+   "02": [
+    "tetracene",
+    0.919,
+    0.922
+   ],
+   "02b": [
+    "tetracene",
+    0.4,
+    0.429
+   ],
+   "03": [
+    "tetracene",
+    0.614,
+    0.635
+   ],
+   "04": [
+    "perylene",
+    0.953,
+    0.971
+   ],
+   "05": [
+    "tetracene",
+    0.856,
+    0.877
+   ],
+   "06": [
+    "tetracene",
+    0.546,
+    0.573
+   ],
+   "07": [
+    "perylene",
+    0.716,
+    0.712
+   ],
+   "09-a": [
+    "coronene",
+    0.883,
+    0.903
+   ],
+   "09-b": [
+    "tetracene",
+    0.811,
+    0.825
+   ],
+   "10": [
+    "tetracene",
+    0.713,
+    0.73
+   ],
+   "11-a": [
+    "tetracene",
+    0.652,
+    0.676
+   ],
+   "11-b": [
+    "tetracene",
+    0.608,
+    0.609
+   ],
+   "11-c": [
+    "tetracene",
+    0.902,
+    0.925
+   ]
+  }
+ },
+ "meteorite_named": {
+  "0.8": [
+   "02 dibenzofuran 0.908 (outline 0.889)",
+   "04 fluorene 0.98 (outline 0.977)",
+   "05 tetracene 0.949 (outline 0.945)",
+   "09-a triphenylene 0.921 (outline 0.924)",
+   "11-c acridine 0.955 (outline 0.952)"
+  ],
+  "0.85": [
+   "02 dibenzofuran 0.913 (outline 0.9)",
+   "04 phenanthrene 0.979 (outline 0.98)",
+   "05 tetracene 0.942 (outline 0.942)",
+   "09-a triphenylene 0.922 (outline 0.928)",
+   "11-c tetracene 0.953 (outline 0.954)"
+  ],
+  "0.9": [
+   "02 dibenzofuran 0.913 (outline 0.907)",
+   "04 perylene 0.979 (outline 0.978)",
+   "05 tetracene 0.93 (outline 0.935)",
+   "09-a triphenylene 0.918 (outline 0.928)",
+   "11-c tetracene 0.95 (outline 0.955)"
+  ],
+  "0.95": [
+   "02 tetracene 0.916 (outline 0.911)",
+   "04 perylene 0.977 (outline 0.98)",
+   "05 tetracene 0.915 (outline 0.924)",
+   "09-a perylene 0.911 (outline 0.923)",
+   "11-c tetracene 0.943 (outline 0.951)"
+  ],
+  "1.0": [
+   "02 tetracene 0.919 (outline 0.916)",
+   "04 perylene 0.97 (outline 0.979)",
+   "11-c tetracene 0.931 (outline 0.944)"
+  ],
+  "1.05": [
+   "02 tetracene 0.921 (outline 0.921)",
+   "04 perylene 0.963 (outline 0.976)",
+   "11-c tetracene 0.918 (outline 0.936)"
+  ],
+  "1.1": [
+   "02 tetracene 0.919 (outline 0.922)",
+   "04 perylene 0.953 (outline 0.971)"
+  ]
+ }
+}

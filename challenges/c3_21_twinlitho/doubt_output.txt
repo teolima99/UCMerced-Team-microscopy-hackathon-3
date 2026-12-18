@@ -1,0 +1,9 @@
+electrons per position at dose 1: {300: 4.7, 3000: 46.8, 30000: 468.2}
+Uniform 4.0, drift corrected   held-out  no noise 0.665 | fine grid 0.637 | counted electrons, 300 uC/cm2: 0.658, 3000 uC/cm2: 0.664, 30000 uC/cm2: 0.665
+Uniform 4.0, drift corrected   bowties   no noise 0.812 | fine grid 0.801 | counted electrons, 300 uC/cm2: 0.815, 3000 uC/cm2: 0.813, 30000 uC/cm2: 0.812
+Physics 35 (kit)               held-out  no noise 0.355 | fine grid 0.377 | counted electrons, 300 uC/cm2: 0.365, 3000 uC/cm2: 0.356, 30000 uC/cm2: 0.355
+Physics 35 (kit)               bowties   no noise 0.793 | fine grid 0.796 | counted electrons, 300 uC/cm2: 0.795, 3000 uC/cm2: 0.794, 30000 uC/cm2: 0.794
+Physics 300, our loss          held-out  no noise 0.960 | fine grid 0.875 | counted electrons, 300 uC/cm2: 0.920, 3000 uC/cm2: 0.957, 30000 uC/cm2: 0.959
+Physics 300, our loss          bowties   no noise 1.000 | fine grid 0.967 | counted electrons, 300 uC/cm2: 0.987, 3000 uC/cm2: 0.998, 30000 uC/cm2: 0.999
+Network + 10                   held-out  no noise 0.979 | fine grid 0.890 | counted electrons, 300 uC/cm2: 0.927, 3000 uC/cm2: 0.974, 30000 uC/cm2: 0.979
+Network + 10                   bowties   no noise 0.999 | fine grid 0.967 | counted electrons, 300 uC/cm2: 0.987, 3000 uC/cm2: 0.997, 30000 uC/cm2: 0.999

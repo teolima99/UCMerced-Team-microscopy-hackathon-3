@@ -1,0 +1,107 @@
+# Saved output of the 1.20 network runs (job logs from the GPU cluster, copied unchanged; the networks themselves are not kept)
+
+######## var120
+98 %, 9454 MiB
+varied 1000 spots 0.2248 offset 0.2730 101 s
+varied 2000 spots 0.0650 offset 0.1537 187 s
+varied 3000 spots 0.0574 offset 0.1287 272 s
+varied 4000 spots 0.0564 offset 0.1190 357 s
+varied 5000 spots 0.0560 offset 0.1152 442 s
+varied 6000 spots 0.0558 offset 0.1110 528 s
+varied 7000 spots 0.0558 offset 0.1099 613 s
+varied 8000 spots 0.0556 offset 0.1066 698 s
+varied 9000 spots 0.0556 offset 0.1065 784 s
+varied 10000 spots 0.0555 offset 0.1043 869 s
+varied 11000 spots 0.0555 offset 0.1040 955 s
+varied 12000 spots 0.0555 offset 0.1027 1040 s
+varied 13000 spots 0.0553 offset 0.1012 1125 s
+varied 14000 spots 0.0555 offset 0.1019 1211 s
+VARIED TRAINED
+VARIED TRAIN DONE
+
+
+######## vtest120
+TEST ONCE
+varied test {"images": 150, "missed": 6.468723720809884e-05, "false": 0.011320266511417298, "sec": 1.274903655052185, "kind right": 1.0, "rms all pm": 2.4619711983139174, "rms inner pm": 2.3670197120797907, "median inner pm": 2.5689160655747805, "In": {"along": "-0.46 +- 1.97", "across": "0.22 +- 2.03"}, "Se_outer": {"along": "-0.27 +- 2.45", "across": "-0.09 +- 2.96"}, "Se_center": {"along": "-0.15 +- 2.08", "across": "-0.59 +- 2.28"}}
+   clean         13 images, inner rms 1.48 pm, missed 0.0000
+   low jitter    35 images, inner rms 2.45 pm, missed 0.0000
+   high jitter   40 images, inner rms 2.47 pm, missed 0.0000
+   10 nm         34 images, inner rms 2.06 pm, missed 0.0000
+   50 nm         19 images, inner rms 2.80 pm, missed 0.0005
+150 images
+varied        in-plane  true about 345 pm, 10255 pairs: single +0.02 +- 2.63, image mean +0.02 +- 0.17, 95% of images within 0.36
+varied        Se-In     true about 221 pm,  8859 pairs: single +0.97 +- 2.88, image mean +0.98 +- 0.46, 95% of images within 1.70
+varied        In-Se     true about 255 pm,  8702 pairs: single +0.21 +- 2.70, image mean +0.21 +- 0.31, 95% of images within 0.72
+varied        gap       true about 269 pm,  4143 pairs: single -3.38 +- 3.26, image mean -3.38 +- 1.39, 95% of images within 5.72
+VARIED TEST DONE
+
+
+######## vare120
+varied val {"images": 150, "missed": 6.486766995329527e-05, "false": 0.009795018162947587, "sec": 1.4877967834472656, "kind right": 1.0, "rms all pm": 2.4570634502768582, "rms inner pm": 2.3610735268890055, "median inner pm": 2.5315929923282128, "In": {"along": "-0.45 +- 2.00", "across": "0.18 +- 2.06"}, "Se_outer": {"along": "-0.19 +- 2.47", "across": "-0.06 +- 2.87"}, "Se_center": {"along": "-0.09 +- 2.18", "across": "-0.66 +- 2.18"}}
+   clean         19 images, inner rms 1.61 pm, missed 0.0000
+   low jitter    33 images, inner rms 2.42 pm, missed 0.0000
+   high jitter   44 images, inner rms 2.41 pm, missed 0.0000
+   10 nm         31 images, inner rms 2.10 pm, missed 0.0000
+   50 nm         29 images, inner rms 2.77 pm, missed 0.0000
+150 images
+varied        in-plane  true about 345 pm, 10241 pairs: single -0.01 +- 2.63, image mean -0.01 +- 0.16, 95% of images within 0.36
+varied        Se-In     true about 221 pm,  8826 pairs: single +0.88 +- 2.88, image mean +0.88 +- 0.57, 95% of images within 1.79
+varied        In-Se     true about 255 pm,  8603 pairs: single +0.25 +- 2.69, image mean +0.25 +- 0.34, 95% of images within 0.85
+varied        gap       true about 269 pm,  4208 pairs: single -3.29 +- 3.25, image mean -3.27 +- 1.62, 95% of images within 5.67
+failed 0 []
+push 15 pm varied        seen share of the push: median 0.96, 10-90 % 0.81 1.09; error of pushed columns 2.0 pm (median), of the others 1.74; lost 0 of 96
+push 15 pm learned       seen share of the push: median 0.96, 10-90 % 0.81 1.09; error of pushed columns 2.0 pm (median), of the others 1.74; lost 0 of 96
+push 15 pm three         seen share of the push: median 0.92, 10-90 % 0.68 1.12; error of pushed columns 2.5 pm (median), of the others 2.74; lost 0 of 96
+push 30 pm varied        seen share of the push: median 0.97, 10-90 % 0.86 1.03; error of pushed columns 2.0 pm (median), of the others 1.69; lost 0 of 96
+push 30 pm learned       seen share of the push: median 0.97, 10-90 % 0.86 1.03; error of pushed columns 2.0 pm (median), of the others 1.69; lost 0 of 96
+push 30 pm three         seen share of the push: median 0.93, 10-90 % 0.75 1.03; error of pushed columns 3.5 pm (median), of the others 2.93; lost 0 of 96
+push 60 pm varied        seen share of the push: median 0.97, 10-90 % 0.92 1.01; error of pushed columns 2.5 pm (median), of the others 1.64; lost 0 of 96
+push 60 pm learned       seen share of the push: median 0.97, 10-90 % 0.92 1.01; error of pushed columns 2.5 pm (median), of the others 1.64; lost 0 of 96
+push 60 pm three         seen share of the push: median 0.97, 10-90 % 0.79 1.67; error of pushed columns 7.6 pm (median), of the others 5.18; lost 8 of 96
+PLANTED DONE
+VARIED EVAL DONE
+
+
+######## t120
+cpus 1
+oot 28841237 Dec 15 13:31 ../../outputs/1.20/unet.pt
+learned dev {"images": 80, "missed": 0.0, "false": 0.00911410864017499, "sec": 1.0977953672409058, "kind right": 1.0, "rms all pm": 0.22307930839182638, "rms inner pm": 0.23008037294713896, "median inner pm": 0.23731321257823162, "In": {"along": "-0.03 +- 0.22", "across": "-0.01 +- 0.20"}, "Se_outer": {"along": "-0.06 +- 0.24", "across": "-0.02 +- 0.23"}, "Se_center": {"along": "-0.05 +- 0.27", "across": "-0.02 +- 0.23"}}
+   clean          9 images, inner rms 0.23 pm, missed 0.0000
+   low jitter    28 images, inner rms 0.24 pm, missed 0.0000
+   high jitter   23 images, inner rms 0.23 pm, missed 0.0000
+   10 nm         18 images, inner rms 0.24 pm, missed 0.0000
+   50 nm         17 images, inner rms 0.22 pm, missed 0.0000
+80 images
+learned       in-plane  true about 344 pm,  5466 pairs: single +0.00 +- 0.24, image mean +0.00 +- 0.02, 95% of images within 0.04
+learned       Se-In     true about 221 pm,  4733 pairs: single -0.00 +- 0.22, image mean -0.00 +- 0.02, 95% of images within 0.04
+learned       In-Se     true about 255 pm,  4605 pairs: single -0.00 +- 0.23, image mean -0.00 +- 0.02, 95% of images within 0.05
+learned       gap       true about 269 pm,  2240 pairs: single +0.02 +- 0.24, image mean +0.02 +- 0.07, 95% of images within 0.14
+learned val {"images": 80, "missed": 0.00024387269845140838, "false": 0.008413608096573589, "sec": 1.0949088335037231, "kind right": 1.0, "rms all pm": 1.263350322450584, "rms inner pm": 1.0762441990393203, "median inner pm": 0.9641452143766134, "In": {"along": "-0.12 +- 1.15", "across": "0.10 +- 1.08"}, "Se_outer": {"along": "-0.19 +- 1.05", "across": "0.10 +- 1.01"}, "Se_center": {"along": "-0.10 +- 1.10", "across": "0.09 +- 1.00"}}
+   clean         13 images, inner rms 0.63 pm, missed 0.0000
+   low jitter    20 images, inner rms 1.13 pm, missed 0.0005
+   high jitter   21 images, inner rms 1.13 pm, missed 0.0000
+   10 nm         16 images, inner rms 0.89 pm, missed 0.0000
+   50 nm         19 images, inner rms 1.36 pm, missed 0.0005
+80 images
+learned       in-plane  true about 345 pm,  5462 pairs: single -0.03 +- 0.92, image mean -0.03 +- 0.16, 95% of images within 0.33
+learned       Se-In     true about 221 pm,  4704 pairs: single -0.05 +- 0.82, image mean -0.05 +- 0.15, 95% of images within 0.34
+learned       In-Se     true about 256 pm,  4591 pairs: single +0.01 +- 0.86, image mean +0.01 +- 0.13, 95% of images within 0.25
+learned       gap       true about 269 pm,  2248 pairs: single -0.02 +- 0.93, image mean -0.02 +- 0.27, 95% of images within 0.53
+failed 0 []
+push 15 pm learned       seen share of the push: median 0.25, 10-90 % 0.09 0.38; error of pushed columns 11.3 pm (median), of the others 1.36; lost 0 of 96
+push 30 pm learned       seen share of the push: median 0.31, 10-90 % 0.14 0.53; error of pushed columns 20.9 pm (median), of the others 1.58; lost 0 of 96
+push 60 pm learned       seen share of the push: median 0.60, 10-90 % -0.06 0.78; error of pushed columns 24.6 pm (median), of the others 2.09; lost 43 of 96
+PLANTED DONE
+learned test {"images": 150, "missed": 6.468723720809884e-05, "false": 0.009897147292839123, "sec": 1.1033421754837036, "kind right": 1.0, "rms all pm": 1.1927915036627466, "rms inner pm": 1.0155970723957146, "median inner pm": 0.9758089489614048, "In": {"along": "-0.20 +- 1.06", "across": "0.06 +- 1.00"}, "Se_outer": {"along": "-0.26 +- 1.04", "across": "-0.01 +- 0.96"}, "Se_center": {"along": "-0.20 +- 0.98", "across": "0.01 +- 0.92"}}
+   clean         13 images, inner rms 0.52 pm, missed 0.0000
+   low jitter    35 images, inner rms 1.05 pm, missed 0.0003
+   high jitter   40 images, inner rms 1.04 pm, missed 0.0000
+   10 nm         34 images, inner rms 0.87 pm, missed 0.0000
+   50 nm         19 images, inner rms 1.26 pm, missed 0.0000
+150 images
+learned       in-plane  true about 345 pm, 10255 pairs: single -0.01 +- 0.88, image mean -0.01 +- 0.14, 95% of images within 0.31
+learned       Se-In     true about 221 pm,  8859 pairs: single +0.01 +- 0.79, image mean +0.01 +- 0.11, 95% of images within 0.23
+learned       In-Se     true about 255 pm,  8702 pairs: single -0.00 +- 0.81, image mean -0.00 +- 0.12, 95% of images within 0.23
+learned       gap       true about 269 pm,  4143 pairs: single +0.01 +- 0.89, image mean +0.01 +- 0.26, 95% of images within 0.50
+T120 DONE
+

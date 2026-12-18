@@ -1,0 +1,15 @@
+images 169 median IoU of the models {np.str_('model_1'): 0.979, np.str_('model_2'): 0.966, np.str_('model_3'): 0.962, np.str_('proofread'): 1.0}
+random                             proofread first 0.278 (by batch 0.16 0.24 0.28 0.20 0.48 0.20 0.42) | worst found 0.260 | rank corr among the 3 models 0.04 | IoU of the pick, mean 0.9581 worst 5% 0.833
+mean agreement, no training        proofread first 0.266 (by batch 0.20 0.32 0.32 0.32 0.28 0.28 0.11) | worst found 0.840 | rank corr among the 3 models 0.89 | IoU of the pick, mean 0.9758 worst 5% 0.910
+learned: agree                     proofread first 0.349 (by batch 0.32 0.32 0.40 0.48 0.32 0.40 0.16) | worst found 0.793 | rank corr among the 3 models 0.79 | IoU of the pick, mean 0.9789 worst 5% 0.927
+learned: edge                      proofread first 0.302 (by batch 0.24 0.24 0.28 0.36 0.28 0.44 0.26) | worst found 0.604 | rank corr among the 3 models 0.51 | IoU of the pick, mean 0.9728 worst 5% 0.869
+learned: shape                     proofread first 0.479 (by batch 0.48 0.48 0.40 0.56 0.40 0.52 0.53) | worst found 0.598 | rank corr among the 3 models 0.42 | IoU of the pick, mean 0.9810 worst 5% 0.938
+learned: inside                    proofread first 0.562 (by batch 0.60 0.60 0.56 0.68 0.40 0.64 0.42) | worst found 0.201 | rank corr among the 3 models -0.25 | IoU of the pick, mean 0.9699 worst 5% 0.849
+learned: all                       proofread first 0.710 (by batch 0.76 0.84 0.72 0.68 0.60 0.64 0.74) | worst found 0.533 | rank corr among the 3 models 0.34 | IoU of the pick, mean 0.9899 worst 5% 0.953
+trees: which is proofread          proofread first 0.876 (by batch 0.88 0.96 0.72 0.96 0.88 0.92 0.79) | worst found 0.355 | rank corr among the 3 models 0.12 | IoU of the pick, mean 0.9953 worst 5% 0.971
+trees: how good (IoU)              proofread first 0.893 (by batch 0.92 0.96 0.80 0.96 0.88 0.88 0.84) | worst found 0.698 | rank corr among the 3 models 0.51 | IoU of the pick, mean 0.9959 worst 5% 0.973
+linear + trees                     proofread first 0.852 (by batch 0.96 0.88 0.72 0.88 0.76 0.92 0.84) | worst found 0.479 | rank corr among the 3 models 0.26 | IoU of the pick, mean 0.9947 worst 5% 0.964
+linear + both trees                proofread first 0.882 (by batch 0.92 0.92 0.80 0.96 0.80 0.92 0.84) | worst found 0.544 | rank corr among the 3 models 0.37 | IoU of the pick, mean 0.9955 worst 5% 0.970
+if only the clearest are trusted: 25%: 0.98 50%: 0.96 75%: 0.96 100%: 0.88
+the same by mean agreement: [0.52, 0.9]
+poor candidates (IoU < 0.9): 81 of 676; found when the reviewer opens the worst 10%, 20% by predicted quality: [0.69, 0.96]

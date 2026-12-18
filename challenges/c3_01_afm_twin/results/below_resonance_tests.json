@@ -1,0 +1,531 @@
+{
+ "what": "Task 2, two blind tests of below_resonance.py (frozen before the tests) against the task-2 search of auto.py on 12 new samples, one image of 16 lines x 256 points per sample and arm, every image counted. push = largest MaxForce without the first point of each line, nN; p99 and med = 99th percentile and median of the pixel push, nN; spread = std/mean of the amplitude, %; rule = % of pixels repulsive by the method's own rule (search: by the phase); mean_force = % of pixels with NormMean > 0 (model-only channel, scoring only); err = height error after a plane fit, nm; sp = setpoint (fraction of free amplitude); gain; rate, Hz. Pass of criteria 1 and 2: spread <= 1.5 % and rule >= 95 % (frozen method: also mean_force >= 95 %). Test A: standard settings arm also run.",
+ "tests": {
+  "A": {
+   "seed": 19917,
+   "samples": [
+    {
+     "sample": "A0",
+     "surface": "stiff/soft",
+     "modulus_GPa": [
+      0.34,
+      2.43
+     ],
+     "frozen": {
+      "push": 102.923,
+      "p99": 56.248,
+      "med": 18.148,
+      "spread": 0.709,
+      "rule": 99.89,
+      "mean_force": 97.998,
+      "err": 6.56,
+      "sp": 0.931,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 127.677,
+      "p99": 79.884,
+      "med": 26.55,
+      "spread": 0.716,
+      "rule": 99.207,
+      "mean_force": 98.767,
+      "err": 6.339,
+      "sp": 0.707,
+      "gain": 13.01,
+      "rate": 1.0
+     },
+     "standard": {
+      "push": 35.507,
+      "p99": 13.559,
+      "med": 4.089,
+      "spread": 0.263,
+      "rule": 3.857,
+      "mean_force": 0.781,
+      "err": 6.012,
+      "sp": 0.8,
+      "gain": 30.0,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 0.806
+    },
+    {
+     "sample": "A1",
+     "surface": "lamellar",
+     "modulus_GPa": [
+      0.9
+     ],
+     "frozen": {
+      "push": 24.647,
+      "p99": 17.196,
+      "med": 14.4,
+      "spread": 0.419,
+      "rule": 100.0,
+      "mean_force": 99.902,
+      "err": 1.964,
+      "sp": 0.938,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 18.817,
+      "p99": 15.97,
+      "med": 13.398,
+      "spread": 0.529,
+      "rule": 99.634,
+      "mean_force": 95.923,
+      "err": 1.62,
+      "sp": 0.439,
+      "gain": 17.316,
+      "rate": 1.0
+     },
+     "standard": {
+      "push": 14.1,
+      "p99": 6.421,
+      "med": 4.672,
+      "spread": 0.206,
+      "rule": 0.085,
+      "mean_force": 0.0,
+      "err": 1.793,
+      "sp": 0.8,
+      "gain": 30.0,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 1.31
+    },
+    {
+     "sample": "A2",
+     "surface": "sinusoidal",
+     "modulus_GPa": [
+      1.59
+     ],
+     "frozen": {
+      "push": 18.723,
+      "p99": 17.159,
+      "med": 16.014,
+      "spread": 0.07,
+      "rule": 100.0,
+      "mean_force": 100.0,
+      "err": 1.117,
+      "sp": 0.949,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 16.388,
+      "p99": 15.218,
+      "med": 13.623,
+      "spread": 0.112,
+      "rule": 92.786,
+      "mean_force": 45.007,
+      "err": 0.796,
+      "sp": 0.315,
+      "gain": 19.048,
+      "rate": 1.0
+     },
+     "standard": {
+      "push": 4.902,
+      "p99": 4.322,
+      "med": 2.577,
+      "spread": 0.038,
+      "rule": 0.0,
+      "mean_force": 0.0,
+      "err": 0.859,
+      "sp": 0.8,
+      "gain": 30.0,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": false,
+     "search_net_push_95": false,
+     "ratio_frozen_search": 1.142
+    },
+    {
+     "sample": "A3",
+     "surface": "blazed",
+     "modulus_GPa": [
+      5.16
+     ],
+     "frozen": {
+      "push": 28.352,
+      "p99": 26.939,
+      "med": 22.863,
+      "spread": 0.465,
+      "rule": 100.0,
+      "mean_force": 99.976,
+      "err": 1.841,
+      "sp": 0.949,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 44.018,
+      "p99": 29.474,
+      "med": 24.278,
+      "spread": 0.499,
+      "rule": 99.963,
+      "mean_force": 99.963,
+      "err": 1.345,
+      "sp": 0.483,
+      "gain": 19.048,
+      "rate": 1.0
+     },
+     "standard": {
+      "push": 41.716,
+      "p99": 7.604,
+      "med": 4.728,
+      "spread": 0.237,
+      "rule": 0.024,
+      "mean_force": 0.0,
+      "err": 1.614,
+      "sp": 0.8,
+      "gain": 30.0,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 0.644
+    },
+    {
+     "sample": "A4",
+     "surface": "stiff/soft",
+     "modulus_GPa": [
+      0.3,
+      1.09
+     ],
+     "frozen": {
+      "push": 50.888,
+      "p99": 41.388,
+      "med": 14.654,
+      "spread": 0.935,
+      "rule": 99.561,
+      "mean_force": 96.79,
+      "err": 8.23,
+      "sp": 0.925,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 62.45,
+      "p99": 50.134,
+      "med": 20.032,
+      "spread": 1.128,
+      "rule": 99.17,
+      "mean_force": 97.388,
+      "err": 7.797,
+      "sp": 0.584,
+      "gain": 13.01,
+      "rate": 1.0
+     },
+     "standard": {
+      "push": 22.684,
+      "p99": 14.406,
+      "med": 4.559,
+      "spread": 0.355,
+      "rule": 6.482,
+      "mean_force": 1.086,
+      "err": 7.673,
+      "sp": 0.8,
+      "gain": 30.0,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 0.815
+    },
+    {
+     "sample": "A5",
+     "surface": "TipCheck",
+     "modulus_GPa": [
+      23.98
+     ],
+     "frozen": {
+      "push": 76.241,
+      "p99": 46.392,
+      "med": 34.046,
+      "spread": 1.201,
+      "rule": 99.854,
+      "mean_force": 89.014,
+      "err": 12.775,
+      "sp": 0.938,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 149.213,
+      "p99": 56.048,
+      "med": 39.134,
+      "spread": 1.906,
+      "rule": 99.194,
+      "mean_force": 96.326,
+      "err": 9.065,
+      "sp": 0.349,
+      "gain": 17.173,
+      "rate": 1.0
+     },
+     "standard": {
+      "push": 249.776,
+      "p99": 112.369,
+      "med": 2.708,
+      "spread": 0.707,
+      "rule": 29.895,
+      "mean_force": 1.172,
+      "err": 11.224,
+      "sp": 0.8,
+      "gain": 30.0,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": false,
+     "search_pass_1_2": false,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 0.511
+    }
+   ]
+  },
+  "B": {
+   "seed": 53346,
+   "samples": [
+    {
+     "sample": "B0",
+     "surface": "stiff/soft",
+     "modulus_GPa": [
+      0.41,
+      1.97
+     ],
+     "frozen": {
+      "push": 70.649,
+      "p99": 58.289,
+      "med": 17.597,
+      "spread": 0.705,
+      "rule": 100.0,
+      "mean_force": 97.314,
+      "err": 5.92,
+      "sp": 0.931,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 87.148,
+      "p99": 74.543,
+      "med": 25.215,
+      "spread": 0.731,
+      "rule": 99.951,
+      "mean_force": 98.572,
+      "err": 5.618,
+      "sp": 0.707,
+      "gain": 13.01,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 0.811
+    },
+    {
+     "sample": "B1",
+     "surface": "lamellar",
+     "modulus_GPa": [
+      1.3
+     ],
+     "frozen": {
+      "push": 49.684,
+      "p99": 29.178,
+      "med": 15.886,
+      "spread": 0.808,
+      "rule": 98.962,
+      "mean_force": 96.411,
+      "err": 5.567,
+      "sp": 0.94,
+      "gain": 6.71,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 37.565,
+      "p99": 30.98,
+      "med": 18.456,
+      "spread": 1.357,
+      "rule": 99.121,
+      "mean_force": 97.351,
+      "err": 5.117,
+      "sp": 0.483,
+      "gain": 15.742,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": true,
+     "ratio_frozen_search": 1.323
+    },
+    {
+     "sample": "B2",
+     "surface": "sinusoidal",
+     "modulus_GPa": [
+      0.34
+     ],
+     "frozen": {
+      "push": 13.516,
+      "p99": 13.005,
+      "med": 11.791,
+      "spread": 0.131,
+      "rule": 100.0,
+      "mean_force": 99.744,
+      "err": 1.87,
+      "sp": 0.929,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 13.76,
+      "p99": 12.738,
+      "med": 10.905,
+      "spread": 0.121,
+      "rule": 99.939,
+      "mean_force": 74.805,
+      "err": 1.267,
+      "sp": 0.643,
+      "gain": 14.311,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": false,
+     "ratio_frozen_search": 0.982
+    },
+    {
+     "sample": "B3",
+     "surface": "blazed",
+     "modulus_GPa": [
+      0.22
+     ],
+     "frozen": {
+      "push": 13.014,
+      "p99": 12.749,
+      "med": 12.117,
+      "spread": 0.383,
+      "rule": 100.0,
+      "mean_force": 99.89,
+      "err": 1.346,
+      "sp": 0.921,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 12.589,
+      "p99": 11.391,
+      "med": 9.05,
+      "spread": 0.486,
+      "rule": 97.839,
+      "mean_force": 22.327,
+      "err": 1.051,
+      "sp": 0.531,
+      "gain": 14.311,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": false,
+     "ratio_frozen_search": 1.034
+    },
+    {
+     "sample": "B4",
+     "surface": "stiff/soft",
+     "modulus_GPa": [
+      0.13,
+      0.42
+     ],
+     "frozen": {
+      "push": 30.695,
+      "p99": 23.263,
+      "med": 13.066,
+      "spread": 0.356,
+      "rule": 100.0,
+      "mean_force": 97.009,
+      "err": 2.745,
+      "sp": 0.908,
+      "gain": 5.0,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 30.425,
+      "p99": 27.172,
+      "med": 16.003,
+      "spread": 0.399,
+      "rule": 99.963,
+      "mean_force": 81.458,
+      "err": 2.313,
+      "sp": 0.644,
+      "gain": 11.806,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": true,
+     "search_pass_1_2": true,
+     "search_net_push_95": false,
+     "ratio_frozen_search": 1.009
+    },
+    {
+     "sample": "B5",
+     "surface": "TipCheck",
+     "modulus_GPa": [
+      0.36
+     ],
+     "frozen": {
+      "push": 28.608,
+      "p99": 16.333,
+      "med": 11.277,
+      "spread": 0.821,
+      "rule": 99.951,
+      "mean_force": 89.954,
+      "err": 12.409,
+      "sp": 0.912,
+      "gain": 7.749,
+      "rate": 0.5
+     },
+     "search": {
+      "push": 28.945,
+      "p99": 16.369,
+      "med": 13.054,
+      "spread": 1.928,
+      "rule": 99.963,
+      "mean_force": 89.233,
+      "err": 8.965,
+      "sp": 0.465,
+      "gain": 12.902,
+      "rate": 1.0
+     },
+     "frozen_pass_1_2": false,
+     "search_pass_1_2": false,
+     "search_net_push_95": false,
+     "ratio_frozen_search": 0.988
+    }
+   ]
+  }
+ },
+ "summary_12": {
+  "frozen_pass_1_2": "10 of 12 (fails A5 and B5, TipCheck: 89.0 and 90.0 % net push)",
+  "search_pass_1_2": "9 of 12",
+  "median_push_nN": {
+   "frozen": 29.7,
+   "search": 34.0
+  },
+  "frozen_lower_on": "7 of 12 (sign test p = 0.77)",
+  "ratio_frozen_search": {
+   "median": 0.99,
+   "geometric_mean": 0.92,
+   "t_interval_95": [
+    0.77,
+    1.09
+   ],
+   "sign_flip_p": 0.32
+  },
+  "approach_curves": "no jump on 12 of 12",
+  "search_pass_1_2_with_net_push_too": "6 of 12"
+ }
+}

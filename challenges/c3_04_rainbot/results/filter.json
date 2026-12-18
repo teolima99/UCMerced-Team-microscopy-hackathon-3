@@ -1,0 +1,1126 @@
+{
+ "table (mean, sd over seeds)": {
+  "as they are | camera": {
+   "match": [
+    5.178,
+    0.0
+   ],
+   "stable": [
+    4.11,
+    0.0
+   ],
+   "kept": [
+    1.0,
+    0.0
+   ],
+   "flags_f1": [
+    0.0,
+    0.0
+   ],
+   "score": [
+    9.233,
+    0.0
+   ]
+  },
+  "as they are | starter": {
+   "match": [
+    3.856,
+    0.0
+   ],
+   "stable": [
+    2.671,
+    0.0
+   ],
+   "kept": [
+    1.055,
+    0.0
+   ],
+   "flags_f1": [
+    0.0,
+    0.0
+   ],
+   "score": [
+    7.191,
+    0.0
+   ]
+  },
+  "as they are | no glow": {
+   "match": [
+    3.953,
+    0.0
+   ],
+   "stable": [
+    2.921,
+    0.0
+   ],
+   "kept": [
+    1.053,
+    0.0
+   ],
+   "flags_f1": [
+    0.667,
+    0.0
+   ],
+   "score": [
+    6.08,
+    0.0
+   ]
+  },
+  "as they are | ours": {
+   "match": [
+    2.666,
+    0.0
+   ],
+   "stable": [
+    2.776,
+    0.0
+   ],
+   "kept": [
+    1.038,
+    0.0
+   ],
+   "flags_f1": [
+    0.667,
+    0.0
+   ],
+   "score": [
+    4.72,
+    0.0
+   ]
+  },
+  "as they are | colour left out": {
+   "match": [
+    2.635,
+    0.0
+   ],
+   "stable": [
+    2.938,
+    0.0
+   ],
+   "kept": [
+    1.039,
+    0.0
+   ],
+   "flags_f1": [
+    0.119,
+    0.0
+   ],
+   "score": [
+    5.867,
+    0.0
+   ]
+  },
+  "new light | camera": {
+   "match": [
+    6.501,
+    1.442
+   ],
+   "stable": [
+    11.359,
+    0.746
+   ],
+   "kept": [
+    0.984,
+    0.006
+   ],
+   "flags_f1": [
+    0.0,
+    0.0
+   ],
+   "score": [
+    14.18,
+    1.689
+   ]
+  },
+  "new light | starter": {
+   "match": [
+    3.874,
+    0.541
+   ],
+   "stable": [
+    4.269,
+    0.15
+   ],
+   "kept": [
+    1.046,
+    0.002
+   ],
+   "flags_f1": [
+    0.0,
+    0.0
+   ],
+   "score": [
+    8.009,
+    0.595
+   ]
+  },
+  "new light | no glow": {
+   "match": [
+    3.973,
+    0.658
+   ],
+   "stable": [
+    4.124,
+    0.084
+   ],
+   "kept": [
+    1.043,
+    0.001
+   ],
+   "flags_f1": [
+    0.969,
+    0.003
+   ],
+   "score": [
+    6.096,
+    0.655
+   ]
+  },
+  "new light | ours": {
+   "match": [
+    2.986,
+    0.68
+   ],
+   "stable": [
+    4.223,
+    0.206
+   ],
+   "kept": [
+    1.027,
+    0.001
+   ],
+   "flags_f1": [
+    0.969,
+    0.003
+   ],
+   "score": [
+    5.159,
+    0.617
+   ]
+  },
+  "new light | colour left out": {
+   "match": [
+    3.132,
+    0.77
+   ],
+   "stable": [
+    4.283,
+    0.279
+   ],
+   "kept": [
+    1.028,
+    0.001
+   ],
+   "flags_f1": [
+    0.838,
+    0.011
+   ],
+   "score": [
+    5.598,
+    0.661
+   ]
+  }
+ },
+ "runs": [
+  {
+   "filter": "camera",
+   "seed": null,
+   "match": 5.1779998031464,
+   "stable": 4.110205799399087,
+   "kept": 1.0,
+   "flags_f1": 0.0,
+   "anomalies": 16,
+   "match_by_colour": {
+    "green": 5.194849388353288,
+    "orange": 6.958966782384576,
+    "blue": 3.3801832387013375
+   },
+   "reference_spread_p90": {
+    "green": 1.532736690943626,
+    "orange": 2.6926098148968047,
+    "blue": 1.405738611583058
+   },
+   "stable_by_set": {
+    "production_blue": 3.341581683981706,
+    "production_green": 2.843381446337902,
+    "production_orange": 2.599988126733927,
+    "stability_blue": 12.048100913912421,
+    "stability_green": 2.027926459346989,
+    "stability_orange": 1.800256166081578
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.0,
+   "score": 9.233102702845944
+  },
+  {
+   "filter": "starter",
+   "seed": null,
+   "match": 3.855859154820763,
+   "stable": 2.6707098248750385,
+   "kept": 1.0551920358499585,
+   "flags_f1": 0.0,
+   "anomalies": 16,
+   "match_by_colour": {
+    "green": 4.365436675460499,
+    "orange": 3.6026794674455904,
+    "blue": 3.5994613215562006
+   },
+   "reference_spread_p90": {
+    "green": 1.5881691613400268,
+    "orange": 2.3424990468093188,
+    "blue": 2.0120782370502956
+   },
+   "stable_by_set": {
+    "production_blue": 2.889917268177452,
+    "production_green": 2.420851958315622,
+    "production_orange": 2.030136330717479,
+    "stability_blue": 5.123075425527584,
+    "stability_green": 1.191251208361665,
+    "stability_orange": 2.3690267581504303
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.03,
+   "score": 7.191214067258282
+  },
+  {
+   "filter": "no glow",
+   "seed": null,
+   "match": 3.9525936679425633,
+   "stable": 2.920515715282404,
+   "kept": 1.052587498859897,
+   "flags_f1": 0.6666666666666666,
+   "anomalies": 16,
+   "match_by_colour": {
+    "green": 4.97904290428049,
+    "orange": 3.5359788885758925,
+    "blue": 3.3427592109713067
+   },
+   "reference_spread_p90": {
+    "green": 1.3591522832022598,
+    "orange": 2.2818316322213965,
+    "blue": 2.5993890823954886
+   },
+   "stable_by_set": {
+    "production_blue": 2.989366017239833,
+    "production_green": 3.324011625658928,
+    "production_orange": 1.6339717843120476,
+    "stability_blue": 5.513783821255017,
+    "stability_green": 1.8803174284621933,
+    "stability_orange": 2.1816436147664047
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.24,
+   "score": 6.079518192250432
+  },
+  {
+   "filter": "ours",
+   "seed": null,
+   "match": 2.665861004017342,
+   "stable": 2.775690054264785,
+   "kept": 1.0375358865153625,
+   "flags_f1": 0.6666666666666666,
+   "anomalies": 16,
+   "match_by_colour": {
+    "green": 2.3288681767660147,
+    "orange": 2.6193412884648213,
+    "blue": 3.04937354682119
+   },
+   "reference_spread_p90": {
+    "green": 1.3095149980537348,
+    "orange": 2.3312647432627225,
+    "blue": 2.109646221498701
+   },
+   "stable_by_set": {
+    "production_blue": 2.3449508152869853,
+    "production_green": 2.076671901434505,
+    "production_orange": 1.3395378697644678,
+    "stability_blue": 5.979249177044147,
+    "stability_green": 2.7007595270846583,
+    "stability_orange": 2.2129710349739464
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.25,
+   "score": 4.720372697816401
+  },
+  {
+   "filter": "colour left out",
+   "seed": null,
+   "match": 2.6348207644783237,
+   "stable": 2.938393495969794,
+   "kept": 1.038973552259817,
+   "flags_f1": 0.11872146118721462,
+   "anomalies": 16,
+   "match_by_colour": {
+    "green": 2.7302965674678523,
+    "orange": 2.6168924882089066,
+    "blue": 2.5572732377582117
+   },
+   "reference_spread_p90": {
+    "green": 1.1937820661698095,
+    "orange": 2.221907166762883,
+    "blue": 2.265280236032257
+   },
+   "stable_by_set": {
+    "production_blue": 2.337935665465718,
+    "production_green": 2.1550750781676578,
+    "production_orange": 1.3942609060930193,
+    "stability_blue": 6.75687602998594,
+    "stability_green": 2.6358995555812705,
+    "stability_orange": 2.3503137405251597
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.27,
+   "score": 5.866574590088792
+  },
+  {
+   "filter": "camera",
+   "seed": 11,
+   "match": 8.355047147884807,
+   "stable": 11.79775036670168,
+   "kept": 0.9880172409337754,
+   "flags_f1": 0.0,
+   "anomalies": 653,
+   "match_by_colour": {
+    "green": 9.220630459575746,
+    "orange": 12.65520993119763,
+    "blue": 3.189301052881047
+   },
+   "reference_spread_p90": {
+    "green": 2.2564613672077765,
+    "orange": 2.771037545859739,
+    "blue": 1.1207244239625913
+   },
+   "stable_by_set": {
+    "production_blue": 9.910211726593316,
+    "production_green": 8.066078877066674,
+    "production_orange": 8.737557229761622,
+    "stability_blue": 20.130447817972076,
+    "stability_green": 10.146981008054578,
+    "stability_orange": 13.795225540761814
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.0,
+   "score": 16.253922331235646
+  },
+  {
+   "filter": "starter",
+   "seed": 11,
+   "match": 3.389358542094392,
+   "stable": 4.362098053291948,
+   "kept": 1.0450066017419235,
+   "flags_f1": 0.0,
+   "anomalies": 653,
+   "match_by_colour": {
+    "green": 3.572282350886527,
+    "orange": 3.7943572448611738,
+    "blue": 2.801436030535476
+   },
+   "reference_spread_p90": {
+    "green": 2.3250533523007744,
+    "orange": 2.7677906182578065,
+    "blue": 1.4858984864636129
+   },
+   "stable_by_set": {
+    "production_blue": 4.215290951655737,
+    "production_green": 3.4324320798900105,
+    "production_orange": 3.5306680611016112,
+    "stability_blue": 6.337653428909834,
+    "stability_green": 3.0489522917528964,
+    "stability_orange": 5.607591506441597
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.06,
+   "score": 7.570407568740366
+  },
+  {
+   "filter": "no glow",
+   "seed": 11,
+   "match": 3.2658640573396944,
+   "stable": 4.19193965376744,
+   "kept": 1.0427177483857757,
+   "flags_f1": 0.9692671394799054,
+   "anomalies": 653,
+   "match_by_colour": {
+    "green": 3.883043314607551,
+    "orange": 3.475671018019413,
+    "blue": 2.438877839392121
+   },
+   "reference_spread_p90": {
+    "green": 1.2629902342402604,
+    "orange": 2.541999829134246,
+    "blue": 1.7298523246314503
+   },
+   "stable_by_set": {
+    "production_blue": 4.527959197816675,
+    "production_green": 3.5837529219433915,
+    "production_orange": 2.892282380203437,
+    "stability_blue": 6.519233531089076,
+    "stability_green": 2.20270667782012,
+    "stability_orange": 5.425703213731939
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.36,
+   "score": 5.423299605263604
+  },
+  {
+   "filter": "ours",
+   "seed": 11,
+   "match": 2.2660395769128425,
+   "stable": 4.495712211263924,
+   "kept": 1.026686056361729,
+   "flags_f1": 0.9692671394799054,
+   "anomalies": 653,
+   "match_by_colour": {
+    "green": 1.5727137288201742,
+    "orange": 2.6511525718849747,
+    "blue": 2.5742524300333787
+   },
+   "reference_spread_p90": {
+    "green": 1.3285437739398678,
+    "orange": 2.225642455807648,
+    "blue": 1.8201451189667044
+   },
+   "stable_by_set": {
+    "production_blue": 4.100864532620598,
+    "production_green": 2.8999165651867136,
+    "production_orange": 3.542621111418726,
+    "stability_blue": 8.093300800710447,
+    "stability_green": 3.183967946155173,
+    "stability_orange": 5.153602311491888
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.39,
+   "score": 4.575361403584994
+  },
+  {
+   "filter": "colour left out",
+   "seed": 11,
+   "match": 2.0804871257143605,
+   "stable": 4.758568851306968,
+   "kept": 1.0280541644043368,
+   "flags_f1": 0.8575342465753424,
+   "anomalies": 653,
+   "match_by_colour": {
+    "green": 1.9013379995143955,
+    "orange": 2.5890784767205055,
+    "blue": 1.7510449009081805
+   },
+   "reference_spread_p90": {
+    "green": 1.1071443833543118,
+    "orange": 2.225642455807648,
+    "blue": 1.8766197394656785
+   },
+   "stable_by_set": {
+    "production_blue": 4.384755421300964,
+    "production_green": 3.0013415911051307,
+    "production_orange": 3.4937285278286456,
+    "stability_blue": 9.010789532175162,
+    "stability_green": 3.1281572739974632,
+    "stability_orange": 5.532640761434448
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.34,
+   "score": 4.74470305821716
+  },
+  {
+   "filter": "camera",
+   "seed": 12,
+   "match": 5.9416738326997525,
+   "stable": 11.98035980629848,
+   "kept": 0.9781677361115438,
+   "flags_f1": 0.0,
+   "anomalies": 604,
+   "match_by_colour": {
+    "green": 6.46021316156258,
+    "orange": 9.176518058866215,
+    "blue": 2.1882902776704616
+   },
+   "reference_spread_p90": {
+    "green": 1.5864357741184967,
+    "orange": 2.268025820250501,
+    "blue": 1.1852919728265323
+   },
+   "stable_by_set": {
+    "production_blue": 8.553670748652317,
+    "production_green": 10.991329483091882,
+    "production_orange": 8.99748683840827,
+    "stability_blue": 23.134051991314042,
+    "stability_green": 9.555896533774046,
+    "stability_orange": 10.649723242550328
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.0,
+   "score": 13.931853735848993
+  },
+  {
+   "filter": "starter",
+   "seed": 12,
+   "match": 3.1024970046922355,
+   "stable": 3.994917960889994,
+   "kept": 1.0488356353560644,
+   "flags_f1": 0.0,
+   "anomalies": 604,
+   "match_by_colour": {
+    "green": 4.619940383725893,
+    "orange": 3.000463718533427,
+    "blue": 1.6870869118173875
+   },
+   "reference_spread_p90": {
+    "green": 1.598008176969842,
+    "orange": 2.4236313910190783,
+    "blue": 1.834755391351493
+   },
+   "stable_by_set": {
+    "production_blue": 3.928668405374046,
+    "production_green": 2.940040875248176,
+    "production_orange": 3.0799778050606577,
+    "stability_blue": 6.704100747267183,
+    "stability_green": 2.47940956938986,
+    "stability_orange": 4.837310363000042
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.05,
+   "score": 7.099955985137233
+  },
+  {
+   "filter": "no glow",
+   "seed": 12,
+   "match": 3.2451063354846093,
+   "stable": 4.019027015214408,
+   "kept": 1.0446743560749643,
+   "flags_f1": 0.9737510584250635,
+   "anomalies": 604,
+   "match_by_colour": {
+    "green": 4.920342520564804,
+    "orange": 2.8474402916620996,
+    "blue": 1.9675361942269234
+   },
+   "reference_spread_p90": {
+    "green": 1.230523639952978,
+    "orange": 2.4225133480874623,
+    "blue": 2.266211528469866
+   },
+   "stable_by_set": {
+    "production_blue": 3.6952899502367544,
+    "production_green": 2.7632567697313526,
+    "production_orange": 2.9576869307686584,
+    "stability_blue": 7.284256461851659,
+    "stability_green": 2.560779635220523,
+    "stability_orange": 4.852892343477499
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.39,
+   "score": 5.307117726241686
+  },
+  {
+   "filter": "ours",
+   "seed": 12,
+   "match": 2.286279771697153,
+   "stable": 4.140263320985096,
+   "kept": 1.0284828495336538,
+   "flags_f1": 0.9737510584250635,
+   "anomalies": 604,
+   "match_by_colour": {
+    "green": 2.175546418813792,
+    "orange": 2.049253004756708,
+    "blue": 2.634039891520958
+   },
+   "reference_spread_p90": {
+    "green": 1.1354269472294465,
+    "orange": 1.835120791042071,
+    "blue": 2.2552972032004157
+   },
+   "stable_by_set": {
+    "production_blue": 3.310465854286698,
+    "production_green": 2.8695657945149415,
+    "production_orange": 2.824290605538805,
+    "stability_blue": 7.439568807098283,
+    "stability_green": 3.4837323397458837,
+    "stability_orange": 4.913956524725969
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.33,
+   "score": 4.4089093153395735
+  },
+  {
+   "filter": "colour left out",
+   "seed": 12,
+   "match": 2.7124181627094757,
+   "stable": 4.17355796641226,
+   "kept": 1.0300379092716465,
+   "flags_f1": 0.8276353276353277,
+   "anomalies": 604,
+   "match_by_colour": {
+    "green": 2.6265267271639434,
+    "orange": 2.0268536263305217,
+    "blue": 3.483874134633961
+   },
+   "reference_spread_p90": {
+    "green": 1.0708108534111325,
+    "orange": 1.8150844853044634,
+    "blue": 1.945344719093121
+   },
+   "stable_by_set": {
+    "production_blue": 3.168868805936667,
+    "production_green": 2.7205875230631253,
+    "production_orange": 2.8491765849098343,
+    "stability_blue": 7.903365119073103,
+    "stability_green": 3.455916579394424,
+    "stability_orange": 4.9434331860964065
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.34,
+   "score": 5.143926490644951
+  },
+  {
+   "filter": "camera",
+   "seed": 13,
+   "match": 7.343083305791605,
+   "stable": 10.838140065995029,
+   "kept": 0.9887806918733842,
+   "flags_f1": 0.0,
+   "anomalies": 601,
+   "match_by_colour": {
+    "green": 5.262521643662701,
+    "orange": 5.8238536745179985,
+    "blue": 10.942874599194116
+   },
+   "reference_spread_p90": {
+    "green": 2.229099453278372,
+    "orange": 3.4381613441926393,
+    "blue": 1.134686565862471
+   },
+   "stable_by_set": {
+    "production_blue": 8.551250967497046,
+    "production_green": 10.374935698702279,
+    "production_orange": 10.254406093606743,
+    "stability_blue": 14.496781284327882,
+    "stability_green": 10.897074331252833,
+    "stability_orange": 10.454392020583406
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.0,
+   "score": 14.762153338789119
+  },
+  {
+   "filter": "starter",
+   "seed": 13,
+   "match": 4.158289847496096,
+   "stable": 4.235093036069855,
+   "kept": 1.0466343832667993,
+   "flags_f1": 0.0,
+   "anomalies": 601,
+   "match_by_colour": {
+    "green": 5.444009971846662,
+    "orange": 3.4457761349719602,
+    "blue": 3.5850834356696657
+   },
+   "reference_spread_p90": {
+    "green": 2.3622795725874433,
+    "orange": 2.503302588519034,
+    "blue": 1.6630902467681616
+   },
+   "stable_by_set": {
+    "production_blue": 4.006848445425579,
+    "production_green": 3.344624129762004,
+    "production_orange": 3.9983548763441057,
+    "stability_blue": 6.227117698875182,
+    "stability_green": 2.931213940157278,
+    "stability_orange": 4.902399125854976
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.05,
+   "score": 8.275836365531024
+  },
+  {
+   "filter": "no glow",
+   "seed": 13,
+   "match": 4.978553746214577,
+   "stable": 4.035079756047411,
+   "kept": 1.044139029695489,
+   "flags_f1": 0.9692307692307692,
+   "anomalies": 601,
+   "match_by_colour": {
+    "green": 5.968202336379557,
+    "orange": 3.476965159842675,
+    "blue": 5.4904937424215
+   },
+   "reference_spread_p90": {
+    "green": 1.3734531159782233,
+    "orange": 2.5142811285279376,
+    "blue": 2.1924751278733177
+   },
+   "stable_by_set": {
+    "production_blue": 3.4127487975601563,
+    "production_green": 3.620073436426981,
+    "production_orange": 3.483539580919846,
+    "stability_blue": 6.056797426722323,
+    "stability_green": 2.8079650839128996,
+    "stability_orange": 4.8293542107422605
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.58,
+   "score": 7.057632085776744
+  },
+  {
+   "filter": "ours",
+   "seed": 13,
+   "match": 4.10898746674944,
+   "stable": 3.9053056241191513,
+   "kept": 1.0270130162622375,
+   "flags_f1": 0.9692307692307692,
+   "anomalies": 601,
+   "match_by_colour": {
+    "green": 3.049772934998035,
+    "orange": 2.764025978976477,
+    "blue": 6.5131634862738075
+   },
+   "reference_spread_p90": {
+    "green": 1.6746790917923553,
+    "orange": 2.4618848193252654,
+    "blue": 1.9699355135848742
+   },
+   "stable_by_set": {
+    "production_blue": 3.1309117305642062,
+    "production_green": 3.151225709631353,
+    "production_orange": 3.148234458904828,
+    "stability_blue": 6.095282754997548,
+    "stability_green": 3.2973520812308257,
+    "stability_orange": 4.6088270093861485
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.41,
+   "score": 6.123178740347477
+  },
+  {
+   "filter": "colour left out",
+   "seed": 13,
+   "match": 4.415627099536329,
+   "stable": 3.895968830810121,
+   "kept": 1.0286628938388866,
+   "flags_f1": 0.8313953488372093,
+   "anomalies": 601,
+   "match_by_colour": {
+    "green": 3.444177381300098,
+    "orange": 2.594041834584261,
+    "blue": 7.2086620827246275
+   },
+   "reference_spread_p90": {
+    "green": 1.3388270909539823,
+    "orange": 2.1485914951243696,
+    "blue": 1.8783150856117672
+   },
+   "stable_by_set": {
+    "production_blue": 3.1038085917110556,
+    "production_green": 3.2177417532660093,
+    "production_orange": 3.1704231705347112,
+    "stability_blue": 6.061256199800806,
+    "stability_green": 3.069451291813168,
+    "stability_orange": 4.753131977734976
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.4,
+   "score": 6.700820817266971
+  },
+  {
+   "filter": "camera",
+   "seed": 14,
+   "match": 6.784774654463867,
+   "stable": 12.033149888322747,
+   "kept": 0.9872829212208647,
+   "flags_f1": 0.0,
+   "anomalies": 643,
+   "match_by_colour": {
+    "green": 6.532886577891384,
+    "orange": 5.267861307365538,
+    "blue": 8.55357607813468
+   },
+   "reference_spread_p90": {
+    "green": 1.1998639208748534,
+    "orange": 3.273747959699403,
+    "blue": 1.8586335207983913
+   },
+   "stable_by_set": {
+    "production_blue": 8.804467965660232,
+    "production_green": 10.78153324609101,
+    "production_orange": 9.33391416786776,
+    "stability_blue": 18.598309512401475,
+    "stability_green": 11.577353010467352,
+    "stability_orange": 13.103321427448643
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.04,
+   "score": 14.80134959862524
+  },
+  {
+   "filter": "starter",
+   "seed": 14,
+   "match": 4.160423855195027,
+   "stable": 4.329766336377358,
+   "kept": 1.0437720990072532,
+   "flags_f1": 0.0,
+   "anomalies": 643,
+   "match_by_colour": {
+    "green": 3.428607585972898,
+    "orange": 3.174244843875073,
+    "blue": 5.8784191357371105
+   },
+   "reference_spread_p90": {
+    "green": 1.1613048881788066,
+    "orange": 2.873203778798742,
+    "blue": 2.0821254460595564
+   },
+   "stable_by_set": {
+    "production_blue": 3.954694741748752,
+    "production_green": 3.919835395687006,
+    "production_orange": 2.9385062125530537,
+    "stability_blue": 6.100553976862956,
+    "stability_green": 4.149060747026127,
+    "stability_orange": 4.915946944386255
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.18,
+   "score": 8.325307023383706
+  },
+  {
+   "filter": "no glow",
+   "seed": 14,
+   "match": 4.065703761496098,
+   "stable": 4.231117772010636,
+   "kept": 1.040927249365297,
+   "flags_f1": 0.9696485623003195,
+   "anomalies": 643,
+   "match_by_colour": {
+    "green": 4.079564236486748,
+    "orange": 2.792521449481219,
+    "blue": 5.325025598520327
+   },
+   "reference_spread_p90": {
+    "green": 1.3487732854278303,
+    "orange": 2.511799527540343,
+    "blue": 2.1228207390270746
+   },
+   "stable_by_set": {
+    "production_blue": 4.465424002237253,
+    "production_green": 3.2747352407949712,
+    "production_orange": 2.7273626409418132,
+    "stability_blue": 5.599836767141486,
+    "stability_green": 4.012372878634976,
+    "stability_orange": 5.306975102313317
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.35,
+   "score": 6.241965522900777
+  },
+  {
+   "filter": "ours",
+   "seed": 14,
+   "match": 3.1549877617771944,
+   "stable": 4.182442148714975,
+   "kept": 1.0243546146378246,
+   "flags_f1": 0.9696485623003195,
+   "anomalies": 643,
+   "match_by_colour": {
+    "green": 2.0395666558611705,
+    "orange": 2.506910837611591,
+    "blue": 4.918485791858822
+   },
+   "reference_spread_p90": {
+    "green": 1.1835448838445894,
+    "orange": 2.336466785361352,
+    "blue": 2.110261328890803
+   },
+   "stable_by_set": {
+    "production_blue": 3.6358130899945253,
+    "production_green": 3.04117202767369,
+    "production_orange": 2.340656279767829,
+    "stability_blue": 5.477766289858282,
+    "stability_green": 4.920372867355629,
+    "stability_orange": 5.6788723376398975
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.3,
+   "score": 5.306911711534044
+  },
+  {
+   "filter": "colour left out",
+   "seed": 14,
+   "match": 3.319918987827664,
+   "stable": 4.262336150285863,
+   "kept": 1.0259825784679792,
+   "flags_f1": 0.8340136054421768,
+   "anomalies": 643,
+   "match_by_colour": {
+    "green": 2.3747863958787034,
+    "orange": 2.342528364045009,
+    "blue": 5.24244220355928
+   },
+   "reference_spread_p90": {
+    "green": 1.1084256564071897,
+    "orange": 2.2443275874115116,
+    "blue": 2.3459569680713703
+   },
+   "stable_by_set": {
+    "production_blue": 3.5041591001830303,
+    "production_green": 2.860876168733179,
+    "production_orange": 2.3790368566536886,
+    "stability_blue": 5.877917182284449,
+    "stability_green": 4.8516829921568805,
+    "stability_orange": 6.100344601703951
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.29,
+   "score": 5.783059852086241
+  },
+  {
+   "filter": "camera",
+   "seed": 15,
+   "match": 4.079765717522166,
+   "stable": 10.143738661253757,
+   "kept": 0.9753739009976534,
+   "flags_f1": 0.0,
+   "anomalies": 637,
+   "match_by_colour": {
+    "green": 3.718133111293117,
+    "orange": 4.054929222975629,
+    "blue": 4.466234818297753
+   },
+   "reference_spread_p90": {
+    "green": 1.910062737703411,
+    "orange": 2.2544116841648667,
+    "blue": 0.8348656905335473
+   },
+   "stable_by_set": {
+    "production_blue": 9.606429294777636,
+    "production_green": 6.3297486716915685,
+    "production_orange": 9.115946887948413,
+    "stability_blue": 16.205158774539306,
+    "stability_green": 8.302724425949032,
+    "stability_orange": 11.302423912616582
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.0,
+   "score": 11.151635048149044
+  },
+  {
+   "filter": "starter",
+   "seed": 15,
+   "match": 4.55879261263228,
+   "stable": 4.42532010996093,
+   "kept": 1.0479112207538477,
+   "flags_f1": 0.0,
+   "anomalies": 637,
+   "match_by_colour": {
+    "green": 5.152566002475402,
+    "orange": 4.855907098351527,
+    "blue": 3.6679047370699114
+   },
+   "reference_spread_p90": {
+    "green": 1.8763469334887357,
+    "orange": 2.171878670957606,
+    "blue": 1.7304855769268686
+   },
+   "stable_by_set": {
+    "production_blue": 3.4221367897577197,
+    "production_green": 3.587288141396916,
+    "production_orange": 4.2857517986079765,
+    "stability_blue": 6.825080025434993,
+    "stability_green": 3.1650066983759584,
+    "stability_orange": 5.266657206192018
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.04,
+   "score": 8.771452667612746
+  },
+  {
+   "filter": "no glow",
+   "seed": 15,
+   "match": 4.3080672430886775,
+   "stable": 4.143689051205809,
+   "kept": 1.0437607678596337,
+   "flags_f1": 0.965125709651257,
+   "anomalies": 637,
+   "match_by_colour": {
+    "green": 5.1595324768887245,
+    "orange": 4.903955353062065,
+    "blue": 2.8607138993152432
+   },
+   "reference_spread_p90": {
+    "green": 2.024111107361996,
+    "orange": 2.0306904923177562,
+    "blue": 1.9983090443693383
+   },
+   "stable_by_set": {
+    "production_blue": 3.67781559478664,
+    "production_green": 3.7554662761587094,
+    "production_orange": 3.509714113703839,
+    "stability_blue": 6.258127963517749,
+    "stability_green": 2.518084206139976,
+    "stability_orange": 5.142926152927938
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.28,
+   "score": 6.449660349389068
+  },
+  {
+   "filter": "ours",
+   "seed": 15,
+   "match": 3.1137462849874673,
+   "stable": 4.389873166510807,
+   "kept": 1.0277479991547733,
+   "flags_f1": 0.965125709651257,
+   "anomalies": 637,
+   "match_by_colour": {
+    "green": 2.991893254373297,
+    "orange": 3.819320931083625,
+    "blue": 2.5300246695054787
+   },
+   "reference_spread_p90": {
+    "green": 2.070252448072498,
+    "orange": 1.9502905220905458,
+    "blue": 2.4732236549643214
+   },
+   "stable_by_set": {
+    "production_blue": 3.6978008514101703,
+    "production_green": 4.043579603429569,
+    "production_orange": 2.9534970221130648,
+    "stability_blue": 6.909242773878855,
+    "stability_green": 3.367704450654776,
+    "stability_orange": 5.367414297578403
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.34,
+   "score": 5.378431448940357
+  },
+  {
+   "filter": "colour left out",
+   "seed": 15,
+   "match": 3.1322971843611405,
+   "stable": 4.326943010118778,
+   "kept": 1.0292313987858865,
+   "flags_f1": 0.8403361344537815,
+   "anomalies": 637,
+   "match_by_colour": {
+    "green": 3.328788417680509,
+    "orange": 3.8044268511863266,
+    "blue": 2.263676284216585
+   },
+   "reference_spread_p90": {
+    "green": 1.8962107206063104,
+    "orange": 1.806900104098987,
+    "blue": 2.3521555783104144
+   },
+   "stable_by_set": {
+    "production_blue": 3.7994237496078234,
+    "production_green": 3.7894716922261686,
+    "production_orange": 2.877322053517727,
+    "stability_blue": 7.401568668225632,
+    "stability_green": 2.9596183257353075,
+    "stability_orange": 5.134253571400011
+   },
+   "photos": 435,
+   "slowest_photo_s": 0.33,
+   "score": 5.615096420512966
+  }
+ ]
+}

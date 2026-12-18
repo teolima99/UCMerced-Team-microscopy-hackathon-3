@@ -1,0 +1,118 @@
+{
+ "tem_autofocus": {
+  "pass_rate": 1.0,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": true,
+    "seconds": 17.3,
+    "error": null,
+    "defocus_nm": 16.662275161507157
+   },
+   {
+    "seed": 202,
+    "ok": true,
+    "seconds": 17.2,
+    "error": null,
+    "defocus_nm": -6.090735803767208
+   },
+   {
+    "seed": 203,
+    "ok": true,
+    "seconds": 17.9,
+    "error": null,
+    "defocus_nm": 9.65649789153098
+   }
+  ]
+ },
+ "eucentric_height": {
+  "pass_rate": 1.0,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": true,
+    "seconds": 19.6,
+    "error": null,
+    "start_um": -13.735342859895901,
+    "end_um": 0.029589941970224132
+   },
+   {
+    "seed": 202,
+    "ok": true,
+    "seconds": 19.1,
+    "error": null,
+    "start_um": 6.018612090032548,
+    "end_um": -0.010435874059243844
+   },
+   {
+    "seed": 203,
+    "ok": true,
+    "seconds": 18.9,
+    "error": null,
+    "start_um": -12.319947308138945,
+    "end_um": -0.009297444663742382
+   }
+  ]
+ },
+ "center_c2_aperture": {
+  "pass_rate": 0.0,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": false,
+    "seconds": 30.6,
+    "error": null,
+    "start": 0.30657812044490135,
+    "end": 0.34376492180335666
+   },
+   {
+    "seed": 202,
+    "ok": false,
+    "seconds": 30.0,
+    "error": null,
+    "start": 0.27033753415104006,
+    "end": 0.3398517925437473
+   },
+   {
+    "seed": 203,
+    "ok": false,
+    "seconds": 31.3,
+    "error": null,
+    "start": 0.3016549025406129,
+    "end": 0.21869730030098905
+   }
+  ]
+ },
+ "raster_count": {
+  "pass_rate": 0.3333333333333333,
+  "runs": [
+   {
+    "seed": 201,
+    "ok": true,
+    "seconds": 44.8,
+    "error": null,
+    "true": 140,
+    "count": 139,
+    "relative_error": 0.007142857142857143
+   },
+   {
+    "seed": 202,
+    "ok": false,
+    "seconds": 44.7,
+    "error": null,
+    "true": 118,
+    "count": 136,
+    "relative_error": 0.15254237288135594
+   },
+   {
+    "seed": 203,
+    "ok": false,
+    "seconds": 47.6,
+    "error": null,
+    "true": 145,
+    "count": 195,
+    "relative_error": 0.3448275862068966
+   }
+  ]
+ }
+}

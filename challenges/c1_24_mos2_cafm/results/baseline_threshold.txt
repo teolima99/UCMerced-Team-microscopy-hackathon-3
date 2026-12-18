@@ -1,0 +1,16 @@
+series 1 (choice of the threshold)
+3 share of scans with the correct position, by strength: [0.042 0.267 0.571 0.79 ] mean 0.417
+4 share of scans with the correct position, by strength: [0.02  0.236 0.581 0.86 ] mean 0.424
+5 share of scans with the correct position, by strength: [0.    0.1   0.675 0.85 ] mean 0.406
+6 share of scans with the correct position, by strength: [0.    0.19  0.696 0.86 ] mean 0.436
+8 share of scans with the correct position, by strength: [0.    0.    0.515 0.854] mean 0.342
+10 share of scans with the correct position, by strength: [0.    0.    0.198 0.847] mean 0.261
+13 share of scans with the correct position, by strength: [0.    0.    0.    0.828] mean 0.207
+series 2 (what each threshold gives on the test)
+3 share of scans with the correct position, by strength: [0.002 0.016 0.191 0.524] mean 0.183
+4 share of scans with the correct position, by strength: [0.002 0.015 0.24  0.564] mean 0.205
+5 share of scans with the correct position, by strength: [0.005 0.015 0.177 0.567] mean 0.191
+6 share of scans with the correct position, by strength: [0.    0.018 0.109 0.559] mean 0.171
+8 share of scans with the correct position, by strength: [0.    0.    0.09  0.558] mean 0.162
+10 share of scans with the correct position, by strength: [0.    0.    0.038 0.505] mean 0.136
+13 share of scans with the correct position, by strength: [0.    0.    0.    0.293] mean 0.073

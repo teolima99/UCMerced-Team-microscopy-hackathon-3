@@ -1,0 +1,36 @@
+{
+ "score": 0.1876563803169308,
+ "tasks": {
+  "center_c2_aperture": {
+   "score": 0.938281901584654,
+   "success_rate": 1.0,
+   "mean_seconds": 19.733333333333334,
+   "runs": [
+    {
+     "seed": 306,
+     "ok": true,
+     "seconds": 19.3,
+     "error": null,
+     "start": 0.6930944239113951,
+     "end": 0.0042237468337417055
+    },
+    {
+     "seed": 307,
+     "ok": true,
+     "seconds": 19.9,
+     "error": null,
+     "start": 0.8359318679137882,
+     "end": 0.0034990972349765413
+    },
+    {
+     "seed": 308,
+     "ok": true,
+     "seconds": 20.0,
+     "error": null,
+     "start": 0.6999868051288299,
+     "end": 0.004065751637231773
+    }
+   ]
+  }
+ }
+}

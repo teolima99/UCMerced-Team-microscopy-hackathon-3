@@ -1,0 +1,12 @@
+{
+ "model": "MODEL_NAME", "model_address": "MODEL_ADDRESS",
+ "effort": "high", "max_tokens": 32000,
+ "limit_total_usd": 100.0,
+ "limit_start_usd": 15.0, "limit_skill_usd": {"tem_autofocus": 100.0, "eucentric_height": 100.0, "center_c2_aperture": 100.0, "find_particles": 100.0, "raster_count": 100.0},
+ "max_tests": 15, "max_experiments": 30, "max_calls": 70, "max_silent_turns": 3,
+ "run_seconds": 300, "experiment_seconds": 600,
+ "simulator_folder": "ext_new", "versions": ["2286959", "aaf8d5f"],
+ "dev_seeds": [11001, 11002, 11003, 11004, 11005],
+ "gate_blocks": [[12001, 12010], [12011, 12020], [12021, 12030], [12031, 12040]],
+ "final_seeds": [13001, 13030]
+}

@@ -1,0 +1,26 @@
+{
+ "score": 0.0,
+ "runs": [
+  {
+   "sample": "MgO_small_cubes",
+   "found": false,
+   "centre_offset_fraction": null,
+   "misorientation_mrad": null,
+   "zone_axis": null,
+   "alpha_deg": 5.993079193128447,
+   "beta_deg": 1.6523897765712428,
+   "n_images": 1,
+   "defocus_error_nm": -38663.7,
+   "focus": 0.0,
+   "overexposed_frames": 0,
+   "damage_risk_frames": 0,
+   "camera": 1.0,
+   "seconds": 69.2,
+   "score": 0.0,
+   "eucentric_error_start_um": -38.66437249118462,
+   "error": null,
+   "eucentric_error_end_um": -38.66437249118462
+  }
+ ],
+ "seed": 302
+}

@@ -1,0 +1,38 @@
+1. every grain boundary, walls closer than 7 pixels, frames 10 -> 38
+   central grain, upper rim                    109 wall pixels, median retreat     0 nm, still (< 2 pixels)  74 %
+   striped grain, lower left side               56 wall pixels, median retreat     0 nm, still (< 2 pixels)  93 %
+   striped grain, side to the central grain    104 wall pixels, median retreat    40 nm, still (< 2 pixels)  62 %
+   central grain, left side                    111 wall pixels, median retreat    80 nm, still (< 2 pixels)  40 %
+   striped grain, right end                     47 wall pixels, median retreat   432 nm, still (< 2 pixels)  13 %
+   central grain, right side                    18 wall pixels, median retreat  1736 nm, still (< 2 pixels)   0 %
+   inside the central grain                    664 wall pixels, median retreat   652 nm, still (< 2 pixels)  17 %
+   all walls except the rim                   1449 wall pixels, median retreat   312 nm, still (< 2 pixels)  29 %
+2. rim: share of the pixels just outside it that had switched already in frame 0
+   100 %
+   corners moved at random by 3 pixels, 200 times: median retreat 0 nm, largest 40
+   same curve in 1000 random places: median retreat < 2 pixels in 24 % of them; of the 270 in the central grain, 1 %
+3. striped grain: separate pieces of wall that face along the stripes
+   1 pixels at x 5.3, y 6.8 um: mean retreat 200 nm
+   24 pixels at x 5.3, y 7.6 um: mean retreat 599 nm
+   7 pixels at x 5.1, y 8.5 um: mean retreat 189 nm
+4. slowing at equal bias: retreat per frame over all the walls, and over the walls that still move before frame 38
+   8.5 V, frames [20, 22, 26, 28, 30]: all [10.7, 8.2, 5.1, 2.7, 3.0], moving walls only (margin 2) [12.2, 10.6, 7.4, 4.6, 6.4]
+   9.0 V, frames [21, 27, 29, 31]: all [9.9, 8.0, 6.5, 8.5], moving walls only (margin 2) [12.0, 12.6, 11.6, 18.9]
+   8.5 V, frames [20, 22, 26, 28, 30]: all [10.7, 8.2, 5.1, 2.7, 3.0], moving walls only (margin 3) [15.9, 14.5, 9.9, 6.6, 9.1]
+   9.0 V, frames [21, 27, 29, 31]: all [9.9, 8.0, 6.5, 8.5], moving walls only (margin 3) [16.0, 17.1, 16.6, 26.4]
+   8.5 V, frames [20, 22, 26, 28, 30]: all [10.7, 8.2, 5.1, 2.7, 3.0], moving walls only (margin 5) [20.0, 18.4, 15.0, 9.8, 11.6]
+   9.0 V, frames [21, 27, 29, 31]: all [9.9, 8.0, 6.5, 8.5], moving walls only (margin 5) [20.2, 25.8, 23.2, 33.9]
+5. signal in pm, first / middle / last frames
+   never switched: -4.2 / -4.1 / -3.7
+   switched from the start: 7.3 / 9.4 / 9.9
+   zero level moved:
+   -1.5 pm: rim 0 nm, inside 574 nm
+   +1.5 pm: rim 0 nm, inside 1013 nm
+   +3.0 pm: rim 0 nm, inside 1240 nm
+6. rendering: a disc of radius 50 pixels (4 um) with the noise of the data, through colours, 256-colour GIF palette and back
+   before: equivalent radius 49.29 pixels, 194 pixels wrong
+   after: equivalent radius 49.29 pixels, 194 pixels wrong
+7. series not used: correlation over the frames between tip bias and the signal averaged over the whole image
+   CC: bias -9.5 to 10.5 V, correlation -0.79, share of the image with positive sign 23 to 100 %
+   DD: bias -19.5 to 20.5 V, correlation +0.63, share of the image with positive sign 0 to 100 %
+   HH: bias 1.0 to 11.5 V, correlation +0.98, share of the image with positive sign 67 to 90 %

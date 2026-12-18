@@ -1,0 +1,39 @@
+tem_autofocus        seed 101  ok    21.4 s  {"defocus_nm": 5.230702267313757}
+tem_autofocus        seed 102  ok    17.9 s  {"defocus_nm": -26.997753254570956}
+tem_autofocus        seed 103  ok    19.2 s  {"defocus_nm": -18.47658458038065}
+tem_autofocus        seed 104  ok    19.2 s  {"defocus_nm": -9.647785450914089}
+tem_autofocus        seed 105  ok    18.0 s  {"defocus_nm": -41.73813687983411}
+tem_autofocus        seed 106  ok    19.1 s  {"defocus_nm": -14.00722874231571}
+tem_autofocus        seed 107  ok    19.2 s  {"defocus_nm": -30.779975701876683}
+tem_autofocus        seed 108  ok    22.3 s  {"defocus_nm": -15.144521342661546}
+eucentric_height     seed 101  ok    37.7 s  {"start_um": 17.329977995250374, "end_um": -0.0049727624373971935}
+eucentric_height     seed 102  ok    26.7 s  {"start_um": 2.429626828050381, "end_um": -0.008538069412711735}
+eucentric_height     seed 103  FAIL  67.9 s  {"start_um": -39.21896905379802, "end_um": -39.21896905379802}
+eucentric_height     seed 104  FAIL  66.4 s  {"start_um": -3.1251937404504453, "end_um": -54.105946528758764}
+eucentric_height     seed 105  ok    32.7 s  {"start_um": -93.88011362872636, "end_um": -0.0016382257460456628}
+eucentric_height     seed 106  ok    39.6 s  {"start_um": 41.594167611095415, "end_um": 0.009756757285071416}
+eucentric_height     seed 107  ok    33.4 s  {"start_um": 6.602786875668539, "end_um": 0.012979649377570013}
+eucentric_height     seed 108  ok    52.8 s  {"start_um": 14.230784294100062, "end_um": 0.005162256693935774}
+center_c2_aperture   seed 101  ok    50.7 s  {"start": 0.8222914011905036, "end": 0.003251881514865296}
+center_c2_aperture   seed 102  ok    50.8 s  {"start": 0.4249047895621053, "end": 0.0024049988543346115}
+center_c2_aperture   seed 103  ok    70.7 s  {"start": 0.3971471717726821, "end": 0.0027253091670181575}
+center_c2_aperture   seed 104  ok    44.9 s  {"start": 0.3804459722886528, "end": 0.002699483425083291}
+center_c2_aperture   seed 105  ok    41.0 s  {"start": 0.8904427431494072, "end": 0.0034569788396196597}
+center_c2_aperture   seed 106  ok    45.0 s  {"start": 0.48253312239537105, "end": 0.002989191158065493}
+center_c2_aperture   seed 107  ok    78.0 s  {"start": 0.7919190803611276, "end": 0.006577847405325688}
+center_c2_aperture   seed 108  ok    42.4 s  {"start": 0.8620374494443963, "end": 0.002791645272130913}
+find_particles       no skill
+raster_count         seed 101  ok    80.1 s  {"true": 246, "count": 225, "relative_error": 0.08536585365853659}
+raster_count         seed 102  ok    65.7 s  {"true": 223, "count": 202, "relative_error": 0.09417040358744394}
+raster_count         seed 103  FAIL  68.1 s  {"true": 196, "count": 232, "relative_error": 0.1836734693877551}
+raster_count         seed 104  ok    78.2 s  {"true": 223, "count": 230, "relative_error": 0.03139013452914798}
+raster_count         seed 105  ok    78.5 s  {"true": 226, "count": 240, "relative_error": 0.061946902654867256}
+raster_count         seed 106  ok    79.1 s  {"true": 232, "count": 236, "relative_error": 0.017241379310344827}
+raster_count         seed 107  FAIL  86.8 s  {"true": 210, "count": 242, "relative_error": 0.1523809523809524}
+raster_count         seed 108  ok    76.9 s  {"true": 244, "count": 217, "relative_error": 0.11065573770491803}
+tem_autofocus        pass 1.00  mean 20 s  score 0.939
+eucentric_height     pass 0.75  mean 45 s  score 0.653
+center_c2_aperture   pass 1.00  mean 53 s  score 0.850
+find_particles       pass 0.00  mean 0 s  score 0.000
+raster_count         pass 0.75  mean 77 s  score 0.597
+score 0.608

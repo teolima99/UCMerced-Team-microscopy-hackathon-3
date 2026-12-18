@@ -1,0 +1,9 @@
+{"rep": 0, "seed": 201, "ok": true, "error": null, "seconds": 32.5, "start": 0.2764790652688971, "end": 0.0034189082627595624}
+{"rep": 0, "seed": 202, "ok": true, "error": null, "seconds": 32.5, "start": 0.4156541241285678, "end": 0.0023479956026741283}
+{"rep": 0, "seed": 203, "ok": true, "error": null, "seconds": 29.7, "start": 0.41350817181763344, "end": 0.0024533876614691768}
+{"rep": 1, "seed": 201, "ok": true, "error": null, "seconds": 31.5, "start": 0.3365423289693345, "end": 0.002910293419375613}
+{"rep": 1, "seed": 202, "ok": true, "error": null, "seconds": 32.6, "start": 0.41544598065511273, "end": 0.0024913639751545347}
+{"rep": 1, "seed": 203, "ok": true, "error": null, "seconds": 33.4, "start": 0.41387778755170124, "end": 0.008729751611881139}
+{"rep": 2, "seed": 201, "ok": true, "error": null, "seconds": 30.6, "start": 0.33566396746992866, "end": 0.00318378554651491}
+{"rep": 2, "seed": 202, "ok": true, "error": null, "seconds": 28.3, "start": 0.4154055082516655, "end": 0.003718943008723159}
+{"rep": 2, "seed": 203, "ok": true, "error": null, "seconds": 33.8, "start": 0.4131817961763838, "end": 0.004341839886665979}

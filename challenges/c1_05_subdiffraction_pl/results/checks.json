@@ -1,0 +1,191 @@
+{
+  "nested choices | 4 column strips (first version)": {
+    "first_version": [
+      "topography x1",
+      "hybrid x1",
+      "hybrid x1",
+      "topography x1"
+    ],
+    "all": [
+      "topography x1",
+      "topography+plane x0.1",
+      "hybrid x1",
+      "topography x0.1"
+    ],
+    "height blur": [
+      "height@1.2 x1",
+      "height@2.6 x1",
+      "height@2.6 x1",
+      "height@2.2 x1"
+    ]
+  },
+  "nested choices | 4 column strips, guard 3 px": {
+    "first_version": [
+      "afm x1",
+      "hybrid x1",
+      "topography x1",
+      "topography x1"
+    ],
+    "all": [
+      "afm x1",
+      "topography x0.1",
+      "topography x0.1",
+      "topography x0.1"
+    ],
+    "height blur": [
+      "height@0.9 x1",
+      "height@2.6 x1",
+      "height@2.6 x1",
+      "height@2.2 x1"
+    ]
+  },
+  "nested choices | 8 blocks (2 x 4)": {
+    "first_version": [
+      "afm x1",
+      "afm x1",
+      "afm x1",
+      "afm x1",
+      "hybrid x1",
+      "afm x1",
+      "afm x1",
+      "hybrid x1"
+    ],
+    "all": [
+      "afm x0.1",
+      "topography+plane x0.1",
+      "afm x0.1",
+      "afm x0.1",
+      "hybrid x1",
+      "hybrid x10",
+      "topography+plane x0.1",
+      "hybrid x1"
+    ],
+    "height blur": [
+      "height@1.5 x1",
+      "height@2.2 x1",
+      "height@1.8 x1",
+      "height@1.8 x1",
+      "height@1.8 x1",
+      "height@2.2 x1",
+      "height@2.2 x1",
+      "height@1.8 x1"
+    ]
+  },
+  "nested choices | 2 row halves": {
+    "first_version": [
+      "topography x1",
+      "topography x1"
+    ],
+    "all": [
+      "topography x0.1",
+      "topography+plane x0.1"
+    ],
+    "height blur": [
+      "height@1.5 x1",
+      "height@2.2 x1"
+    ]
+  },
+  "wide_optical_image_percentiles_10_50_90": [
+    1485.0,
+    1649.0,
+    1891.1000000000004
+  ],
+  "error_correlation_length_um": {
+    "topography": [
+      1.5,
+      1.5
+    ],
+    "height": [
+      2.0,
+      6.0
+    ],
+    "mean": [
+      1.5,
+      3.5
+    ]
+  },
+  "fine_detail": {
+    "sd_total_counts": {
+      "height": 91.12415336627922,
+      "height_coarse": 76.4210438805476,
+      "topography": 88.98475788094063,
+      "afm": 114.97585729915718,
+      "hybrid": 95.50558129805573,
+      "topography, blur 1.5 um": 84.98802954414032
+    },
+    "sd_finer_than_blur_counts": {
+      "height": 31.719599073253324,
+      "height_coarse": 7.75423111266598,
+      "topography": 29.334854936351526,
+      "afm": 72.28751060763078,
+      "hybrid": 31.478038774584885,
+      "topography, blur 1.5 um": 8.684241976943305
+    },
+    "sd_of_fine_part_seen_through_optics": {
+      "height": 10.427356845493833,
+      "height_coarse": 5.822607637762545,
+      "topography": 8.585790206777315,
+      "afm": 8.916288360404016,
+      "hybrid": 7.140813983268946,
+      "topography, blur 1.5 um": 6.535767867971876
+    },
+    "correlation_of_fine_part_with_topography_model": {
+      "height": 0.1888015906232123,
+      "height_coarse": 0.3008368201539677,
+      "topography": 1.0,
+      "afm": 0.1939490168653311,
+      "hybrid": -0.0001975070451440329,
+      "topography, blur 1.5 um": 0.34572244309168615
+    },
+    "correlation_of_optical_prediction_with_topography_model": {
+      "height": 0.8816751821019764,
+      "height_coarse": 0.923552505266682,
+      "topography": 1.0,
+      "afm": 0.9615698806353844,
+      "hybrid": 0.9008411582821564,
+      "topography, blur 1.5 um": 0.977986315506874
+    },
+    "optical_rmse_in_sample": {
+      "height": 66.2965401537424,
+      "height_coarse": 60.103276279472375,
+      "topography": 54.28348614260709,
+      "afm": 48.34394159184879,
+      "hybrid": 35.74260150533154,
+      "topography, blur 1.5 um": 51.77557952465857
+    }
+  },
+  "lifetime": {
+    "lifetimes_ns": [
+      89.11436169026159,
+      84.67102179777261,
+      79.43289994465678,
+      86.57475675028074,
+      73.88763919498247,
+      86.08502736458398
+    ],
+    "site_height_std_units": [
+      0.7478080008412857,
+      1.1586743665611656,
+      1.0400882986737217,
+      0.10263431701903175,
+      0.16417906145863978,
+      -1.151470073399981
+    ],
+    "PL at the site": {
+      "pearson": -0.6614021341535662,
+      "p_exact": 0.14722222222222223
+    },
+    "height": {
+      "pearson": -0.10394057176167927,
+      "p_exact": 0.7972222222222223
+    },
+    "tfp": {
+      "pearson": 0.44757937625473865,
+      "p_exact": 0.3736111111111111
+    },
+    "shift": {
+      "pearson": 0.2787410928459834,
+      "p_exact": 0.6
+    }
+  }
+}

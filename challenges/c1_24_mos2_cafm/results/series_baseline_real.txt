@@ -1,0 +1,2 @@
+series 1, real defect 1: simple method and tracker differ by 0.51 nm (median), 95 % within 3.39 nm
+series 2, real defect 1: simple method and tracker differ by 0.37 nm (median), 95 % within 3.57 nm
